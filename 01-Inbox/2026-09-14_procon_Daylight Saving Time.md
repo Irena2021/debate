@@ -213,12 +213,14 @@ En conclusion, le changement d'heure semestriel met en danger la santé publique
 全文四段，呈「引言抛立场—理由一（健康）—理由二（经济）—结论呼吁」的经典议论文骨架。引言用 Every spring / every autumn 的对照铺陈现象，再用 Yet the evidence suggests otherwise 转折亮出论点，属「先立后破」。两个主体段各以 First / Second 开头，段内用 According to、further reports、estimates、calculated 等来源词堆叠证据，形成因果链 Approfondir（由现象到危害到定性）。结论用 Rather than clinging to... 的对比句式收束，并以 It is time to... 发出呼吁，情态色彩鲜明。
 
 **好词好句型**
+
 - 《Yet the evidence suggests otherwise: because the time change disrupts human biology and imposes heavy economic costs, it should be abolished in favour of a single, stable clock.》— 好在用 Yet 一转、suggests otherwise 含蓄否定对方，再用 because...should 直接给出因果+主张。可套用于「引言抛立场」：先承认对方说法，再转折亮明自己观点。
 - 《A policy that predictably endangers the heart, the mind, and even the lives of citizens is, quite simply, unacceptable.》— 好在用 that 定语从句把前文所有危害打包成一个「政策」，再用 predictably、quite simply 加强定性语气。可套用于「段末定性/因果推导」：把论据收拢成一句斩钉截铁的评判。
 - 《When a ritual drains billions while delivering dubious gains, it is incontestably poor policy.》— 好在 When 引导的条件句制造对比（drains billions vs dubious gains），incontestably 一词强化不可辩驳。可套用于「结论呼吁」前的总结句，把利弊对照后一锤定音。
 - 《It is time to leave our clocks, and our bodies, alone.》— 好在 It is time to 是呼吁的固定句式，clocks 与 bodies 并列形成呼应，alone 收尾干净有力。可套用于「结论呼吁」：用短句+并列名词收束全文。
 
 **重点难点**
+
 - 《...our internal body clock governing sleep, hormone release, digestion, and body temperature, which does not adjust overnight》— 这里 governing... 是现在分词作后置定语修饰 clock，而 which 引导的非限制性定语从句才是真正的主干谓语来源。学生易把 governing 误当谓语，导致 which 指代混乱；记住：分词短语修饰名词，which 从句补充说明，谓语要找准。
 - 《...so the supposed benefits of extra evening light are offset, and often outweighed, by losses elsewhere.》— 被动语态 are offset / outweighed 后接 by，中间插入 and often outweighed 形成递进。学生易漏掉第二个被动结构或错用 by/with；此处 by 引出施动者 losses，务必与 with（工具/方式）区分。
 - 《Rather than clinging to a practice whose harms are documented and whose benefits are exaggerated, lawmakers should fix the clock once and for all.》— Rather than 后接动名词 clinging，且 practice 后跟两个 whose 并列定语从句。学生常误用 Rather than 后接原形动词，或 whose 与 which 混用；whose 表所属（harms of the practice），不能换成 which。
@@ -229,12 +231,14 @@ En conclusion, le changement d'heure semestriel met en danger la santé publique
 全文四段，遵循「引言—理由一（健康）—理由二（经济）—结论」的议论文结构。引言以 Chaque printemps / chaque automne 的平行句铺陈现象，用 Pourtant 转折并提出 il faudrait l'abolir 的主张，情态色彩明确。主体段以 D'abord / Ensuite 标示顺序，段内用 Selon、estime、a calculé 等引证词层层推进，并通过 si bien que、de sorte que 构建因果链 Approfondir。结论用 deux coûts qu'aucune promesse... ne saurait justifier 的关系从句收束，再以 Il est temps de... 发出呼吁。
 
 **好词好句型**
+
 - 《Pourtant, parce que ce changement perturbe la biologie humaine et impose des coûts économiques considérables, il faudrait l'abolir au profit d'une heure unique et stable.》— 好在 Pourtant 转折、parce que 给因、il faudrait（条件式）委婉而坚定地提主张，au profit de 表「转而采用」。可套用于「引言抛立场」：用条件式提出应然主张，语气比 il faut 更稳。
 - 《...la production de mélatonine reste calée sur l'ancien horaire, si bien que les gens se lèvent dans l'obscurité alors que leur organisme croit encore être en pleine nuit.》— 好在 si bien que 引出结果，alors que 制造「外在行为 vs 内在生理」的对比。可套用于「因果推导」：用 si bien que 承接原因、alors que 突出矛盾。
 - 《Une politique qui met ainsi en danger le cœur et la vie des citoyens est inacceptable.》— 好在 qui 定语从句把前文危害收拢，ainsi 回指上文，mettre en danger 是地道搭配。可套用于「段末定性」：用关系从句打包论据后下判断。
 - 《Il est temps de laisser nos horloges, et nos corps, tranquilles.》— 好在 Il est temps de 是呼吁固定句式，horloges 与 corps 并列呼应，tranquilles 收尾。可套用于「结论呼吁」：短句+并列名词，干净有力。
 
 **重点难点**
+
 - 《...notre horloge biologique interne, qui ne s'ajuste pas du jour au lendemain.》— qui 引导非限制性定语从句，先行词是 horloge biologique interne，从句谓语 ne s'ajuste pas。学生易把 qui 误当主语而漏掉真正主句结构；注意逗号后的 qui 只补充说明，不改变主句主干。
 - 《...les plus vulnérables étant les aînés, les travailleurs de quart et celles qui souffrent de troubles du sommeil.》— 这里是独立分词结构（proposition participiale），étant 相当于「即/是」，不是进行时。学生常误加助动词或误判时态；记住：étant 引出对前句的补充说明，主语与主句不同。
 - 《...de sorte que le consommateur ordinaire finance, sans le savoir, un rituel dont il ne tire aucun bénéfice réel.》— de sorte que 引出结果，dont 是关系代词，代替 de ce rituel（tirer un bénéfice de...）。学生易把 dont 与 que/duquel 混用；记住：动词搭配 de 时用 dont，如 tirer...de、parler de。
@@ -279,12 +283,14 @@ Les jeunes du Québec
 全文共四段，采用「书信体 + 双论点 + 呼吁」的经典 Persuasive Letter 结构：首段以 2026 年具体日期切入，用 "We, the students of Quebec, write to you because…" 完成 Interpellation（呼应收件人）并抛出立场；第二、三段各以一个领域（健康 / 经济）展开，段内用 "First… / Second…" 标记，并以 "This is not a minor inconvenience: because…" "This matters because…" 构成因果链 Approfondir；末段用三句 "It is for our… that we speak." 的 Anaphore（首语重复）收束并发出行动呼吁。全篇反复出现 "Mr. President, can you…?" "Is that a cost you are willing to impose?" 等反问施压，并用 "without doubt" "Surely" "quite simply" 等 Modalisation（情态色彩）强化批判语气。
 
 **好词好句型**
+
 - 《We, the students of Quebec, write to you because this debate crosses our border and shapes our own habits of work, rest, and travel.》— 同位语点明身份 + because 引出「为何与你相关」，把远方议题拉到自己身上；可套用于「引言抛立场 / 建立与收件人的关联」。
 - 《This is not a minor inconvenience: because the body cannot adjust instantly, the Monday after the spring change brings a measurable rise in heart attacks of about 24 percent》— 冒号先否定「小事」再给因果 + 数据，逻辑紧凑；可套用于「因果推导 + 数据支撑」。
 - 《Mr. President, can you honestly defend a policy whose price is paid in hospital beds?》— 呼语 + 反问 + whose 关系从句，把抽象政策具象成「用病床付账」；可套用于「反问施压」。
 - 《It is for our health that we speak. It is for our safety that we speak. It is for our productivity that we speak.》— It is…that… 强调句 + 三连 Anaphore，节奏递进、气势收束；可套用于「结论呼吁」。
 
 **重点难点**
+
 - 关系从句 whose 的用法：本句 "a policy whose price is paid in hospital beds" 中 whose 表所属，学生常误写成 which/that；记住 whose 后直接接名词（whose price）。
 - 情态动词的语气差异："can you honestly defend" 用 can 反问能力，比 do you defend 更具压迫感；"Is that a cost you are willing to impose?" 用 be willing to 把责任推给对方，学生易写成 do you want to，语气会弱很多。
 - 人称对立与情态色彩：全篇用 We（学生）对 you（总统），并用 "without doubt" "Surely" "quite simply" 表态；注意 Surely 放句首是反讽式施压，不是单纯「当然」，学生常误用为肯定回答。
@@ -295,12 +301,14 @@ Les jeunes du Québec
 全文四段，遵循「书信体 + 双论点 + 呼吁」的经典结构：首段以 2026 年具体日期切入，用 "Nous, jeunes du Québec, nous nous adressons à vous, car…" 完成 Interpellation（呼应收件人）并抛出立场；第二、三段分别以 "D'abord, pensons au corps humain." 与 "Ensuite, songez à ce que cela coûte à l'économie." 标记，段内用 "Ce n'est pas un détail : parce que…" "Cela compte parce que…" 构成因果链 Approfondir；末段用三句 "C'est pour notre… que nous parlons." 的 Anaphore（首语重复）收束并发出行动呼吁。全篇反复出现 "pouvez-vous vraiment défendre…?" "Est-ce là un coût que vous acceptez d'imposer ?" 等反问施压，并用 "sans aucun doute" "tout simplement" "Voilà une situation déplorable." 等 Modalisation（情态色彩）强化批判语气。
 
 **好词好句型**
+
 - 《Nous, jeunes du Québec, nous nous adressons à vous, car ce débat traverse notre frontière et façonne nos habitudes de travail, de repos et de déplacement.》— 同位语点明身份 + car 引出「为何与你相关」，把远方议题拉到自己身上；可套用于「引言抛立场 / 建立与收件人的关联」。
 - 《Ce n'est pas un détail : parce que l'organisme ne s'ajuste pas instantanément, le lundi suivant le changement de printemps voit le risque de crise cardiaque augmenter d'environ 24 pour cent》— 冒号先否定「小事」再给因果 + 数据，逻辑紧凑；可套用于「因果推导 + 数据支撑」。
 - 《Monsieur le Président, pouvez-vous vraiment défendre une politique dont le prix se paie en lits d'hôpital ?》— 呼语 + 反问 + dont 关系从句，把抽象政策具象成「用病床付账」；可套用于「反问施压」。
 - 《C'est pour notre santé que nous parlons. C'est pour notre sécurité que nous parlons. C'est pour notre productivité que nous parlons.》— c'est…que… 强调句 + 三连 Anaphore，节奏递进、气势收束；可套用于「结论呼吁」。
 
 **重点难点**
+
 - 关系代词 dont 的用法：本句 "une politique dont le prix se paie en lits d'hôpital" 中 dont 替代 de + 先行词，学生常误写成 que/qui；记住 dont 后接完整从句且动词常需 de（se payer de）。
 - 虚拟式与直陈式的选择："il faut renoncer" 后接不定式而非虚拟式，学生易误写成 il faut que nous renonçons；若改 il faut que，则须用 qu'il renonce（虚拟式）。
 - 人称对立与情态色彩：全篇用 nous（青年）对 vous（总统），并用 "sans aucun doute" "tout simplement" "Voilà une situation déplorable." 表态；注意 "sans doute" 在法语中意为「也许」，与英文 without doubt 不同，学生常误用为「毫无疑问」，此处范文用 sans aucun doute 才准确。

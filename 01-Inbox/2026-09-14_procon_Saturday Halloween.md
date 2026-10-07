@@ -213,12 +213,14 @@ En conclusion, une Halloween le samedi réduirait les accidents mortels, épargn
 全文共四段，采用「引言抛立场—理由一—理由二—结论重申」的经典议论文骨架：引言用 regardless of whether 让步后亮出论点，两个主体段各以 First / Second 开头，分别负责「安全」与「家庭体验」两条理由，结论段用 In conclusion 收束并回击反方。体裁工具上，引言用 This essay will argue that 明确立场，主体段用 Imagine a neighbourhood where... 制造画面感，结论用 Opponents invoke tradition... yet... 先让步再反驳。
 
 **好词好句型**
+
 - 《While tradition carries weight, the evidence strongly suggests that a Saturday Halloween would be safer, more enjoyable, and less disruptive.》— 用 While 让步、the evidence strongly suggests 引出主张，再用三个并列形容词铺开全文三条理由；适合「引言抛立场」。
 - 《The causal chain is clear, since darkness falls before trick-or-treating begins on a school night, drivers cannot easily see small figures who dart into the street, which inevitably leads to more collisions.》— 用 The causal chain is clear 明示因果，since 引出原因，which inevitably leads to 收束结果；适合「因果推导」。
 - 《A Saturday Halloween would therefore not merely be convenient; it would save young lives.》— not merely... it would... 把「方便」升级为「救命」，语气层层加码；适合「段末升华」。
 - 《Opponents invoke tradition and warn of weekend dangers, yet the current arrangement already exposes children to serious risk.》— 用 yet 一转，先承认对方再指出其漏洞；适合「结论反驳反方」。
 
 **重点难点**
+
 - 《...small figures who dart into the street, which inevitably leads to more collisions.》中 who 引导定语从句修饰 figures，which 引导非限制性定语从句指代前面整件事；学生常把 which 误写成 what，注意 which 前要有逗号且指代前句。
 - 《...would be safer, more enjoyable, and less disruptive.》用的是 would + 动词原形，表示「假设性主张」；不要写成 will be，否则语气变成绝对断言，与 While 让步的谨慎口吻冲突。
 - 《...demand that Halloween be permanently moved...》中 demand that 后接虚拟语气 be moved（不加 to）；学生易写成 should be moved 或 is moved，需记住 demand/insist/suggest 后从句用动词原形。
@@ -229,12 +231,14 @@ En conclusion, une Halloween le samedi réduirait les accidents mortels, épargn
 全文四段，遵循「引言—理由一—理由二—结论」的议论文结构：引言以 Chaque 31 octobre 铺陈现象，用 Puisque 引出问题，再用 Ce texte soutiendra que 亮明立场。两个主体段分别以 D'abord 和 Ensuite 领起，一段讲安全、一段讲家庭体验，结论用 En conclusion 总结并反驳反方。体裁工具上，引言用 Malgré le poids de la tradition 让步，主体段用 Imaginez un samedi où... 制造想象，结论用 Les opposants invoquent... mais... 先让步后反驳。
 
 **好词好句型**
+
 - 《Malgré le poids de la tradition, les faits démontrent qu'une Halloween le samedi serait plus sécuritaire, plus agréable et moins perturbatrice.》— 用 Malgré 让步、les faits démontrent 引出主张，再用三个并列形容词概括全文理由；适合「引言抛立场」。
 - 《Ces chiffres révèlent un cercle vicieux : moins les enfants sont visibles, plus les conducteurs réagissent tard, et plus les collisions sont graves.》— 用 cercle vicieux 点出恶性循环，moins... plus... 构成递进因果；适合「因果推导」。
 - 《Une Halloween le samedi sauverait donc de jeunes vies.》— 用 donc 收束推理，sauverait 条件式把结论说得有分寸；适合「段末升华」。
 - 《Les opposants invoquent la tradition et redoutent les dangers de la fin de semaine, mais l'arrangement actuel expose déjà les enfants à un risque sérieux.》— 用 mais 一转，先承认对方再指出其漏洞；适合「结论反驳反方」。
 
 **重点难点**
+
 - 《...de nombreux défenseurs réclament que l'Halloween soit déplacée...》中 réclamer que 后接虚拟式 soit déplacée；学生易写成 est déplacée 或 sera déplacée，需记住 réclamer/demander/souhaiter 后从句用虚拟式。
 - 《...un aménagement irréaliste un soir de semaine.》中 irréaliste 是形容词作同位语，省略了 qui serait；学生常误加 que 或写成 irréaliste que，注意同位语直接跟在名词后。
 - 《...la famille élargie pourrait se réunir à la manière des autres grandes fêtes...》中 pourrait 是条件式，表示「设想中的可能」；不要写成 peut，否则语气变成现实陈述，与全文假设性主张不一致。
@@ -273,12 +277,14 @@ Nous vous exhortons donc, Madame la Ministre, à appuyer le déplacement de l'Ha
 全文四段，采用「致部长公开信」体裁：第1段呼应收件人（Interpellation: "Dear Ms. Minister"）并抛出立场；第2、3段用 Firstly / Secondly 并列两条理由，段内走「数据→追问 Why?→举例→反问施压」的因果链（Approfondir）；第4段用 Anaphore（"It is for... that we speak" 三连）收束并呼吁行动。
 
 **好词好句型**
+
 - 《We, the students of Quebec, believe this change would protect young lives and strengthen our communities.》— 同位语 "We, the students of Quebec," 亮明身份与立场，两个并列动词 protect / strengthen 让主张有分量；适合「引言抛立场」。
 - 《This is not opinion but documented fact: when Halloween falls on a weeknight, fatal crashes involving children increase by 83%》— "not... but..." 对比句式把观点升级为事实，冒号后接数据；适合「因果推导」开头立论。
 - 《Ms. Minister, can you honestly claim that convenience outweighs a single child's life?》— 直接呼语 + 反问，把举证责任推给对方；适合「反问施压」。
 - 《It is for our children's safety that we speak. It is for our families' well-being that we speak.》— It is...that 强调句 + 首语重复，节奏递进、情感收束；适合「结论呼吁」。
 
 **重点难点**
+
 - "which means every additional minute of darkness directly increases the chance of a collision" 中 which 指代前面整句而非单个名词，学生常误用 that 或漏掉逗号；指代整句只能用 , which。
 - "can you honestly claim that..." 情态动词 can 在此表「有资格/说得出口吗」，是反问施压而非能力；若换成 could 会削弱当下质问的语气。
 - "Surely no schedule is worth this price." 中 surely 是情态副词（Modalisation），表达「想必您也认同」，比 I think 更含蓄有力；学生易误加 that 或写成 Surely no schedule worth，漏掉 be 动词。
@@ -289,12 +295,14 @@ Nous vous exhortons donc, Madame la Ministre, à appuyer le déplacement de l'Ha
 全文四段，体裁为「致部长公开信」：第1段以呼语 "Madame la Ministre" 建立收件人并抛出立场；第2、3段用 D'abord / Ensuite 并列两条论据，段内按「数据→Pourquoi?→Imaginez 举例→反问」推进（Approfondir）；第4段用 "C'est pour... que nous parlons" 首语重复（Anaphore）三连收尾并呼吁行动。
 
 **好词好句型**
+
 - 《Nous, élèves du Québec, croyons fermement que ce changement protégerait des vies et renforcerait nos communautés.》— 同位语 "Nous, élèves du Québec," 亮身份，条件式 protégerait / renforcerait 表「将会」的假设主张；适合「引言抛立场」。
 - 《Il ne s'agit pas d'une opinion, mais d'un fait documenté : lorsque l'Halloween tombe un soir de semaine, les accidents mortels impliquant des enfants augmentent de 83 %》— "Il ne s'agit pas de... mais de..." 把观点升格为事实，冒号后接数据；适合「因果推导」立论。
 - 《Madame la Ministre, pouvez-vous honnêtement prétendre que la commodité pèse plus lourd qu'une seule vie d'enfant ?》— 呼语 + 反问，pouvez-vous prétendre 把举证责任推给对方；适合「反问施压」。
 - 《C'est pour la sécurité de nos enfants que nous parlons. C'est pour le bien-être de nos familles que nous parlons.》— C'est...que 强调句 + 首语重复，层层递进收束；适合「结论呼吁」。
 
 **重点难点**
+
 - "ce qui serait absolument irréaliste un mardi soir" 中 ce qui 指代前整句，且用条件式 serait 表假设评价；学生常误写 qui 或误用直陈式 est，失去「设想」语气。
 - "Vous devez assurément convenir qu'aucun horaire ne vaut ce prix." 中 devoir 表「理应」，后接虚拟式 ne vaut（此处 vaut 为直陈，但 aucun...ne 结构易错）；学生易漏 ne 或误加 pas，注意 aucun 后只配 ne。
 - "Ne souhaiteriez-vous pas que chaque famille vive de tels moments ?" 主句条件式表委婉反问，从句 que 后必须用虚拟式 vive；学生常误写 vit，这是条件式+虚拟式连用的高频失分点。

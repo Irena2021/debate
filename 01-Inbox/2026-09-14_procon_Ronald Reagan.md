@@ -588,12 +588,14 @@ En conclusion, la présidence de Reagan mérite un verdict positif. Ses réforme
 **结构分析**：全文四段，按「引言抛立场—经济论据—外交论据—结论回扣」推进。引言用 praised by admirers / criticized by detractors 摆出对立面，再用 This essay argues that... 明确立场；两个主体段各以 First / Second 领起，段内用因果链（lower tax rates → more capital → consumption and hiring → prosperity）和 Imagine a world where... 的反事实施压；结论用 Although critics rightly point to... 先让步再收束。
 
 **好词好句型**：
+
 - 《This essay argues that Reagan's presidency should be judged a success, since his economic policies revived growth and his diplomacy helped end the Cold War.》— 用 This essay argues that... + since 引出两条理由，立场句和预告分论点一次完成；套用到「引言抛立场」。
 - 《The causal chain is clear, for lower tax rates left businesses and families with more capital, which fueled consumption and hiring, and thus sustained prosperity for nearly a decade.》— for 引出原因，which 承接前句，and thus 收出结果，一条完整因果链；套用到「因果推导」。
 - 《Imagine a world where this pressure and diplomacy had never taken place: the division of Europe might have persisted for decades.》— 用 Imagine... 加冒号加 might have persisted 的反事实假设，逼读者设想反面后果；套用到「反问/假设施压」。
 - 《Although critics rightly point to deficits and social costs, these must be weighed against the prosperity and peace he helped create.》— Although 先承认对方有理，must be weighed against 再拉回己方标准；套用到「结论让步后呼吁」。
 
 **重点难点**：
+
 - 关系从句 which 的先行词判断：which fueled consumption and hiring 承接的是前面整件事（税率低使企业家庭留有更多资本），不是只指 families，写时要确认 which 指代对象，否则逻辑会断。
 - 情态动词 must 的语气：any fair judgment must weigh both... 和 these must be weighed against... 里的 must 表「必须、理应」，是论证性义务，不是命令读者，别误用成 should 而削弱力度。
 - 反事实条件句结构：Imagine a world where this pressure and diplomacy had never taken place: the division of Europe might have persisted... 主句用 might have persisted，从句用 had never taken place，属过去反事实；学生常写成 would persist，时态就错了。
@@ -603,12 +605,14 @@ En conclusion, la présidence de Reagan mérite un verdict positif. Ses réforme
 **结构分析**：全文四段，按「引言立论—经济论据—外交论据—结论定评」展开。引言用 loué par ses partisans / critiqué par ses détracteurs 摆出两派，再用 Ce texte soutient que... 亮明立场；主体段以 D'abord / Ensuite 分段，段内靠因果链（taux plus bas → davantage de capitaux → consommation et embauche → prospérité）和 Imaginez un monde où... 的反事实假设推进；结论用 Même si les critiques soulignent... 先让步，再以 doivent être pesés face à... 收束。
 
 **好词好句型**：
+
 - 《Ce texte soutient que la présidence de Reagan doit être considérée comme une réussite, puisque ses politiques économiques ont relancé la croissance et que sa diplomatie a contribué à mettre fin à la guerre froide.》— soutient que + 两个 puisque/que 并列理由，一句完成立场与预告；套用到「引言抛立场」。
 - 《La chaîne causale est claire, car des taux plus bas laissent aux entreprises et aux familles davantage de capitaux, ce qui alimente la consommation et l'embauche, et donc soutient la prospérité pendant près d'une décennie.》— car 引原因，ce qui 承接整句，et donc 收结果，因果链清晰；套用到「因果推导」。
 - 《Imaginez un monde où cette pression et cette diplomatie n'auraient jamais eu lieu : la division de l'Europe aurait pu persister pendant des décennies.》— 命令式 Imaginez + où 从句 + 条件式过去时 n'auraient jamais eu lieu / aurait pu persister，构成反事实施压；套用到「假设施压」。
 - 《Même si les critiques soulignent à juste titre les déficits et les coûts sociaux, ceux-ci doivent être pesés face à la prospérité et à la paix qu'il a aidé à créer.》— Même si 先让步，ceux-ci 回指前项，doivent être pesés face à 拉回己方标准；套用到「结论让步后呼吁」。
 
 **重点难点**：
+
 - ce qui 关系从句：ce qui alimente la consommation 中的 ce qui 指代前面整段事实（低税率让企业家庭留有更多资本），不是单一名词；若换成 qui 就会错指 capitaux，学生最易混。
 - 虚拟式与直陈式区分：Même si les critiques soulignent... 用直陈式 soulignent，因为 même si 表事实让步；若用 bien que 则须虚拟式 bien que les critiques soulignent（此处形式相同，但 bien qu'ils soient... 类结构要变），别把两者语气混用。
 - 条件式过去时：n'auraient jamais eu lieu 与 aurait pu persister 搭配，表「过去本可能」的反事实；学生常写成 n'avaient jamais eu lieu / pouvait persister，就丢掉了假设语气。
@@ -647,12 +651,14 @@ En conclusion, nous vous exhortons à prioriser la prévention contre la drogue 
 全文采用书信体，共四段：称呼语直接锁定收件人（Ms. Johnson），第一段交代背景、亮明身份（the youth of Springfield）并抛出核心诉求（demand action）；第二、三段以 Firstly / Secondly 并列展开两条论证线，每段内部走「主张→因果解释→数据/立法例证→假设情景→反问施压」的固定链条；末段用三个 It is for... that... 排比收束并发出行动呼吁。体裁工具上，通篇用 Interpellation（反复直呼 Ms. Johnson）维持对话感，用 Anaphore（It is for our health / future / community that...）强化结尾气势，用 Modalisation（must, cannot afford to, absolutely crucial）层层加重语气。
 
 **好词好句型**
+
 - 《It is for this reason that we, the youth of Springfield, address you directly, Ms. Johnson, to demand action.》— 用 It is for this reason that 把前文背景顺势引向诉求，同位语 the youth of Springfield 亮明身份、增强代表性；适合「引言抛立场」时交代写信目的。
 - 《This is because when government invests in prevention, education, and enforcement simultaneously, it creates a powerful deterrent and support system.》— This is because 直接开启因果链，when 从句 + 三项并列把抽象主张拆成可操作机制；适合「因果推导」段的第一句。
 - 《Can you truly claim, Ms. Johnson, that our current efforts are sufficient when we see addiction rising?》— 反问句 + 插入呼语 + when 事实从句，把举证责任推给对方；适合「反问施压」，逼读者表态。
 - 《It is for our health that we speak. It is for our future that we act. It is for our community that we demand change.》— 三个强调句排比，结构一致、动词递进（speak→act→demand change）；适合「结论呼吁」制造节奏和收束力。
 
 **重点难点**
+
 - 强调句 It is for... that... 中 that 后必须接完整句子，且被强调部分用介词短语时不能换成 which；学生常写成 It is for our future which we act，属结构错误。
 - 情态动词语气要分级：cannot afford to be complacent 表「承担不起后果」，must acknowledge 表「不得不承认」，比 should 更硬；若全篇只用 should，说服力会明显下降。
 - 反问句 Can you truly claim...? 是修辞性提问，句末用问号但不需要对方回答，也不能与间接疑问语序混用（不可写成 Can you truly claim that are our efforts sufficient?）。
@@ -663,12 +669,14 @@ En conclusion, nous vous exhortons à prioriser la prévention contre la drogue 
 全文为致市长书信，共四段：称呼语 Monsieur le Maire de la Ville de Québec 直接定位收件人，首段铺陈背景、以 En tant que jeunes 表明身份并抛出 exiger des actions concrètes；主体两段用 D'abord / Ensuite 并列推进，每段按「主张→Lorsque 因果句→数据或立法例证→Imaginez / Supposez 假设情景→Comment pouvons-nous... 反问」展开；末段以三个 C'est pour... que... 排比收尾并发出 Agissez maintenant 的呼吁。体裁工具上，反复呼语 Monsieur le Maire 构成 Interpellation，C'est pour... que... 构成 Anaphore，Modalisation（il est crucial que、Nous ne pouvons pas nous permettre）逐步加重语气。
 
 **好词好句型**
+
 - 《C'est pourquoi nous nous adressons directement à vous, Monsieur le Maire, pour exiger des actions concrètes.》— C'est pourquoi 承接前文背景、自然引出诉求，exiger 比 demander 语气更强；适合「引言抛立场」时点明写信目的。
 - 《Lorsque le gouvernement investit simultanément dans la prévention, l'éducation et l'application de la loi, il crée un système de dissuasion et de soutien puissant.》— Lorsque 引导时间—条件从句，三项并列把抽象主张拆成具体机制；适合「因果推导」段首句。
 - 《Pouvez-vous vraiment affirmer que nos efforts actuels sont suffisants alors que la dépendance augmente ?》— 反问 + alors que 对比从句，把「现状恶化」与「对方主张」并置施压；适合「反问施压」。
 - 《C'est pour notre santé que nous parlons. C'est pour notre avenir que nous agissons. C'est pour notre communauté que nous exigeons le changement.》— 三个强调句排比，动词递进（parlons→agissons→exigeons le changement）；适合「结论呼吁」制造收束力。
 
 **重点难点**
+
 - 强调句 C'est... que... 中 que 后必须是从句，且被强调成分若为名词短语不能用 qui；学生常误写 C'est pour notre avenir qui nous agissons。
 - 虚拟式触发点：Il est crucial que vous défendiez... 中 défendiez 用虚拟式，因为主句表达必要性/重要性；同类还有 il faut que、il est essentiel que，学生易误用直陈式 défendez。
 - 情态与语式搭配：Nous ne pouvons pas nous permettre d'être complaisants 中 se permettre de + 不定式，且 pouvoir 否定式表「不能、承担不起」，比 devoir 更强调后果；若换成 Nous ne devons pas être complaisants，语气会弱很多。

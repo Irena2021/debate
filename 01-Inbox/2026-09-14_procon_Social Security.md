@@ -213,12 +213,14 @@ En conclusion, la privatisation partielle sauverait la sécurité sociale de l'i
 全文四段，按「引言抛立场—理由一（救制度）—理由二（利个人）—结论呼吁」推进，是标准的议论文骨架。每段先用一句主题句立论，再用数据、专家引语和外国案例做因果链 Approfondir，段末用一句回扣句收束。引言用 "I firmly believe" 直接表态，结论用 "The choice is not between... but between..." 的对举把读者逼到二选一，形成施压式收尾。
 
 **好词好句型**
+
 - 《I firmly believe such accounts would rescue the system and secure better retirements.》— 引言抛立场的高分模板：firmly 强化情态，would 表推测而非绝对断言，两个动词 rescue / secure 并列点出双重好处。可套用到任何「表明立场＋预告两个论点」的开头。
 - 《That is a collapse of nearly 98 percent in the span of just a few generations.》— 把冷冰冰的数字翻译成有冲击力的结论（collapse），再用 in the span of 限定时间，制造紧迫感。适合「数据后加一句定性」的因果推导。
 - 《Personal accounts would not merely patch the system; they would restore its solvency.》— not merely... but/; they would... 的递进句式，把「小修小补」和「彻底解决」对立，段末回扣极有力。适合段落收束句。
 - 《the choice is not between a perfect status quo and a risky reform, but between inevitable benefit cuts and a system that empowers workers.》— 结论呼吁的经典对举：先否定伪选项，再抛出真选项，inevitable 与 empowers 一压一扬。适合结尾施压。
 
 **重点难点**
+
 - 关系从句 that 与 which：原文 "a system that empowers workers" 用 that 引导限定性定语从句，紧贴先行词 system，不能换成逗号＋which，否则变成非限定、语义松散。学生常在这里漏掉 that 或乱加逗号。
 - 情态动词的语气：would 在 "would rescue""would give" 中表「假设性推测」，因为改革尚未发生；若误用 will 就变成绝对保证，论证反而不严谨。注意全篇统一用 would 保持假设语气。
 - 人称对立与泛指：引言用 I firmly believe（作者立场），主体用 workers / retirees（受益者），结论用 Policymakers should（呼吁对象）。学生易混用 we/you，导致立场漂移；此处始终不出现 you，保持客观说服力。
@@ -229,12 +231,14 @@ En conclusion, la privatisation partielle sauverait la sécurité sociale de l'i
 全文四段，遵循「引言抛立场—理由一（救制度）—理由二（利个人）—结论呼吁」的经典议论文结构。每段以主题句开头，随后用数据、专家引语和智利案例展开因果链 Approfondir，段末用一句回扣句收束。引言用条件式 sauverait / assurerait 表态，结论用 « Le choix ne se pose pas entre... mais entre... » 的对举把读者逼入二选一，形成施压式收尾。
 
 **好词好句型**
+
 - 《La privatisation partielle, qui permettrait aux travailleurs de gérer eux-mêmes leur fonds au moyen de comptes personnels, sauverait le régime et assurerait de meilleures retraites.》— 引言抛立场的高分模板：关系从句 qui permettrait 补充说明，主句用条件式 sauverait / assurerait 表假设性推测，两个动词并列预告双重好处。适合「表明立场＋预告论点」的开头。
 - 《Le déséquilibre n'est pas accidentel mais démographique》— 用 n'est pas... mais... 的对举把问题定性，accidentel 与 démographique 一虚一实，一句话点明根源。适合「因果推导」中给问题定性。
 - 《Le problème n'est pas conjoncturel : il s'aggrave mécaniquement à mesure que la génération du baby-boom quitte le marché du travail》— 冒号后展开解释，mécaniquement 强化必然性，à mesure que＋直陈式表随时间推移而加剧。适合「强调问题会恶化」的推进句。
 - 《Le choix ne se pose pas entre un statu quo parfait et une réforme risquée, mais entre des compressions inévitables et un système qui responsabilise les travailleurs.》— 结论呼吁的经典对举：先否定伪选项，再抛出真选项，inévitables 与 responsabilise 一压一扬。适合结尾施压。
 
 **重点难点**
+
 - 条件式（conditionnel）的语气：原文 sauverait、assurerait、permettraient、rendraient 全用条件式，因为改革尚未发生，表「假设性推测」。学生常误用直陈式将来时 sauvera，变成绝对保证，论证反而不严谨；全篇须统一用条件式。
 - 虚拟式与直陈式的区分：关系从句 « un système qui responsabilise les travailleurs » 用直陈式，因为陈述的是事实性功能；若学生误写成 qui responsabilise 之外的虚拟式，则语义出错。注意 « il n'existe plus assez de cotisants pour financer » 中 pour＋不定式表结果，不需虚拟式。
 - 关系代词 qui 与 que 的选择：« la richesse que leurs cotisations auraient pu produire » 中 que 作 produire 的直接宾语，且从句用条件式过去时 auraient pu；学生易误用 qui（qui 只能作主语）。此处 que 不可替换。
@@ -274,12 +278,14 @@ Nous vous exhortons donc, Madame la Ministre, à rejeter la privatisation partie
 全文共四段，采用「致信 + 立场 + 双论点 + 呼吁」的议论文结构：首段以数据引出问题并明确反对立场，第二、三段分别从「加速破产」和「市场风险」两个角度展开论证，末段提出替代方案并发出呼吁。体裁工具上，开篇用 "Dear Madam Secretary" 建立 Interpellation（呼应收件人），第二、三段用 "First... Second..." 形成递进，末段用 "It is for... that we speak" 三连 Anaphore（首语重复）强化情感，全篇用 "would"、"could"、"should" 等 Modalisation（情态色彩）保持论证的谨慎与说服力。
 
 **好词好句型**
+
 - 《We, the students of Quebec, write not as economists but as citizens who will inherit whatever you decide.》— 用 "not as... but as..." 对比句式亮明身份与立场，既谦逊又有力；可套用于「引言抛立场」，尤其适合写给决策者的信。
 - 《This is arithmetic: the program already spends more than it receives, so removing even a fraction of payroll taxes inevitably shrinks the pool meant for future retirees.》— 用 "This is arithmetic:" 把复杂论证简化为不可辩驳的事实，再用 "so" 引出因果链；可套用于「因果推导」，让论证显得冷静有力。
 - 《Madam Secretary, can you honestly present a plan that borrows hundreds of billions to save a system it would bankrupt?》— 用反问句施压，把对方立场推向荒谬；可套用于「反问施压」，在段落结尾制造冲击。
 - 《It is for our parents that we speak. It is for our future that we speak. It is for the dignity of every retiree that we speak.》— 用 "It is for... that..." 强调句 + 三连首语重复，层层推进情感；可套用于「结论呼吁」，让结尾有节奏感和号召力。
 
 **重点难点**
+
 - "whatever you decide" 中的 whatever 引导名词性从句，相当于 "anything that"，学生常误用 "whatever" 与 "whichever"；这里强调「无论你们决定什么」，语气比 "what" 更强。
 - "would have required" 与 "would have been insolvent" 是虚拟条件句中的过去完成时，表示对过去未发生情况的假设；学生容易漏掉 "have" 或误用 "will"，要注意与 "if" 从句的搭配。
 - "should her entire old age depend on that timing?" 是虚拟条件句的倒装省略形式，等于 "if her entire old age should depend..."；学生常不熟悉这种倒装，写作中可用来制造正式、有力的反问。
@@ -290,12 +296,14 @@ Nous vous exhortons donc, Madame la Ministre, à rejeter la privatisation partie
 全文共四段，采用「致信 + 立场 + 双论点 + 呼吁」的议论文结构：首段以数据引出问题并明确反对立场，第二、三段分别从「加速破产」和「市场风险」两个角度展开论证，末段提出替代方案并发出呼吁。体裁工具上，开篇用 "Madame la Ministre" 建立 Interpellation（呼应收件人），第二、三段用 "D'abord... Ensuite..." 形成递进，末段用 "C'est pour... que nous parlons" 三连 Anaphore（首语重复）强化情感，全篇用条件式 "aurait"、"seraient"、"devrait" 等 Modalisation（情态色彩）保持论证的谨慎与说服力。
 
 **好词好句型**
+
 - 《Nous, jeunes du Québec, ne vous écrivons pas en économistes, mais en citoyens qui hériteront de vos décisions.》— 用 "ne... pas... mais..." 对比句式亮明身份与立场，既谦逊又有力；可套用于「引言抛立场」，尤其适合写给决策者的信。
 - 《Le régime dépense déjà plus qu'il ne reçoit, de sorte que retirer ne serait-ce qu'une fraction des cotisations rétrécit inévitablement la réserve destinée aux futurs retraités.》— 用 "de sorte que" 引出因果链，再用 "ne serait-ce qu'une fraction" 强调「哪怕只是一小部分」；可套用于「因果推导」，让论证显得冷静有力。
 - 《Madame la Ministre, pouvez-vous honnêtement présenter un plan qui emprunte des centaines de milliards pour ruiner le régime qu'il prétend sauver ?》— 用反问句施压，把对方立场推向荒谬；可套用于「反问施压」，在段落结尾制造冲击。
 - 《C'est pour nos parents que nous parlons. C'est pour notre avenir que nous parlons. C'est pour la dignité de chaque retraité que nous parlons.》— 用 "C'est... que..." 强调句 + 三连首语重复，层层推进情感；可套用于「结论呼吁」，让结尾有节奏感和号召力。
 
 **重点难点**
+
 - "de sorte que" 引导结果从句，后面用直陈式；学生常与 "pour que"（目的从句，接虚拟式）混淆，要注意区分「结果」与「目的」。
 - "si 1 % seulement des cotisations avait été détourné" 是过去虚拟条件句（si + plus-que-parfait, 主句条件式过去时），学生容易误用 "si + imparfait" 或漏掉主句的 "aurait été"。
 - "sa vieillesse devrait-elle dépendre de ce hasard ?" 是条件式倒装疑问句，用 "devrait-elle" 代替 "est-ce que sa vieillesse devrait..."；学生常不熟悉这种倒装，写作中可用来制造正式、有力的反问。

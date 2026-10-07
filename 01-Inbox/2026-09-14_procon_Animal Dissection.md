@@ -213,12 +213,14 @@ En conclusion, la dissection animale mérite de rester partie intégrante de l'e
 全文四段，遵循「引言抛立场—理由一—理由二—结论重申」的经典议论文骨架：引言用具体场景（frog on a tray）切入并直接给出 thesis；两个主体段各由一个分论点句领起，再以研究数据、教师引语、假设情境层层 Approfondir；结论回扣立场并提出折中方案。体裁工具上，引言用 "This raises a fundamental question" 制造悬念式过渡，主体用 "First… Second…" 形成 Anaphore 式并列，结尾用 "Rather than abandoning… should preserve" 的对比呼吁收束。
 
 **好词好句型**
+
 - 《This raises a fundamental question: should animal dissection remain a standard practice in schools?》— 用 "raises a fundamental question" 把具体现象拔高为争议议题，再用问句亮出辩题，适合「引言抛立场」前的过渡句。
 - 《This gap matters because it suggests that even well-designed digital substitutes fail to capture what teachers actually observe in the classroom, meaning students who rely solely on simulations may miss the tactile and observational richness that real specimens provide.》— 用 "This gap matters because…" 把数据转成因果链，再以 meaning 引出后果，适合「因果推导」把论据深化一层。
 - 《Suppose a single afternoon quietly determined an entire professional life: such moments are precisely what education should cultivate.》— 用 Suppose 引导假设情境，冒号后一句点题，适合「反问施压/升华论点」。
 - 《If schools removed dissection, they would risk extinguishing these early vocations before they ignite.》— 虚拟条件句 + "risk extinguishing… before they ignite" 的比喻，适合「结论呼吁」制造紧迫感。
 
 **重点难点**
+
 - "what teachers actually observe in the classroom" 是 what 引导的宾语从句，作 capture 的宾语；学生常误写成 "what do teachers actually observe"，注意从句必须用陈述语序。
 - "meaning students who rely solely on simulations may miss…" 中 meaning 是现在分词作结果状语，逻辑主语是前整句；学生易把它当谓语动词而写成 "means"，要分清分词与谓语。
 - "If schools removed dissection, they would risk…" 是虚拟条件句（与现在事实相反），主句用 would + 动词原形；学生常误用 will，要记住假设非真实情况时不能用 will。
@@ -229,12 +231,14 @@ En conclusion, la dissection animale mérite de rester partie intégrante de l'e
 全文四段，与英文版同构：引言以 "une grenouille conservée sur un plateau, un scalpel à la main" 的具体画面切入，随即用 "À mon avis, elle doit être maintenue" 亮明立场；两个主体段分别以 "D'abord…" "Ensuite…" 领起，每段先给分论点，再以研究数据、教师引语、假设情境 Approfondir；结论用 "En conclusion" 重申并给出 "Plutôt que d'abandonner… devraient la préserver" 的折中呼吁。体裁工具上，引言用 "Ce débat soulève une question fondamentale" 制造过渡，主体用 D'abord/Ensuite 形成 Anaphore 式并列，结尾用 "Si les écoles supprimaient…" 的虚拟假设施压。
 
 **好词好句型**
+
 - 《Ce débat soulève une question fondamentale : la dissection animale doit-elle rester une pratique courante à l'école ?》— 用 "soulève une question fondamentale" 把现象拔高为议题，再用主谓倒装问句亮辩题，适合「引言抛立场」。
 - 《De fait, une étude de 2022 a révélé que 83 pour cent des enseignants interrogés en Suisse estimaient que la dissection est un élément précieux de l'enseignement de la biologie, tandis que 70 pour cent désapprouvaient l'idée que les alternatives valent autant que les animaux.》— 用 "De fait" 引出数据，tandis que 形成对比，适合「因果推导/数据支撑」。
 - 《Si les écoles supprimaient la dissection, elles risqueraient d'éteindre ces vocations naissantes avant même qu'elles ne s'allument.》— 虚拟条件句 + "avant même qu'elles ne s'allument" 的比喻，适合「结论呼吁」制造紧迫感。
 - 《La dissection n'est donc pas un simple rituel, mais un outil pédagogique riche.》— "non pas… mais…" 的对比句式收束段落，适合「段末点题」。
 
 **重点难点**
+
 - "une étude de 2022 a révélé que 83 pour cent des enseignants interrogés en Suisse estimaient que…" 中主句是过去时，从句用 imparfait 表示同时或后续，学生易误用 présent；注意时态配合。
 - "avant même qu'elles ne s'allument" 中 "ne" 是赘词（ne explétif），不表否定，只用于 avant que 等从句；学生常误以为是否定而漏写或误解。
 - "Si les écoles supprimaient la dissection, elles risqueraient d'éteindre…" 是虚拟条件句（与现在事实相反），si 从句用 imparfait，主句用条件式现在时；学生常误在 si 从句用条件式，要记住 si 后不用条件式。
@@ -273,12 +277,14 @@ Nous vous demandons donc d’agir avec détermination. C’est pour notre santé
 全文共四段：称呼+引言段先承认「不要求全面禁止」，再抛出核心诉求（guaranteed alternative），并用 "We, the students of Quebec" 与直接呼语 "Minister" 建立写信人身份与收件人意识。主体两段各由一个分论点驱动：第一段用「课程标准并不强制」+「学生被推离科学」的因果链，第二段用「替代方案有效且省钱」+「健康风险」的因果链，段内均以反问施压。结尾段用 "It is for our health that we speak." 三句首语重复（Anaphore）收束，再落到三个具体行动要求。
 
 **好词好句型**
+
 - 《We write to you not to ban this practice outright, but to demand that every student be guaranteed a genuine, well-funded alternative.》— 用 not to...but to... 先让步再立论，避免立场过激；"be guaranteed" 被动式把诉求写成「权利」而非「请求」。可套用在「引言抛立场」：先排除极端做法，再提出可执行要求。
 - 《Because these major standards do not mandate dissection, a student who objects on ethical grounds is not missing essential content; rather, it is the rigid insistence on a single method that pushes them away》— Because 引导原因，rather 引出真正归因，并用 it is...that 强调句把责任锁定在「死守单一方法」。可套用在「因果推导」：先给客观依据，再用 rather 翻转归因。
 - 《Minister, can you truly defend a system that turns curious minds away over a method that no major curriculum requires?》— 呼语+反问，把对方逼到必须辩护的位置；over 表「因为」。可套用在「反问施压」：呼语开头，反问句尾，中间塞入对方难以否认的事实。
 - 《It is for our health that we speak. It is for our conscience that we speak. It is for our future that we speak.》— 三句同构强调句构成首语重复，节奏强、情绪递进。可套用在「结论呼吁」：用同一句型替换关键词，形成排比后再接具体行动。
 
 **重点难点**
+
 - "demand that every student be guaranteed..."：demand that 后接虚拟语气，动词用原形 be，不能写 is/was。学生常误写成 "demand that every student is guaranteed"。
 - "it is the rigid insistence on a single method that pushes them away"：这是 it is...that 强调句，去掉后原句仍成立（the rigid insistence pushes them away）。学生易把它和 "it is...which" 混用，或漏掉 that。
 - "can you truly defend a system that turns curious minds away..."：情态动词 can 在此不是「能力」而是「道义上能否」，配合反问表达施压；truly 是情态色彩词，加强质问。学生常把 can 只理解为「能不能做到」，导致语气变弱。
@@ -289,12 +295,14 @@ Nous vous demandons donc d’agir avec détermination. C’est pour notre santé
 全文四段：称呼+引言段先声明「不是要禁止」，再提出「une véritable alternative, reconnue et financée」，并用 "Aucun jeune ne devrait..." 立起道义立场。主体两段各承担一个分论点：第一段用「三大课程体系都不强制」推出「学生被排除并非因为缺内容」，第二段用「替代方案有效+可重复+无甲醛」推出「反对理由不成立」，两段都以 "Monsieur le Ministre" 呼语+反问收尾。结尾段用 "C'est pour notre santé que nous parlons." 三句首语重复（Anaphore）推进，再列出三个行动要求。
 
 **好词好句型**
+
 - 《Nous vous écrivons non pas pour interdire cette pratique, mais pour exiger que chaque élève ait accès à une véritable alternative, reconnue et financée.》— non pas...mais pour... 先让步再提要求；exiger que 后接虚拟式 ait，语气正式。可套用在「引言抛立场」：先排除极端主张，再提出具体权利。
 - 《L'élève qui s'y oppose pour des raisons éthiques ne manque aucun contenu essentiel ; c'est plutôt l'entêtement à imposer une méthode unique qui l'éloigne, ce qui entraîne l'abandon des cours de science optionnels par certains.》— 用 c'est...qui 强调句把责任归给「死守单一方法」，再用 ce qui 关系从句引出后果。可套用在「因果推导」：先否定错误归因，再用强调句指出真正原因。
 - 《Monsieur le Ministre, pouvez-vous défendre un système qui décourage des esprits curieux à cause d'une méthode qu'aucun programme majeur n'exige ?》— 呼语+反问，pouvez-vous 表道义质问；à cause de 引原因。可套用在「反问施压」：呼语开头，反问收尾，中间放对方难以反驳的事实。
 - 《C'est pour notre santé que nous parlons. C'est pour notre conscience que nous parlons. C'est pour notre avenir que nous parlons.》— 三句同构强调句构成首语重复，层层推进。可套用在「结论呼吁」：固定句型替换关键词，形成排比后接行动要求。
 
 **重点难点**
+
 - "pour exiger que chaque élève ait accès..."：exiger que 后接虚拟式，用 ait 而非 a。学生常直接写 "exige que chaque élève a accès"，这是典型错误。
 - "c'est plutôt l'entêtement à imposer une méthode unique qui l'éloigne, ce qui entraîne..."：前半是 c'est...qui 强调句，后半 ce qui 指代整个前面的事实作主语。学生易把 ce qui 写成 qui 或 que，导致句子无主语。
 - "une méthode qu'aucun programme majeur n'exige"：关系从句中否定用 ne...pas 时，这里只出现 n'（ne 省略 pas 的书面用法），且主语 aucun programme 后动词用单数 exige。学生常漏掉 n' 或误用复数 exigent。

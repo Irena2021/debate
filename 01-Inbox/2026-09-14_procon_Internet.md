@@ -213,12 +213,14 @@ En conclusion, Internet transforme incontestablement notre façon de lire, de m�
 全文共四段，采用「引言立论—理由一—理由二—结论呼吁」的经典议论文框架：引言用反问抛出问题并明确立场，两个主体段各以一个分论点开头（First… / Second…），段内按「机制—证据—后果」推进，结论回扣三个关键词并给出行动呼吁。体裁工具上，引言用反问（could a tool built to share knowledge be quietly degrading the minds that use it?）制造张力，主体段用因果链层层深入（because… so… The consequence is…），结论用 not… but… 的对比结构收束。
 
 **好词好句型**
+
 - 《could a tool built to share knowledge be quietly degrading the minds that use it?》— 用反问把全文核心矛盾压缩成一句，且 quietly 一词暗示「不易察觉的危害」，比直接陈述更有压迫感；可套用在「引言抛立场」，先问再答。
 - 《The Internet therefore does not merely distract us; it erodes the very faculties on which clear judgment depends.》— not merely… it… 的递进否定，把「分心」升级为「侵蚀判断力」，very 加强语气；可套用在「因果推导」段末，把具体危害拔高到根本层面。
 - 《The Internet thus trades durable competence for fragile convenience.》— trade A for B 结构对仗工整，durable 与 fragile 形成反差，一句话概括整段；可套用在「段落收束」，用一组对比词总结代价。
 - 《This does not mean we must reject the Internet, but we must use it with lucidity and restraint》— not… but… 先让步再主张，避免结论走极端；可套用在「结论呼吁」，先排除误解再提出要求。
 
 **重点难点**
+
 - 《the very faculties on which clear judgment depends》— 介词 + which 引导的定语从句，on which 不能换成 that，因为 depend on 的介词被提前；学生常漏掉介词或误用 that，写作时要先判断动词搭配。
 - 《could a tool built to share knowledge be quietly degrading…》— 情态动词 could 在此表推测性反问，不是过去式；若换成 can 会变成一般能力疑问，失去「是否可能」的委婉施压语气。
 - 《This does not mean we must reject the Internet, but we must use it…》— must 表「必须」，语气强；若想更委婉可用 should，但此处作者刻意用 must 强调责任，学生需根据立场强弱选择情态动词。
@@ -229,12 +231,14 @@ En conclusion, Internet transforme incontestablement notre façon de lire, de m�
 全文四段，遵循「引言—论据一—论据二—结论」的规范结构：引言以否定式开场（Rares sont les observateurs qui nieraient…）确立共识，再用反问（pourrait-il dégrader… ?）引出立场；两个主体段分别以 D’abord… / Ensuite… 开头，段内按「机制—例证—后果」展开；结论用 En conclusion 收束，并以让步—主张结构（Cela ne signifie pas… mais bien…）提出行动。体裁工具上，引言用反问施压，主体段用因果连接词（car, parce que, donc）串联逻辑，结论用排比（En fragmentant… en affaiblissant… en nous poussant…）强化呼吁。
 
 **好词好句型**
+
 - 《un outil conçu pour partager le savoir pourrait-il dégrader en silence les esprits qui l’utilisent ?》— 条件式 pourrait-il 构成委婉反问，en silence 暗示危害隐蔽，比直陈更有张力；可套用在「引言抛立场」，用条件式反问引出论点。
 - 《Internet ne nous distrait donc pas seulement ; il érode les facultés mêmes dont dépend un jugement lucide.》— ne… pas seulement 的递进否定，mêmes 加强「正是这些能力」，dont 引导关系从句；可套用在「因果推导」段末，把危害提升到根本层面。
 - 《Internet échange donc une compétence durable contre un confort fragile.》— échanger A contre B 结构对仗，durable 与 fragile 形成反差，一句概括全段；可套用在「段落收束」，用对比词总结代价。
 - 《Cela ne signifie pas qu’il faille rejeter Internet, mais bien qu’il faut l’utiliser avec lucidité et retenue》— 先让步再主张，faille 用虚拟式表「应当」的委婉，mais bien 加强转折；可套用在「结论呼吁」，先排除误解再提要求。
 
 **重点难点**
+
 - 《les facultés mêmes dont dépend un jugement lucide》— dont 代替 de + 先行词，此处 dépendre de 的介词被提前；学生常误用 que 或 duquel，需先确认动词搭配是 dépendre de。
 - 《Cela ne signifie pas qu’il faille rejeter Internet》— 否定主句后接虚拟式 faille，因为「不意味着」带有主观判断色彩；若写成 qu’il faut 会失去虚拟式的委婉与正式感。
 - 《pourrait-il dégrader en silence les esprits qui l’utilisent ?》— 条件式 pourrait 表推测性反问，不是过去将来；若换成 peut 会变成一般能力疑问，失去「是否可能」的委婉施压语气。
@@ -273,12 +277,14 @@ C'est pour nos esprits que nous parlons. C'est pour notre avenir que nous parlon
 全文四段，采用「公开信 + 问题—后果—呼吁」的论说结构：首段以 ARPANET 背景切入，用 "We are not here to reject... we are here to demand..." 亮明立场并呼应收件人；第二、三段各以一个领域（心智 / 基本能力）展开，段内用 "First... Second..." 标记，靠 "This matters enormously because... The mechanism is not mysterious... Worse still..." 层层加深因果；末段用 "It is for... that we speak" 三连首语重复推向高潮，最后以 "Act now, Mr. Minister" 直接施压。体裁工具上，反复出现 "Mr. Minister" 的 Interpellation、反问句施压、以及 "Can you honestly claim... We think not" 的情态对立。
 
 **好词好句型**
+
 - 《We are not here to reject technology; we are here to demand that you confront its documented harms.》— 用 not... but 式对举先排除误解再抛要求，立场干净有力；可套用在「引言抛立场」，先否认极端再提出主张。
 - 《The mechanism is not mysterious: when a screen constantly offers hyperlinks, notifications, and the promise of something new, the brain learns to treat every text as a stepping stone rather than a destination》— 冒号后把抽象因果拆成具体机制，stepping stone / destination 的比喻让论证可感；可套用在「因果推导」，用 "The mechanism is..." 引出过程解释。
 - 《Can you honestly claim, Mr. Minister, that a generation trained to skim is being prepared for citizenship? We think not.》— 反问 + 自答，把压力直接给到收件人；可套用在「反问施压」，句末用 "We think not" 收束。
 - 《It is for our minds that we speak. It is for our future that we speak. It is for our dignity as learners that we speak.》— It is... that 强调句 + 三连首语重复，节奏递进；可套用在「结论呼吁」，把核心价值排比后接行动句。
 
 **重点难点**
+
 - "the deep, linear processing that builds understanding never occurs" 中 that 引导定语从句修饰 processing，谓语是 never occurs；学生易误把 builds 当主句谓语，注意主句主语是 processing。
 - "demand that you confront its documented harms" 中 demand that 后接动词原形 confront（虚拟语气），不能写成 confronts；同类词还有 insist/suggest/require。
 - "Can you honestly claim... We think not." 反问并非真要答案，而是施压；若写成 "Can you...? Yes/No" 会削弱语气，注意反问后直接给判断。
@@ -289,12 +295,14 @@ C'est pour nos esprits que nous parlons. C'est pour notre avenir que nous parlon
 全文四段，是典型的「致部长公开信 + 递进论证」：首段用 ARPANET 背景引入，以 "Nous ne rejetons pas... nous exigeons..." 对举亮立场，并用 "C'est pourquoi nous nous adressons à vous" 完成呼应收件人；第二、三段分别以 "D'abord... Ensuite..." 领起，段内靠 "Cela est d'autant plus grave que... Pire encore... Autrement dit..." 把因果不断加深；末段用 "C'est pour... que nous parlons" 三连首语重复推向高潮，最后 "Agissez maintenant, Monsieur le Ministre" 直接呼吁。体裁工具包括反复的 Interpellation（Monsieur le Ministre）、反问施压、以及 "Nous en doutons fortement" 的情态表态。
 
 **好词好句型**
+
 - 《Nous ne rejetons pas la technologie; nous exigeons que vous preniez acte de ses méfaits documentés.》— 先否定再要求，exiger que 后接虚拟式 preniez，立场鲜明；可套用在「引言抛立场」，用 ne... pas / mais 式对举。
 - 《Cela est d'autant plus grave que les lecteurs de textes numériques survolent davantage et retiennent moins que ceux qui lisent sur papier》— d'autant plus... que 把论点升级并接比较级，逻辑紧凑；可套用在「因果推导」，强调后果严重性。
 - 《ce n'est pas seulement la lecture qui s'appauvrit : c'est la pensée elle-même qui perd sa profondeur》— 冒号 + 强调结构 ce n'est pas... qui / c'est... qui，把问题从表层推到本质；可套用在「深化论点」，做递进转折。
 - 《C'est pour nos esprits que nous parlons. C'est pour notre avenir que nous parlons. C'est pour notre dignité d'apprenants que nous parlons.》— 强调句 + 三连首语重复，节奏强；可套用在「结论呼吁」，排比后接 "Agissez maintenant"。
 
 **重点难点**
+
 - "nous exigeons que vous preniez acte" 中 exiger que 后必须用虚拟式（preniez），不能写 prenez；同类还有 demander que、souhaiter que。
 - "les GPS font atrophier nos compétences" 是 faire + 不定式结构，表示「使……发生」，注意 faire 后动词不变位；学生易误写成 font atrophient。
 - "est-ce là le progrès que vous souhaitez défendre?" 中 là 指代前文，que 引导定语从句修饰 progrès；反问用于施压而非求答，若改成陈述会失去力度。

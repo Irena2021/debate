@@ -213,12 +213,14 @@ En conclusion, accueillir les Jeux olympiques en vaut incontestablement la peine
 全文共四段，采用「引言抛立场—理由一—理由二—结论呼吁」的经典议论文框架。引言用 "Yet behind the torch and the medals lies a harder question" 制造悬念后立刻用 "Hosting the Olympics is ultimately beneficial because..." 亮明立场并预告两条理由。两个主体段各由一个分论点句领起（First... / Second...），随后用数据、引语、历史案例层层展开，段末用 "Because... / Since..." 回扣论点。结论段用 "In conclusion" 收束，并以 "Of course, careful planning is essential, but..." 做让步后重申立场，形成完整的论证闭环。
 
 **好词好句型**
+
 - 《Yet behind the torch and the medals lies a harder question: does hosting the Olympic Games truly benefit the city and country that welcome them?》— 用完全倒装 "behind... lies..." 把抽象问题具象化，再用问句引出争议，适合「引言抛出争议话题」。
 - 《Hosting the Olympics is ultimately beneficial because it stimulates tourism and local economies, and because it strengthens a nation's global standing and sense of pride.》— 用 "because... and because..." 并列两个原因，一句话预告全文两条理由，适合「引言亮明立场并预告分论点」。
 - 《Because tourism revenue and job creation are concrete and measurable, hosting the Games is economically justified.》— 用 "Because + 事实, 结论" 的因果链把数据和论点锁死，适合「段末因果推导、回扣分论点」。
 - 《Since this pride and international recognition reinforce one another, the Games deliver benefits that far exceed their cost.》— "Since... reinforce one another" 表达双向促进，结尾用 "far exceed their cost" 强化比较，适合「结论段升华并回扣成本收益」。
 
 **重点难点**
+
 - 倒装结构 "behind the torch and the medals lies a harder question"：主语是 "a harder question"，谓语 "lies" 提前，学生常误写成 "lies a harder question" 后接复数或漏掉倒装，注意主语单复数决定动词形式。
 - "does hosting... truly benefit"：疑问句中助动词 "does" 后动词必须用原形 "benefit"，学生易误写 "benefits"；同时 "truly" 这类副词位置应在助动词与动词之间。
 - "Because tourism revenue and job creation are concrete and measurable, hosting the Games is economically justified."：主句主语是动名词短语 "hosting the Games"，谓语用单数 "is"；学生易受前面复数名词影响误用 "are"。
@@ -229,12 +231,14 @@ En conclusion, accueillir les Jeux olympiques en vaut incontestablement la peine
 全文四段，遵循「引言设问亮立场—理由一—理由二—结论呼吁」的议论文结构。引言以 "Pourtant, derrière la flamme se cache une question difficile" 制造张力，随即用 "les faits démontrent que... car ils stimulent... et renforcent..." 表明立场并预告两条理由。两个主体段分别以 "D'abord... / Ensuite..." 领起，用数据、引语、历史案例支撑，段末以 "Puisque... / Puisque..." 回扣论点。结论段用 "En conclusion" 收束，并以 "Une planification rigoureuse est essentielle, mais..." 让步后重申立场，结构完整。
 
 **好词好句型**
+
 - 《Pourtant, derrière la flamme se cache une question difficile : accueillir les Jeux profite-t-il réellement à la ville hôte ?》— 用倒装 "derrière... se cache..." 引出争议，再用倒装疑问 "profite-t-il" 强化质问语气，适合「引言抛出争议话题」。
 - 《les faits démontrent que les Jeux demeurent un investissement rentable, car ils stimulent le tourisme et l'économie locale, et renforcent le rayonnement mondial et la fierté nationale d'un pays.》— 用 "car... et..." 并列两个原因，一句话预告全文两条理由，适合「引言亮明立场并预告分论点」。
 - 《Puisque ces revenus et ces emplois sont concrets et mesurables, l'organisation des Jeux se justifie économiquement.》— 用 "Puisque + 事实, 结论" 的因果链把数据和论点锁死，适合「段末因果推导、回扣分论点」。
 - 《Puisque cette fierté et cette reconnaissance internationale se renforcent mutuellement, les Jeux procurent des bénéfices qui dépassent largement leur coût.》— "se renforcent mutuellement" 表达双向促进，"dépassent largement" 强化比较，适合「结论段升华并回扣成本收益」。
 
 **重点难点**
+
 - 倒装结构 "derrière la flamme se cache une question difficile"：主语是 "une question difficile"，谓语 "se cache" 提前，学生常漏掉代词式动词的 "se" 或误配主谓。
 - 倒装疑问 "profite-t-il réellement à la ville hôte"：主语 "il" 与动词间需加连字符 "t-il"，且动词 "profiter à" 后接间接宾语 "à la ville"，学生易误用直接宾语或漏掉 "à"。
 - "Puisque ces revenus et ces emplois sont concrets et mesurables, l'organisation des Jeux se justifie économiquement."：主句主语 "l'organisation" 为单数，谓语用 "se justifie"；学生易受前面复数名词影响误用 "se justifient"。
@@ -273,12 +277,14 @@ En conclusion, nous ne pouvons accepter un projet dont les coûts l'emportent su
 全文共四段，采用「致市长公开信」体裁：引言段用 "We, the students of Quebec, believe..." 抛出立场并直接 Interpellation（"Mr. Mayor"）锁定收件人；两个主体段各以一个分论点开头（财政负担 / 闲置基建），段内用 "Why does this happen? Because..." 构成因果链 Approfondir，并各举 Montreal、Pyeongchang 等实例支撑；结论段用 Anaphore（"It is for our taxes... It is for our neighbourhoods... It is for our future..."）层层加压，最后以祈使句 "refuse to bid" 收束呼吁。
 
 **好词好句型**
+
 - 《We therefore address ourselves to you, Mr. Mayor, because the decision to bid belongs to your office.》— 好在他把「为什么写给你」讲清楚（决策权在你），而不是空喊称呼；可套用在「引言抛立场＋锁定读者」的公开信开头。
 - 《Why does this happen? Because the announced budget functions, in practice, as a fictitious minimum that is consistently overspent, which inevitably leaves the host city responsible for the difference.》— 好在他用设问自答把现象推进到机制（announced budget → fictitious minimum → city pays），是标准的因果推导；可套用在「因果推导」段，把数据升级成解释。
 - 《Can you honestly promise us that this is a price worth paying?》— 好在他用反问把举证责任推回对方（honestly 加重施压），比陈述句更有力；可套用在「反问施压」的段落收尾。
 - 《It is for our taxes that we speak. It is for our neighbourhoods that we speak. It is for our future that we speak.》— 好在用 It is...that... 强调句＋首语重复，三句递进把「我们代表谁」讲透；可套用在「结论呼吁」的排比收束。
 
 **重点难点**
+
 - "the decision to bid belongs to your office" 中 to bid 是不定式作后置定语，学生常误写成 for bid 或 bidding；记住 decision/right/power 后接 to do。
 - "which inevitably leaves the host city responsible for the difference" 是 which 引导的非限制性关系从句，which 指代前面整件事（预算被超支），不是某一个名词；学生易把它误接成指 budget 而写错单复数或逻辑。
 - "Can you honestly promise us that this is a price worth paying?" 中 worth 后接动名词 paying，且此处用反问而非直接命令，语气靠 can you 与 honestly 调节；学生常写成 worth to pay 或直接改成 You must promise，丢掉委婉施压的效果。
@@ -289,12 +295,14 @@ En conclusion, nous ne pouvons accepter un projet dont les coûts l'emportent su
 全文同样四段，体裁为「致市长公开信」：引言段以 "Nous, jeunes du Québec, estimons que..." 表明身份与立场，并用 "C'est pourquoi nous nous adressons à vous, Monsieur le Maire, car la décision... relève de votre charge" 完成 Interpellation 并说明写信理由；两个主体段分别以 "D'abord" 与 "Ensuite" 领起分论点（财政负担 / 基建闲置），段内用 "Pourquoi en est-il ainsi ? Parce que..." 展开因果链，并各举 Montréal、Athènes、Pyeongchang 等例证；结论段用 Anaphore（"C'est pour nos impôts... C'est pour nos quartiers... C'est pour notre avenir..."）递进，最后以祈使句 "refusez de poser votre candidature" 收束。
 
 **好词好句型**
+
 - 《C'est pourquoi nous nous adressons à vous, Monsieur le Maire, car la décision de poser une candidature relève de votre charge.》— 好在用 c'est pourquoi 承接立场、用 car 说明理由，并用 relève de votre charge 点明职权；可套用在「引言抛立场＋锁定读者」的公开信开头。
 - 《Pourquoi en est-il ainsi ? Parce que le budget annoncé fonctionne, en pratique, comme un minimum fictif constamment dépassé, ce qui entraîne inévitablement que la ville hôtesse assume seule la différence.》— 好在用设问自答把现象推进到机制（budget annoncé → minimum fictif → ville assume），ce qui 引出后果；可套用在「因果推导」段，把数据升级成解释。
 - 《Pouvez-vous honnêtement nous promettre que ce prix vaut la peine d'être payé ?》— 好在用反问把举证责任推回对方，honnêtement 加重施压，valoir la peine de 是地道搭配；可套用在「反问施压」的段落收尾。
 - 《C'est pour nos impôts que nous parlons. C'est pour nos quartiers que nous parlons. C'est pour notre avenir que nous parlons.》— 好在用 c'est...que 强调句＋首语重复，三句递进把「我们代表谁」讲透；可套用在「结论呼吁」的排比收束。
 
 **重点难点**
+
 - "ce qui entraîne inévitablement que la ville hôtesse assume seule la différence" 中 entraîner que 后接虚拟式 assume；学生常误用直陈式 assume 之外的时态或漏掉虚拟式，需记住「情感/必要/因果触发词＋que＋虚拟式」。
 - "des infrastructures sportives spécialisées qui n'ont guère d'utilité au-delà des Jeux, ce qui les oblige à les entretenir" 中 ce qui 指代前面整句，les 指 infrastructures；学生易把 ce qui 误写成 qui，导致指代错乱。
 - "Vous ne souhaiteriez assurément pas répéter une erreur aussi coûteuse" 用条件式 souhaiteriez 表委婉与反讽式施压，而非直陈 souhaitez；学生常直接写 Vous ne souhaitez pas，语气变硬且失去礼貌施压效果。

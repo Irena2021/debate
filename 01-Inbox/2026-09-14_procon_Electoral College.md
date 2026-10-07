@@ -213,12 +213,14 @@ En conclusion, le Collège électoral doit être aboli. Il concentre les campagn
 全文共四段，采用「引言抛立场—理由一—理由二—结论呼吁」的经典议论文骨架：首段用 2016 年数据引出争议并直接表态 must be abolished；主体两段各以一个分论点领起（First… / Second…），段内用「专家引语＋数据＋假设读者」层层加深；末段回收两条理由并升级为行动呼吁。体裁工具上，用 Imagine a voter… 呼应收件人（Interpellation），用 The Electoral College thus… / Any system that… 做因果与概括（Approfondir），用 must be abolished、should be considered 等情态表达立场强度（Modalisation）。
 
 **好词好句型**
+
 - 《This raises a fundamental question: is the Electoral College a fair way of electing the president, or should it be scrapped?》— 用 This raises a fundamental question 把事实过渡到争议，再用 or 构成二选一设问，适合「引言抛立场」前的铺垫。
 - 《Imagine a voter in a safely Democratic or Republican state: no candidate ever courts her, because her vote changes nothing in the electoral tally.》— 用 Imagine… 把抽象制度拉到具体个人，冒号后给结果，适合「举例施压／让读者代入」。
 - 《The Electoral College thus distorts the weight of individual votes and reduces a national election to a contest fought in a few battlegrounds.》— thus 明确因果，distorts…and reduces…to… 两个动词并列收束整段，适合「段末因果推导＋总结」。
 - 《It is therefore crucial that Americans replace this archaic mechanism with a direct popular vote.》— It is therefore crucial that… 把结论升级为呼吁，replace A with B 结构干净，适合「结论呼吁」。
 
 **重点难点**
+
 - 《…so small states get extra votes; he states that in presidential elections people in Wyoming have nearly four times the power of people in California, which is antithetical at the most basic level to what we say we stand for as a democracy.》— which 引导的非限制性关系从句指代前面整件事（而非某个名词），学生常误用 that 或漏掉逗号；此处 which 后接 is antithetical to… 才是正确搭配。
 - 《Any system that allows the loser of the popular vote to govern must be considered fundamentally undemocratic.》— allow sb to do 后接 must be considered，情态动词 must 表「必须被认定」，语气比 should 强；学生易写成 must consider（主动），导致主语 Any system 逻辑不通。
 - 《…insisting that you cannot let 538 people decide the fate of a country of 300 million.》— insist that 后从句用陈述语气 you cannot…（表坚持事实），不要误用虚拟式；同时 you 在此为泛指，不是指收件人，学生常把它误解为「你」而写错人称。
@@ -229,12 +231,14 @@ En conclusion, le Collège électoral doit être aboli. Il concentre les campagn
 全文四段，走「引言表态—理由一—理由二—结论呼吁」的路线：首段用 2016 年悖论（perdu le vote populaire… mais a remporté…）引出问题并亮明 il doit être aboli；两个主体段分别以 D'abord… / Ensuite… 领起，段内用专家引语、数据与 Imaginez un électeur… 的呼应收件人手法推进；末段回收两条理由并以 Il est donc crucial que… 发出呼吁。体裁工具上，用 Imaginez… 构成 Interpellation，用 si bien que / de sorte que 搭因果链（Approfondir），用 doit être aboli、doit être considéré 等情态表达立场（Modalisation）。
 
 **好词好句型**
+
 - 《Ce paradoxe soulève une question fondamentale : le Collège électoral est-il un mode équitable d'élection du président, ou faut-il l'abolir ?》— soulève une question fondamentale 把事实转为争议，est-il…ou faut-il… 用倒装构成二选一设问，适合「引言抛立场」。
 - 《Imaginez un électeur d'un État acquis d'avance : aucun candidat ne vient jamais le solliciter, car son vote ne change rien au décompte électoral.》— 命令式 Imaginez 直接呼应收件人，冒号后给结果，适合「举例施压／让读者代入」。
 - 《Le Collège électoral fausse donc le poids des voix individuelles et réduit une élection nationale à un duel livré dans quelques États pivots.》— donc 明示因果，fausse…et réduit…à… 两动词并列收束整段，适合「段末因果推导＋总结」。
 - 《Il est donc crucial que les Américains remplacent ce mécanisme archaïque par un vote populaire direct.》— Il est crucial que 后接虚拟式 remplacent，remplacer A par B 结构地道，适合「结论呼吁」。
 
 **重点难点**
+
 - 《…ce qui est antithétique, au niveau le plus élémentaire, à ce que nous prétendons défendre en tant que démocratie.》— ce qui 指代前面整句内容，后接 est antithétique à…；学生常误用 qui 或漏掉 à，且 ce que nous prétendons défendre 中 défendre 的直接宾语由 ce que 充当，不能再加 le。
 - 《Il est donc crucial que les Américains remplacent ce mécanisme archaïque par un vote populaire direct.》— Il est crucial que 触发虚拟式，必须写 remplacent 而非 remplacent 的直陈形式 remplacent（此处易与直陈同形混淆，需按虚拟式变位规则确认）；同类结构还有 il faut que、il est important que。
 - 《…insiste sur le fait qu'on ne peut pas laisser 538 personnes décider du sort d'un pays de 300 millions d'habitants.》— insister sur le fait que 后接直陈（表坚持事实），不要用虚拟式；laisser qn faire qch 中间不加 de，学生常误写 laisser à…décider。
@@ -279,12 +283,14 @@ Nous, les étudiants
 全文四段，采用「致信—论证—反驳—呼吁」的议论文书信体：首段以 2016 年数据抛出立场（abolish），第二、三段各用一个分论点（swing states 权力失衡 / one person, one vote 被背叛）展开，末段用 Anaphore（It is for… that we speak）收束并施压。体裁工具上，用 Interpellation（address you directly / Can you honestly tell us）直接呼应收件人，用反问句施压，用 Modalisation（must be abolished / should tolerate / indefensible）表明情态立场。
 
 **好词好句型**
+
 - 《The 2016 presidential election made a structural flaw impossible to ignore》— 用 make + 宾语 + 形容词补语把「问题无法忽视」压缩成一句，比 There is a problem 有力得多；适合「引言抛立场」，把背景事件直接变成论点引子。
 - 《This distortion is not accidental; it flows from the winner-take-all rule, which means that…》— 用 flows from 建立因果链，再用 which 关系从句解释机制，逻辑层层递进；适合「因果推导」，把现象追到制度根源。
 - 《Is that truly the national campaign you want to defend?》— 反问 + you want to defend 把举证责任推给对方；适合「反问施压」，在论证段末尾逼读者表态。
 - 《It is for political equality that we speak; it is for the credibility of every future election that we speak.》— It is… that… 强调句 + 首语重复，节奏强、立场高；适合「结论呼吁」，把诉求升华为价值。
 
 **重点难点**
+
 - 关系从句 which 的先行词判断：which means that… 指代前面整句（winner-take-all rule 的后果），不是单个名词；学生常误把 which 只挂到最近的名词上，导致逻辑错位。
 - 情态动词的语气：must be abolished 表强义务，should tolerate 表「本不该」，二者一强一弱形成对比；学生易一律用 can，削弱立场。
 - 人称对立 you/we：we, young people who study this system 与 you（Congress）形成对立，末段 we speak 反复强化；若混用 they 会丢掉「直接对话」的修辞效果。
@@ -295,12 +301,14 @@ Nous, les étudiants
 全文四段，遵循「致信—论证—反驳—呼吁」的正式书信议论文结构：首段用 2016 年数据引出立场（doit être aboli），第二、三段分别以「États pivots 权力过大」和「une personne, une voix 被背叛」两个分论点推进，末段用 Anaphore（C'est pour… que nous parlons）收束并呼吁行动。体裁工具上，用 Interpellation（nous nous adressons à vous / Pouvez-vous honnêtement nous dire）直接呼应收件人，用反问施压，用 Modalisation（doit être aboli / ne devrait pas tolérer / inacceptable）表明情态立场。
 
 **好词好句型**
+
 - 《L'élection présidentielle de 2016 a rendu une faille structurelle impossible à ignorer》— 用 rendre + 宾语 + 形容词补语，把「问题无法忽视」压成一句，比 Il y a un problème 有力；适合「引言抛立场」，让背景事件直接变成论点引子。
 - 《Cette distorsion n'est pas accidentelle : elle découle de la règle du « winner-take-all », car…》— 用 découle de 建立因果链，再用 car 引出机制解释，逻辑递进；适合「因果推导」，把现象追到制度根源。
 - 《Est-ce vraiment la campagne nationale que vous voulez défendre ?》— 反问 + vous voulez défendre 把举证责任推给对方；适合「反问施压」，在论证段末尾逼读者表态。
 - 《C'est pour l'égalité politique que nous parlons ; c'est pour la crédibilité de chaque élection future que nous parlons.》— C'est… que… 强调句 + 首语重复，节奏强、立场高；适合「结论呼吁」，把诉求升华为价值。
 
 **重点难点**
+
 - 关系代词 ce qui 的用法：ce qui inévitablement érode la confiance 中 ce qui 指代前面整句（候选人输普选却执政这一事实），不是单个名词；学生常误用 qui 或 que，导致指代错误。
 - 虚拟式与直陈式的选择：il faut que / bien que 后接虚拟式，而文中 parce que ce sont les grands électeurs… qui votent 用直陈式陈述事实；学生易在该用虚拟式的地方误用直陈式。
 - 情态与语气：doit être aboli 表强义务，ne devrait pas tolérer 用条件式表「本不该」，语气一强一缓；学生若一律用 peut，会削弱立场。

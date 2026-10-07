@@ -213,12 +213,14 @@ En conclusion, les États-Unis devraient s'engager activement vers le socialisme
 全文四段，呈「引言立论—理由一—理由二—结论」的经典议论文骨架：引言用「不是……而是……」的对比句抛出中心论点，两个主体段各以一个分论点开头（First… / Second…），段内用数据与民调作证据链，结论回扣并升华。体裁工具上，引言用「The question, therefore, is not whether… but whether…」制造对立聚焦，主体段用「This is true because…」「This matters because…」展开因果链（Approfondir），结论用「It is therefore crucial that…」发出呼吁。
 
 **好词好句型**
+
 - 《The question, therefore, is not whether the United States should adopt socialism from scratch, but whether it should maintain and expand the socialist policies it already relies on.》— 用 not whether… but whether… 把争论从「要不要」重新定义为「要不要维持并扩大」，一句话夺回话语权；可套用在「引言抛立场」，尤其适合辩题被对手带偏时重新框定问题。
 - 《This disparity does not exist because billionaires work harder than those earning a minimum wage; rather, wealthy Americans have far greater access to the stock market》— 先否定一个常见误解（not because…），再用 rather 给出真正原因，逻辑上叫「排除错误归因」；可套用在「因果推导」，让论证显得有反驳意识。
 - 《Adding socialist policies is thus not an either/or debate against capitalism; both systems can function together.》— 用 either/or 点破对方「非此即彼」的预设，再给出「两者可共存」的替代框架；可套用在「反驳对立预设」，把二元争论化为兼容方案。
 - 《It is therefore crucial that Americans recognize the socialist foundations of their own society and choose to strengthen them.》— It is crucial that + 动词原形（虚拟语气）收束全文，语气庄重、有号召力；可套用在「结论呼吁」，把个人主张上升为集体行动。
 
 **重点难点**
+
 - 虚拟语气：结论句「It is crucial that Americans recognize… and choose…」中，that 从句用动词原形 recognize / choose，而非 recognizes。学生常因主语 Americans 是复数而误加 -s，其实这里由 It is crucial that 触发虚拟，与主语单复数无关。
 - not… but… 的平行：引言「not whether… but whether…」要求 not 与 but 后接完全对称的结构（都是 whether 从句）。学生易写成 not whether… but it should…，破坏平行，读起来断裂。
 - rather 的用法：第二段「…; rather, wealthy Americans have far greater access…」中 rather 是副词，意为「相反地」，前面用分号或句号隔开，不能当连词直接连接两个句子（不能写 …wage rather wealthy…）。学生常把它与 but 混用。
@@ -229,12 +231,14 @@ En conclusion, les États-Unis devraient s'engager activement vers le socialisme
 全文四段，遵循「引言—论据一—论据二—结论」的规范结构：引言以「不是……而是……」的对比句提出论点，两个主体段分别用 D'abord… / Ensuite… 引出分论点，段内以统计数据与民调层层支撑，结论用 En conclusion 回扣并升华。体裁工具上，引言用「La question n'est donc pas de savoir si… mais s'il doit…」聚焦争论，主体段用「ce qui…」「puisque…」推进因果链（Approfondir），结论用「Il est donc crucial que…」发出呼吁。
 
 **好词好句型**
+
 - 《La question n'est donc pas de savoir si le pays doit adopter le socialisme à partir de zéro, mais s'il doit maintenir et élargir les politiques socialistes sur lesquelles il s'appuie déjà.》— 用「n'est pas de savoir si… mais s'il doit…」把辩题从「要不要」转为「要不要维持并扩大」，一句夺回论述主导权；可套用在「引言抛立场」，尤其适合重新框定被对手带偏的议题。
 - 《Laissé entièrement sans contrôle, le capitalisme concentre la richesse entre quelques mains, ce qui enracine les inégalités et limite les possibilités de tous les autres.》— 句首用过去分词短语 Laissé… 作条件状语（相当于「若完全不加约束」），再用 ce qui 引出结果从句，一句完成「条件—结果」推导；可套用在「因果推导」，让句子紧凑有力。
 - 《Cet écart n'existe pas parce que les milliardaires travaillent plus dur ; il s'explique par leur accès beaucoup plus grand au marché boursier》— 先否定常见误解（n'existe pas parce que…），再用 il s'explique par… 给出真正原因，体现「排除错误归因」；可套用在「因果推导」，让论证显出反驳意识。
 - 《Il est donc crucial que les Américains reconnaissent les fondements socialistes de leur propre société et choisissent de les renforcer.》— Il est crucial que + 虚拟式（reconnaissent / choisissent）收束全文，语气庄重、有号召力；可套用在「结论呼吁」，把主张上升为集体行动。
 
 **重点难点**
+
 - 虚拟式：结论句「Il est donc crucial que les Américains reconnaissent… et choisissent…」中，que 从句必须用虚拟式（reconnaissent、choisissent），因为主句是 Il est crucial que 这类表达必要性、重要性的结构。学生常直接写直陈式 reconnaissent 之外的错误形式（如 reconnaitre），或忘记变位。
 - ce qui 关系从句：第二段「…concentre la richesse entre quelques mains, ce qui enracine les inégalités…」中，ce qui 指代前面整个句子（「财富集中」这件事），在从句中作主语。学生易与 qui 混用：qui 只指代紧邻的名词，ce qui 才能指代整句。
 - 分词状语的呼应：第二段「Laissé entièrement sans contrôle, le capitalisme concentre…」中，过去分词 Laissé 的性数要与主语 le capitalisme（阳性单数）一致。学生常忘记配合，或误用现在分词 laissant，导致「主动/被动」含义颠倒。
@@ -273,12 +277,14 @@ En conclusion, nous ne vous demandons pas de choisir entre le capitalisme et le 
 全文共四段，采用「致信—论点一—论点二—结论」的经典议论文框架：首段以呼语 Dear Madam Minister 直接锁定收件人并抛出立场，中间两段各承担一个分论点（历史根基 / 结构性不平等），末段收束并呼吁行动。体裁工具上，用 We, the students of Quebec 建立写信人身份，用 Why does this matter? 与反问句制造推进节奏，用 Imagine a family in Detroit 的假设场景把抽象论证落地，结尾以 It is for... that we speak 的首语重复（Anaphore）强化情感与呼吁。
 
 **好词好句型**
+
 - 《We, the students of Quebec, write to you because the choices your government makes will shape whether such protections are expanded or dismantled.》— 用同位语点明身份，用 because 引出写信理由，用 whether...or... 把两种后果并列，适合「引言抛立场、说明写作目的」。
 - 《Why does this matter? Because these programs prove that collective provision does not destroy prosperity; on the contrary, it stabilizes it, which in turn allows citizens to work, consume and innovate with dignity.》— 自问自答推进论证，on the contrary 做转折，which in turn 引出因果链，适合「因果推导、深化论点」。
 - 《Suppose you proposed to cut that support; that family would not become freer, it would simply become poorer.》— 用 Suppose + 过去式虚拟假设，再用 not...but simply... 的对比句式施压，适合「假设场景 + 反问施压」。
 - 《It is for our health that we speak. It is for our future that we speak. It is for fairness that we speak.》— 三句同构的首语重复（Anaphore），层层加码，适合「结论呼吁、情感升华」。
 
 **重点难点**
+
 - 关系从句 which 的指代：在 it stabilizes it, which in turn allows citizens... 中，which 指代的是前面整句「稳定繁荣」这件事，而非某一个名词。学生常误把 which 当成只指最近的名词，写作时要先想清楚 which 到底指什么。
 - 虚拟/假设语气：Suppose you proposed to cut that support; that family would not become freer... 这里用过去式 proposed 加 would 表示与事实相反的假设，不是过去时叙事。学生易写成 Suppose you propose... will not become...，语气就从「假设施压」变成「预测」，力度大减。
 - 情态动词的语气：can you honestly claim that... 与 these policies must be maintained 中，can 用于反问质疑对方，must 用于表达坚定主张。学生常把 must 与 should 混用，should 偏建议、must 偏义务与断定，议论文呼吁时 must 更有力。
@@ -289,12 +295,14 @@ En conclusion, nous ne vous demandons pas de choisir entre le capitalisme et le 
 全文四段，走「致信—论点一—论点二—结论」的议论文路线：首段以呼语 Madame la Ministre 直接呼应收件人并亮明立场，中间两段各推一个分论点（政策已是社会基石 / 纠正结构性不平等），末段总结并发出行动呼吁。体裁工具上，用 Nous, jeunes du Québec 建立写信人身份，用 Pourquoi cela importe-t-il ? 自问自答推进，用 Imaginez une famille de Detroit 的假设场景把论证具体化，结尾以 C'est pour... que nous parlons 的首语重复（Anaphore）加强呼吁。
 
 **好词好句型**
+
 - 《Nous, jeunes du Québec, nous nous adressons à vous parce que vos décisions détermineront si ces protections seront élargies ou démantelées.》— 同位语点身份，parce que 引出理由，si... ou... 并列两种后果，适合「引言抛立场、说明写信目的」。
 - 《Parce que ces programmes prouvent que la solidarité collective ne détruit pas la prospérité ; au contraire, elle la stabilise, ce qui permet aux citoyens de travailler, de consommer et d'innover avec dignité.》— 用 ce qui 承接整句并引出结果，au contraire 做转折，适合「因果推导、深化论点」。
 - 《Supposez que vous proposiez de supprimer ce soutien : cette famille ne deviendrait pas plus libre, elle deviendrait simplement plus pauvre.》— Supposez que + 虚拟式提出假设，再用 ne... pas... mais simplement... 的对比施压，适合「假设场景 + 反问施压」。
 - 《C'est pour notre santé que nous parlons. C'est pour notre avenir que nous parlons. C'est pour l'équité que nous parlons.》— 三句同构的强调句加首语重复，层层加码，适合「结论呼吁、情感升华」。
 
 **重点难点**
+
 - ce qui 关系从句：在 elle la stabilise, ce qui permet aux citoyens... 中，ce qui 指代前面整句内容（稳定繁荣这件事），不是某个名词。学生常与 qui 混用，qui 只指最近的名词，ce qui 才能指整句，写作时要先判断指代对象。
 - 虚拟式：Supposez que vous proposiez de supprimer ce soutien 中，supposer que 后接虚拟式 proposiez，表示假设而非事实。学生易写成 Supposez que vous proposez，语气就从「假设施压」变成「陈述事实」，力度减弱。
 - 强调句与人称对立：C'est pour notre santé que nous parlons 用 c'est... que 强调，nous 与 vous 形成对立（我们呼吁 / 你们决策）。学生常漏掉 que 或把 nous/vous 混用，导致强调失效、立场模糊。

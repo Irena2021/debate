@@ -213,12 +213,14 @@ En conclusion, Pokémon GO mérite un jugement favorable. L'obligation de marche
 全文四段，采用「引言抛立场—理由一（健康）—理由二（社群）—结论重申并反驳」的经典议论文骨架。引言用 April Fool's joke 这一轶事切入，再用 This essay will argue that... 明确立场；两个主体段各以 First / Second 开头，段内走「机制解释→实例证据→小结」的因果链；结论用 In conclusion 收束，并以 Although... 让步后反击。体裁工具上，引言与结论形成呼应，主体段用 Thus / It follows that 推进因果，用 should be judged favourably 这类情态表达立场。
 
 **好词好句型**
+
 - 《few could have guessed that this April Fool's joke would inspire John Hanke》— 用 few could have guessed 制造「出乎意料」的悬念，would inspire 表过去将来，适合「引言用轶事抛话题」。
 - 《This essay will argue that Pokémon GO should be judged favourably, since its capacity to improve well-being and to build community clearly outweighs the risks associated with it.》— 一句同时给出立场（should be judged favourably）、理由（since...）和权衡（outweighs the risks），是标准的「引言抛立场」模板。
 - 《which means that sedentary screen time is transformed into genuine exercise》— 用 which means that 把前句事实转成结论，适合「因果推导」。
 - 《Although the game is not without dangers, these benefits are too significant to ignore.》— Although 让步 + too...to... 结构，先承认对方再反击，适合「结论反驳与呼吁」。
 
 **重点难点**
+
 - 关系代词 which 的用法：句中 which means that... 的 which 指代前面整个主句（玩家必须走动这件事），不是某一个名词。学生常误把它当成只指最近的名词，导致意思跑偏。
 - 情态动词的语气：should be judged favourably 中 should 表「应当被如此评判」，是立场表达而非义务；若换成 must 会显得过于绝对，削弱议论文的分寸感。
 - too...to... 结构：these benefits are too significant to ignore 意为「重要到不能被忽视」，too 后接形容词、to 后接动词原形，学生易误写成 too significant to be ignored 之外的多余形式，或漏掉 to 造成句意相反。
@@ -229,12 +231,14 @@ En conclusion, Pokémon GO mérite un jugement favorable. L'obligation de marche
 全文四段，遵循「引言立论—理由一（健康）—理由二（社群）—结论收束」的议论文结构。引言以 2014 年 4 月 1 日的假招聘轶事开篇，用 Ce texte soutiendra que... 亮明立场；两个主体段分别以 D'abord / Ensuite 领起，段内按「机制→例证→小结」推进，并用 Ainsi / Ce jeu renforce donc 收拢因果；结论用 En conclusion 重申，再以 Bien que... 让步后反击。体裁工具上，引言与结论首尾呼应，主体段靠因果链 approfondir，并用 mérite un jugement favorable 这类情态表达立场。
 
 **好词好句型**
+
 - 《personne n'imaginait que cette plaisanterie inspirerait à John Hanke... l'idée d'un tel jeu « dans le monde réel »》— 用 personne n'imaginait que + 过去将来时（inspirerait）制造意外感，适合「引言用轶事抛话题」。
 - 《Ce texte soutiendra que Pokémon GO mérite un jugement favorable, puisque sa capacité à améliorer le bien-être et à créer un sentiment de communauté l'emporte sur les risques associés.》— 一句给出立场（mérite un jugement favorable）、理由（puisque...）与权衡（l'emporte sur...），是「引言抛立场」的范本。
 - 《La marche n'y est pas facultative mais essentielle : pour faire éclore des œufs et capturer des créatures, le joueur doit se déplacer, ce qui transforme le temps d'écran en véritable exercice.》— 用 pas...mais... 对比 + ce qui 引出结果，适合「因果推导」。
 - 《Bien que le jeu ne soit pas exempt de dangers, ces bienfaits sont trop importants pour être ignorés.》— Bien que 引虚拟式让步，trop...pour... 表「太……以致不能」，适合「结论反驳与呼吁」。
 
 **重点难点**
+
 - 虚拟式：Bien que le jeu ne soit pas exempt de dangers 中，Bien que 后必须用虚拟式（soit），学生常误用直陈式 est。同理引言中 il oblige les joueurs à marcher 的 à 后接不定式，不要写成虚拟式。
 - 关系代词 ce qui：ce qui transforme le temps d'écran... 的 ce qui 指代前面整句（玩家必须移动这件事），不是单个名词。学生易与 qui 混用，导致指代错误。
 - trop...pour... 结构：ces bienfaits sont trop importants pour être ignorés 意为「重要到不应被忽视」，pour 后接不定式；若写成 pour ne pas être ignorés 会变成「为了不被忽视」，句意完全走偏。
@@ -273,12 +277,14 @@ En somme, Madame la Ministre, ce jeu n'est pas une menace, mais un allié. C'est
 全文共四段，采用「书信体 + 问题—解决」的论说结构：引言以 Google 愚人节视频的轶事切入，用 "We, the students of Québec, believe…" 直接呼应收件人（Interpellation）并抛出立场；两个主体段各以一个分论点领起（First… / Second…），每段内部走「论点→例证→深化→呼告」的因果链；结尾用三个 "It is for… that…" 首语重复（Anaphore）收束并发出行动呼吁。全篇反复出现 "Ms. Minister" 的呼告与 "Imagine, Ms. Minister" 的祈使，制造出面对面的施压感。
 
 **好词好句型**
+
 - 《Walking is not optional; it is the core mechanic, which means exercise becomes a pleasant habit rather than a chore.》— 用 "not optional" 先立后破，再用 which 关系从句把「游戏机制」翻译成「健康收益」，是因果推导的高分写法；可套用于「把现象转译为价值」的论证句。
 - 《That is not a marginal change; it is a clinical improvement achieved through play.》— "not a marginal change; it is a clinical improvement" 用对比+升级把个案拔高到专业层面，适合「举例后拔高结论」。
 - 《Imagine, Ms. Minister, a patient in your own province who struggles with motivation…》— 祈使句 Imagine + 呼告 + who 定语从句，把抽象数据落到「你辖区里的具体人」，是「呼告施压、拉近距离」的模板。
 - 《It is for our health that we walk. It is for our community that we gather. It is for our youth that we ask you to act.》— 三个强调句（It is… that…）构成首语重复，节奏递进、情感升温，专用于「结论呼吁」。
 
 **重点难点**
+
 - "which means exercise becomes…" 中 which 指代前面整句而非单个名词，学生常误用 that 或漏掉逗号；非限制性关系从句必须用逗号隔开，且 that 不能引导。
 - "it deserves recognition, not suspicion" 里 not 后省略了动词，完整为 not suspicion（即 not deserve suspicion），学生易写成 "not to suspect" 造成结构失衡；并列省略要保证前后词性一致。
 - "Should such inclusion be ignored?" 是情态动词 should 提前构成的修辞性疑问，语气比 "Do you ignore…?" 更正式、更具施压性；学生常误加 do 或写成 "Should we ignore…?" 而丢失「质问对方」的锋芒。
@@ -289,12 +295,14 @@ En somme, Madame la Ministre, ce jeu n'est pas une menace, mais un allié. C'est
 全文四段，同样是「书信体 + 论说」：引言用 2014 年 Google 的 poisson d'avril 轶事开场，以 "Nous, jeunes du Québec, estimons qu'il mérite d'être reconnu" 呼应收件人并表明立场；两个主体段分别以 "D'abord…" "Ensuite…" 领起，段内走「论点→例证→Imaginez 呼告→反问」的推进；结尾用三个 "C'est pour… que…" 首语重复（Anaphore）叠加，最后以 "Agissez dès maintenant" 发出行动呼吁。全篇靠 "Madame la Ministre" 的反复呼告与 "Imaginez" 的祈使维持对话感。
 
 **好词好句型**
+
 - 《la marche n'y est pas facultative : elle constitue le cœur même du jeu, ce qui transforme l'exercice en habitude agréable plutôt qu'en corvée.》— 用 "ce qui" 关系从句把「游戏核心机制」转译为「健康习惯」，是因果推导的范句；可套用于「由现象推出价值」。
 - 《Pouvez-vous vraiment balayer de tels résultats d'un revers de main ?》— 情态动词 pouvoir + vraiment + 习语 "balayer d'un revers de main"（不屑一顾），构成反问施压，适合「反驳对方轻视态度」。
 - 《l'isolement mine la santé, tandis que des objectifs partagés tissent des liens que les discours ne sauraient remplacer.》— "tandis que" 对比 + "ne sauraient remplacer"（条件式表「无法」）双重提升，语气克制而有力，适合「对比论证 + 强调不可替代」。
 - 《C'est pour notre santé que nous marchons. C'est pour notre communauté que nous nous rassemblons. C'est pour notre jeunesse que nous vous demandons d'agir.》— 三个强调句（C'est… que…）构成首语重复，节奏递进，专用于「结论呼吁」。
 
 **重点难点**
+
 - "ce qui transforme l'exercice en habitude" 中 ce qui 指代前面整句，学生常误用 qui 或 que；且 "transformer A en B" 的介词是 en，易错写成 à 或 dans。
 - "des liens que les discours ne sauraient remplacer" 中 sauraient 是 savoir 的条件式，此处表「不可能、无法」，不是「知道」；学生常误用 pouvoir 或直陈式，丢失委婉而坚决的语气。
 - "Faudrait-il ignorer une telle inclusion ?" 用条件式 il faudrait 构成修辞性疑问，比 "Faut-il…?" 更委婉也更带讽刺施压；学生易写成直陈式 "Faut-il" 而削弱「质问对方」的效果。

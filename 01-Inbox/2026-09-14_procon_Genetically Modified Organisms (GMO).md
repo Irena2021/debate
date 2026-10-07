@@ -209,12 +209,14 @@ En conclusion, les OGM ont été rigoureusement testés et prouvés sûrs, et of
 全文四段，标准「引言—论据一—论据二—结论」的议论文骨架：引言用今昔对比（selective breeding → genetic engineering）抛出二选一问题并立刻表态；两个主体段各以一个分论点句开头（First... / Second...），段内走「权威引用→数据→具体案例→小结」的因果链；结论回扣两个分论点并升级为行动呼吁。体裁工具上，引言用反问式设问（should we embrace... or reject...）制造张力，段首用 First / Second / In conclusion 做路标，结论用 It is time to... 的呼吁句式收束。
 
 **好词好句型**
+
 - 《Few debates in modern agriculture stir as much passion as the one surrounding genetically modified organisms.》— 用「Few... stir as much passion as...」的否定比较级开篇，不直接说「这个话题很热」，而是用比较结构烘托争议度，比 GMOs are controversial 高级得多。可套用于任何议论文引言的第一句，把话题换成自己的题目即可。
 - 《should we embrace GMOs as a tool for feeding a growing world, or reject them as an unnecessary risk?》— 用 or 并列两个对立动词短语（embrace... / reject...）构成选择疑问，把双方立场一次摆清，为下文表态铺路。适合「引言抛立场」前的设问句。
 - 《According to... / As Neil deGrasse Tyson noted... / David Zilberman of UC Berkeley stated that...》— 三种不同的引述动词与句式（According to + 人名机构 / As + 人名 + noted / 人名 + stated that），避免全篇重复 say。写引用论证时轮换使用，能立刻提升语言分。
 - 《It is time to embrace GMOs not as a threat, but as a vital ally in building a food-secure world.》— 用 not as... but as... 的对照结构把结论从「否定」翻转到「肯定」，并以 It is time to... 发出呼吁。适合「结论呼吁」段收尾。
 
 **重点难点**
+
 - 《the one surrounding genetically modified organisms》中的 the one 是代词，指代前文的 the debate，后接现在分词 surrounding 作后置定语。学生常错写成 the one surrounds（多出谓语动词），记住：one 后面要接分词/从句，不能直接跟动词原形或第三人称单数形式。
 - 《allowing some people to survive who would not have without it》— 这里 who 从句被后置，且用了「would not have + 省略的过去分词」的虚拟/条件省略结构（完整为 who would not have survived without it）。难点在于：定语从句与先行词被 to survive 隔开，且条件句省略后只剩 would not have，学生容易读不懂或写不完整，仿写时建议补全为 who would not have survived without it。
 - 《we cannot afford to reject a technology that boosts yields...》— cannot afford to do 表示「承担不起做某事的后果」，语气比 should not 更强；后面 that boosts 是修饰 technology 的限制性定语从句，谓语用第三人称单数 boosts。学生易错点：把 afford 后接动名词（afford rejecting），正确应为 afford to + 动词原形。
@@ -225,12 +227,14 @@ En conclusion, les OGM ont été rigoureusement testés et prouvés sûrs, et of
 全文四段，与英文版同构：引言以「Rares sont les débats... aussi... que...」的倒装比较句开场，用「Depuis des millénaires... Aujourd'hui...」的时间对比引出设问并表态；两个主体段分别以 D'abord / Ensuite 领起，段内遵循「权威引用（Selon...）→数据→案例→donc 小结」的推进；结论用 En conclusion 收束，并以 Il est temps d'adopter... 发出呼吁。体裁工具上，引言用选择疑问（faut-il accueillir... ou les rejeter...）施压，段首用 D'abord / Ensuite 做连接词，Imaginez un enfant... 用祈使句拉近读者，结论用 donc / ainsi 强化因果。
 
 **好词好句型**
+
 - 《Rares sont les débats agricoles aussi passionnés que celui sur les OGM.》— 用「Rares sont + 名词 + aussi... que...」的倒装比较结构开篇，主语后置、动词提前，语气正式且有力，比 Il y a peu de débats aussi... 更书面。可套用于任何议论文引言首句，只需替换名词与比较对象。
 - 《faut-il accueillir les OGM comme un outil pour nourrir une population croissante, ou les rejeter comme un risque inutile ?》— 用 faut-il + 不定式构成倒装疑问，再用 ou 并列两个对立不定式短语，把双方立场一次呈现。适合「引言抛立场」前的设问，注意 faut-il 后直接跟动词原形，不加主语。
 - 《Imaginez un enfant allergique pouvant enfin manger un sandwich au beurre d'arachide sans crainte.》— 用 Imaginez + 名词 + 现在分词（pouvant）的结构把抽象论据落到具体画面，比单纯陈述更有感染力。适合在举例后加一句「画面化」收尾，注意 pouvant 是现在分词，不能写成 peut。
 - 《Il est temps d'adopter les OGM comme un allié vital pour bâtir un monde où l'alimentation est assurée.》— 用 Il est temps de + 不定式发出呼吁，并以 où 关系从句修饰 monde 收尾。适合「结论呼吁」，注意 de 后接动词原形，où 引导的是关系从句而非疑问。
 
 **重点难点**
+
 - 《une personne sur onze — environ 733 millions — souffrait de la faim》— 分数表达「une personne sur + 数词」中，sur 后的数词用基数词（onze），且谓语与 une personne 一致用单数（souffrait）。学生易错：写成 une personne sur onzième（误用序数词）或谓语用复数 souffraient。
 - 《ce qui abaisse les prix et nourrit davantage de personnes》— ce qui 是中性关系代词，指代前面整个句子（即「在干旱地区种植」这件事），在从句中作主语，后接第三人称单数动词。学生常与 qui 混用：qui 需有明确先行词（如 les OGM qui...），而指代整句时必须用 ce qui。
 - 《jugé par l'autorité alimentaire... « aussi sûr pour la consommation humaine que les aliments issus du riz conventionnel »》— 过去分词 jugé 引出对 le « riz doré » 的补充说明（相当于 qui a été jugé），并搭配 aussi... que... 的同等比较。难点在于：过去分词短语要与被修饰名词性数一致（riz doré 阳性单数 → jugé），且 aussi... que 中间只能放形容词或副词，学生易误写成 aussi sûr que les aliments sont（多出从句谓语）。
@@ -269,12 +273,14 @@ En conclusion, Madame la Ministre, nous vous demandons de protéger les aliments
 全文共四段，采用「书信体 + 论辩」结构：首段以 Interpellation（呼应收件人 Ms. Minister）直接抛立场，中段两段各以一个分论点展开，用因果链（since…it follows that…）和举例（Imagine a family…）层层 Approfondir，末段用 Anaphore（It is for…that we speak 三连）收束并呼吁行动。体裁工具上，反复呼告 Ms. Minister 维持对话感，反问句（can you truly justify…?）施压，情态动词（must, should）强化立场。
 
 **好词好句型**
+
 - 《We therefore urge you, Ms. Minister, to defend their continued use rather than restrict them.》— 用 urge sb. to do 表达正式请求，rather than 形成对比，适合「引言抛立场」或「结论呼吁」。
 - 《since over 2,000 studies worldwide have affirmed the safety of GMO crops, and since the Food and Drug Administration has concluded…, it follows that restricting them would be a decision based on anxiety rather than science.》— since…and since…, it follows that… 是标准因果推导链，适合「因果推导」段。
 - 《Ms. Minister, can you truly justify banning what we have safely eaten for years?》— 反问 + 呼告，把举证责任推给对方，适合「反问施压」。
 - 《It is for our health that we speak. It is for our environment that we speak. It is for the hungry that we speak.》— It is for…that… 强调句 + Anaphore 三连，节奏强，适合「结论呼吁」。
 
 **重点难点**
+
 - 《it follows that restricting them would be a decision based on anxiety rather than science》中 would 是虚拟/推测语气，表示「若那样做将会……」，学生常误用 will；此处因是假设性推论，必须用 would。
 - 《can you truly justify banning what we have safely eaten for years?》中 what 引导宾语从句（=the thing that），不是疑问词；学生易误写成 which 或 that。
 - 《Surely you must agree that such progress deserves protection, not prohibition.》中 must 表「理应」，语气强于 should；deserves 后接名词，学生易误加 to 或写成 deserve protecting。
@@ -285,12 +291,14 @@ En conclusion, Madame la Ministre, nous vous demandons de protéger les aliments
 全文四段，书信体论辩：首段以 Interpellation（Madame la Ministre）呼告并亮明立场，中间两段各一论点，用因果（C'est la peur…qui…；Parce que…elles abaissent…）和举例（Comme le rappelle…）展开，末段以 Anaphore（C'est pour…que nous parlons 三连）收束呼吁。工具上，反复呼告维持对话，反问（Pouvez-vous vraiment justifier…?）施压，条件式（serait, auraient interdit）表假设与讽刺，情态（devriez）强化立场。
 
 **好词好句型**
+
 - 《Nous vous demandons donc de défendre leur usage plutôt que de le restreindre.》— demander de + 不定式，plutôt que de 表对比，适合「引言抛立场」或「结论呼吁」。
 - 《C'est la peur, et non les preuves, qui alimente l'opposition》— C'est…qui 强调句 + et non 对比，突出真正原因，适合「因果推导」。
 - 《Pouvez-vous vraiment justifier d'interdire ce que nous mangeons sans danger depuis des années ?》— 反问 + 呼告，把举证责任推给对方，适合「反问施压」。
 - 《C'est pour notre santé que nous parlons. C'est pour notre environnement que nous parlons. C'est pour les affamés que nous parlons.》— C'est pour…que… 强调句 + Anaphore 三连，适合「结论呼吁」。
 
 **重点难点**
+
 - 《Une restriction serait donc fondée sur l'anxiété》中 serait 是条件式，表假设推论（「将会是」），学生易误用 sera；此处因是假设，必须用条件式。
 - 《ce que nous mangeons sans danger depuis des années》中 ce que 引导宾语从句（=la chose que），不是疑问；学生易与 ce qui 混用（ce qui 作主语）。
 - 《Si ces aliments étaient réellement dangereux, les organismes… les auraient interdits》是 si + 未完成过去时 → 条件式过去时的假设句，表与事实相反；学生易误写成 si…seraient 或时态不搭配。

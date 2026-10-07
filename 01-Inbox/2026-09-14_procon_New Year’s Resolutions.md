@@ -213,12 +213,14 @@ En conclusion, les résolutions du Nouvel An méritent mieux que le cynisme qu'o
 全文共四段，按「引言抛立场—理由一—理由二—结论呼吁」推进：引言先让步承认失败，再用 On the contrary 转折立论并预告两个分论点；两个主体段各用 First / Second 开头，段内统一走「观点→引专家→举例→收束」四步；结论用 In conclusion 回收两个理由并发出行动呼吁。体裁工具上，引言用 As the joke goes 制造共鸣、用 because 双分支预告结构；主体段用 Imagine / Suppose 引入假设例证，用 in short / then 做小结，形成清晰的因果链与情态收束。
 
 **好词好句型**
+
 - 《Yet this familiar failure should not lead us to dismiss the practice altogether.》— 用 Yet 先让步再否定，should not lead us to 把「反驳」写得克制而有立场，适合「引言抛立场」时先承认对方合理处再转折。
 - 《On the contrary, New Year's resolutions remain a valuable tool for self-improvement, because the calendar offers a natural moment for reflection and because shared commitments strengthen our chances of success.》— because…and because… 并列两个原因，一句话预告全文两段，适合「引言亮论点＋预告结构」。
 - 《Willpower alone is fragile, whereas social support makes success more likely.》— whereas 构成鲜明对比，alone 强调「仅靠」，适合「主体段主题句」做正反对照。
 - 《We should therefore approach January not with mockery but with seriousness, setting resolutions that are specific, shared, and rooted in hope.》— not with…but with… 对照收尾，setting resolutions that… 用分词补出行动，适合「结论呼吁」。
 
 **重点难点**
+
 - 《…making us more likely to stick to our goals than if we had made them with no mental benchmark at all.》— than if 后接 had made 是虚拟/反事实条件，表示「与没有基准时相比」，学生常误写成 than if we make，注意与过去事实相反的假设要用过去完成。
 - 《…which builds a sense of community and a support system for success.》— which 引导非限制性关系从句，指代前面整句「resolutions are often shared and pursued with others」，不能用 what 替代，也不能加 that。
 - 《We should therefore approach January not with mockery but with seriousness…》— should 表建议而非强制，语气比 must 委婉；not with…but with… 是并列介词短语，学生易写成 not with mockery but seriousness，漏掉第二个 with 造成结构不对称。
@@ -229,12 +231,14 @@ En conclusion, les résolutions du Nouvel An méritent mieux que le cynisme qu'o
 全文四段，遵循「引言立论—理由一—理由二—结论呼吁」：引言先以 Comme le veut la blague 让步承认失败，再用 Pourtant 转折，并用 d'abord parce que…ensuite parce que… 预告两个分论点；两个主体段分别以 D'abord / Ensuite 开头，段内走「观点→引专家→举例→收束」；结论用 En conclusion 回收并发出呼吁。体裁工具上，引言用让步＋转折立立场，主体段用 Imaginez / Supposez 引入假设例证，用 Bref / donc 做小结，并用 La chaîne causale est claire 明示因果链。
 
 **好词好句型**
+
 - 《Pourtant, cet échec familier ne devrait pas nous conduire à rejeter la pratique.》— Pourtant 转折，ne devrait pas 用条件式现在时表达「不应」，语气克制有分寸，适合「引言抛立场」先让步再反驳。
 - 《Les résolutions demeurent un outil précieux d'amélioration personnelle, d'abord parce que le calendrier offre un moment naturel de réflexion, ensuite parce que les engagements partagés augmentent nos chances de réussite.》— d'abord parce que…ensuite parce que… 并列两个原因，一句预告全文结构，适合「引言亮论点＋预告分论点」。
 - 《La volonté seule est fragile, alors que le soutien social rend le succès plus probable.》— seule 强调「仅靠」，alors que 构成对比，适合「主体段主题句」做正反对照。
 - 《Nous devrions donc aborder janvier non avec moquerie, mais avec sérieux, en fixant des résolutions précises, partagées et ancrées dans l'espoir.》— devrions 条件式表建议，non…mais… 对照收尾，en fixant 用现在分词补出行动，适合「结论呼吁」。
 
 **重点难点**
+
 - 《…ce qui entraîne une plus grande probabilité de nous tenir à nos objectifs.》— ce qui 指代前面整句「une date charnière nous permet de…」，只能用 ce qui（中性单数），学生常误用 qui 或 que；se tenir à 后接名词，注意介词 à。
 - 《…lorsqu'on a des proches de confiance qui partagent nos objectifs, la réussite devient plus probable.》— lorsqu'on 中 on 表泛指「人们」，动词按第三人称单数变位；qui partagent 的关系从句先行词是 des proches，需保持复数一致。
 - 《Nous devrions donc aborder janvier non avec moquerie, mais avec sérieux…》— devrions 是条件式，表委婉建议而非命令，区别于 devons；non…mais… 后须接同类成分，此处两个 avec 短语对称，学生易漏第二个 avec 造成结构失衡。
@@ -279,12 +283,14 @@ Les élèves de cinquième secondaire
 全文四段，采用「书信体 + 问题—危害—呼吁」的论说结构：首段以呼应收件人（Interpellation: "Dear Ms. Sullivan-Tuba"）和 "we write to you" 抛出立场；第二、三段各以一个序数词（First / Second）领起一个分论点，段内用「现象→引证→设想个案→反问施压」的因果链层层深入（Approfondir）；末段用祈使句（"reject…", "Do not let…", "Act now"）收束为行动呼吁。贯穿全篇的 "we / you" 人称对立和 "must recognise", "we urge you" 等情态表达（Modalisation）持续向收件人施压。
 
 **好词好句型**
+
 - 《We write to you not as critics of hope, but as witnesses to its frequent failure.》— 用 "not as… but as…" 的对举先撇清敌意、再确立身份，语气克制却立场鲜明；适合「引言抛立场」，尤其写给权威对象时避免显得攻击性太强。
 - 《This is not merely inconvenient; it is counterproductive, because the date creates an illusion of readiness that does not exist.》— "not merely… it is…" 把批评从「不便」升级到「适得其反」，再用 because 给出因果；适合「因果推导」，让指责有依据而非空喊。
 - 《Can you honestly claim that a date on a calendar can manufacture the discipline that daily life has not yet built?》— 反问句直接向收件人施压，"honestly" 一词暗含质疑；适合「反问施压」，用在分论点段末逼对方表态。
 - 《Do not let another year begin with promises designed to break.》— 祈使句 + "designed to break" 的拟人化，简短有力；适合「结论呼吁」，收尾时比长篇说理更抓人。
 
 **重点难点**
+
 - "the discipline that daily life has not yet built" 是 that 引导的定语从句，先行词 discipline 在从句中作 built 的宾语，学生常误加 which 或漏掉 that；写作时注意从句缺宾语才用 that/which。
 - "we ask you to help us rethink" 与 "we urge you to say so" 都是 ask/urge + 宾语 + to do 结构，不能写成 "ask you helping"；这是书信体提要求的固定搭配，务必记牢。
 - "must recognise" 与 "can honestly claim" 的语气差别：must 表「你有义务承认」，can 表「你有能力/有资格吗」，后者在反问中更带讽刺；学生常把两者混用，导致施压力度失控或不足。
@@ -295,12 +301,14 @@ Les élèves de cinquième secondaire
 全文四段，是典型的「致部长公开信」：首段用呼语（Interpellation: "Madame la Ministre"）和 "Nous ne vous écrivons pas pour… mais pour…" 亮明立场；第二、三段以 "D'abord" / "Ensuite" 两个连接词各领一个分论点，段内按「现象→引证（Comme le souligne… / Selon les recherches…）→设想个案（Imaginez…）→反问施压」推进（Approfondir）；末段用 "Nous vous appelons donc à…" 加一连串祈使句（"rejetez", "Ne laissez pas", "Agissez"）收束为呼吁。全篇 "nous / vous" 人称对立配合 "pouvez-vous", "nous vous demandons" 等情态表达（Modalisation）持续向收件人施压。
 
 **好词好句型**
+
 - 《Nous ne vous écrivons pas pour dénoncer l'espoir, mais pour en constater les dérives.》— "ne… pas pour… mais pour…" 先排除误解再表明真实目的，语气得体；适合「引言抛立场」，写给上级或官方时尤其好用。
 - 《Ce n'est pas un simple inconvénient: c'est contre-productif, car la date crée l'illusion d'une disponibilité qui n'existe pas.》— "Ce n'est pas… c'est…" 把批评升级，再用 car 补因果；适合「因果推导」，让论点有逻辑支撑。
 - 《pouvez-vous sincèrement croire qu'une date suffit à fabriquer la discipline que la vie quotidienne n'a pas encore construite?》— 反问句 + "suffit à" 结构，直接质疑对方；适合「反问施压」，放在分论点段末逼对方回应。
 - 《Ne laissez pas une nouvelle année commencer avec des promesses conçues pour se briser.》— 祈使否定句 + "conçues pour se briser" 的拟人化，短促有力；适合「结论呼吁」，收尾时比抽象说理更打动人。
 
 **重点难点**
+
 - "la discipline que la vie quotidienne n'a pas encore construite" 中 que 引导定语从句，先行词 discipline 在从句中作 construite 的直接宾语（注意配合 construite 的阴性）；学生常误用 qui 或漏掉性数配合。
 - "suffit à fabriquer" 是 suffire à + 不定式，意为「足以做某事」，不能写成 "suffit de fabriquer"；这是反问句的关键动词，用错整句意思就偏了。
 - "pourrait-elle être qualifiée" 用了条件式（conditionnel）表委婉质疑，比直陈式 "peut-elle" 更含蓄、更有力；学生常一律用直陈式，导致语气过硬或失去讽刺意味。

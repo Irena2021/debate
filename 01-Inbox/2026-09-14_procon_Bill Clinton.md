@@ -555,12 +555,14 @@ En conclusion, la présidence de Clinton mérite d'être reconnue pour ses réal
 全文共五段，采用「引言抛立场—经济论证—机制深化—治安论证—结论收束」的经典议论文骨架。引言用设问（"Was he a transformative leader... or a flawed figure...?"）制造张力后立刻给出 thesis；主体两段各由一个分论点领起（"First..."/"Second..."），并在经济段后追加一段因果链（"The mechanism behind this turnaround..."）做 Approfondir 深化；结论用 "In conclusion" 收口并让步（"While his personal conduct... remain subjects of legitimate criticism"）再重申立场。
 
 **好词好句型**
+
 - 《This essay argues that Bill Clinton was an effective president because his economic policies generated unprecedented prosperity and his crime policies made communities safer.》— 引言末句用 "This essay argues that... because... and..." 一次性抛出立场加两条理由，结构清晰、可预测；套用到「引言抛立场」。
 - 《Behind each percentage point of decline stood real families who could suddenly afford a first home, a college education for their children, or simply the security of knowing that a layoff would not mean ruin.》— 把冷冰冰的统计数据落到具体家庭，用倒装（"Behind each percentage point... stood..."）加 who 定语从句制造画面感；套用到「数据后的人性化收尾」。
 - 《The surplus of 2001 was therefore not a lucky windfall but the logical endpoint of a coherent economic strategy.》— "not... but..." 对比结构把结论钉死，therefore 标明因果；套用到「因果推导的收束句」。
 - 《While his personal conduct and certain foreign policy decisions remain subjects of legitimate criticism, the measurable benefits his administration delivered to ordinary Americans are incontestable.》— 用 While 让步从句先承认对方合理之处，再以主句反击，语气成熟；套用到「结论让步后重申立场」。
 
 **重点难点**
+
 - "Behind each percentage point of decline stood real families who could suddenly afford..." 是倒装句：介词短语提前，谓语 stood 置于主语 families 之前。学生常写成 "Behind each percentage point of decline real families stood"，语序虽不算错但失去强调效果；要记住倒装时主语在后、谓语与主语保持数的一致（stood 对应复数 families 仍用 stood，因 stand 过去式不分单复数）。
 - "the measurable benefits his administration delivered to ordinary Americans are incontestable" 中 "his administration delivered to ordinary Americans" 是省略了 that/which 的定语从句，先行词 benefits 在从句中作 delivered 的宾语。学生易误加多余代词写成 "the benefits that his administration delivered them"，记住关系代词作宾语时不能再保留宾语代词。
 - "While his personal conduct... remain subjects of legitimate criticism" 里 while 引导让步状语从句，意为「尽管」而非「当……时」。学生常把 while 一律理解为时间，导致句意读反；判断方法是看主句与从句是否构成对比关系。
@@ -571,12 +573,14 @@ En conclusion, la présidence de Clinton mérite d'être reconnue pour ses réal
 全文五段，走「引言设问立论—经济论证—机制深化—治安论证—结论」的路线。引言以设问（"fut-il un dirigeant transformateur ou une figure ternie par ses scandales ?"）开场，随即用 "Ce texte soutiendra que..." 亮明 thesis；主体用 "D'abord..."/"Ensuite..." 两个连接词分段推进，经济段内部插入 "Le mécanisme était clair :" 展开因果链（Approfondir），治安段用 "Le lien entre ces réformes et le recul de la violence n'est pas fortuit :" 做同样深化；结论以 "En conclusion" 收束，先让步（"Malgré des critiques légitimes..."）再重申立场。
 
 **好词好句型**
+
 - 《Ce texte soutiendra que Clinton fut un président efficace, car ses politiques économiques ont engendré une prospérité sans précédent et ses politiques pénales ont rendu les communautés plus sûres.》— 用 "Ce texte soutiendra que... car..." 在引言末句一次性给出立场加两条理由，简洁有力；套用到「引言抛立场」。
 - 《Ce choix fiscal ne fut pas improvisé : en taxant davantage les ménages les plus aisés, l'administration cherchait à réduire un déficit qui menaçait la crédibilité financière du pays et pesait sur les taux d'intérêt.》— "ne fut pas improvisé" 先否定再解释，冒号后接 en + 现在分词结构说明手段，qui 从句补充后果；套用到「因果推导」。
 - 《Un président ayant présidé à une prospérité aussi partagée a manifestement servi l'intérêt national.》— 用现在分词 ayant présidé 作后置定语压缩一个完整从句，manifestement 作情态副词强化判断；套用到「段末升华句」。
 - 《Malgré des critiques légitimes sur sa conduite personnelle, les bénéfices apportés aux Américains ordinaires sont incontestables.》— Malgré + 名词短语表让步，比 bien que + 虚拟式更简洁；套用到「结论让步后重申立场」。
 
 **重点难点**
+
 - "un déficit qui menaçait la crédibilité financière du pays et pesait sur les taux d'intérêt" 中 qui 引导关系从句，menaçait 与 pesait 共用同一主语 qui（即 déficit），需保持时态一致（均为未完成过去时）。学生易在第二个动词前重复 qui，写成 "qui menaçait... et qui pesait..."，虽不算错但显冗余；关键是判断两个动词是否同主语。
 - "Un président ayant présidé à une prospérité aussi partagée a manifestement servi l'intérêt national." 中 ayant présidé 是现在分词复合形式，表先于主句动作发生。学生常误用 "Un président qui a présidé... a servi..."，语法正确但句子臃肿；分词结构更适合书面议论文。注意 "présider à" 意为「主持、主导」，介词 à 不可省。
 - "Malgré des critiques légitimes sur sa conduite personnelle" 中 malgré 后接名词，不能接完整句子。学生易写成 "Malgré il y a des critiques..."，这是典型错误；若要接句子须改用 bien que + 虚拟式（"Bien qu'il y ait des critiques..."）。
@@ -615,12 +619,14 @@ En conclusion, nous vous exhortons, Monsieur le Président, à laisser votre bil
 全文共四段，采用「书信体 + 五段式议论文」的混合结构：首段以呼语 Dear Mr. President 建立 Interpellation（直接呼应收件人），并用一个二分设问抛出核心争议；中间两段各以一个序数词（First / Second）领起，分别处理「经济」与「安全/外交」两条论据线，段内走「数据 → 因果链 → 具体化想象 → 反问施压」的固定节奏；末段用 Anaphore（It is for... that we speak 三连）收束并发出呼吁。整体靠 Modalisation（we believe / deserves / incontestably）维持「尊敬但坚定」的情态色彩。
 
 **好词好句型**
+
 - 《It is precisely because your record has been overshadowed by scandal that we address you directly today.》— 用 It is precisely because...that... 强调句型把「写信动机」钉死在句首，语气正式且有力；可套用在「引言抛立场」或「书信开头交代写作目的」。
 - 《The mechanism behind these gains deserves emphasis: higher revenues reduced the deficit, lower deficits freed capital for private investment, and that investment generated the jobs that pulled families out of poverty.》— 冒号后接三段式因果链，每环用上一个分句的宾语作下一个分句的主语（revenues→deficits→investment→jobs），是标准的 Approfondir（深挖机制）写法；可套用在「因果推导」段，把笼统结论拆成可验证的链条。
 - 《Imagine a single mother in Detroit who, after years of relying on welfare, found stable employment because the economy was expanding.》— 用 Imagine + 具体人物把抽象数据落到一个可感场景，避免堆数字；可套用在「数据之后加一个具体例子」来增强说服力。
 - 《It is for the jobs you created that we speak. It is for the communities you made safer that we speak. It is for the peace you helped build that we speak.》— 三句同构的 Anaphore + 强调句，层层加码后收在 we speak，适合「结论呼吁」段制造节奏与气势。
 
 **重点难点**
+
 - 《...which increased federal revenues and enabled investment...》— 非限制性 which 关系从句，先行词是前面整个主句（the Act raised the rate 这件事），不是单个名词；学生常误把 which 指向前一个名词，导致逻辑错位。写作时若 which 指代整句，前面必须加逗号。
 - 《can you truly be dismissed as a failed leader when your policies lifted millions out of poverty?》— 情态动词 can 在此表「可能性/合理性」而非能力，配合 when 引导的反驳性状语，构成反问施压；学生易写成 can you dismiss（少了被动 be dismissed），意思就从「你能否被否定」变成「你能否否定别人」，逻辑全变。
 - 《Assuredly, they cannot.》— 用副词 Assuredly 单独成句作答，是省略句（省略了 claim that），语气斩钉截铁；学生常写成 Assuredly, they cannot claim，反而啰嗦。注意此处 cannot 是对上句 can 的呼应，情态动词要成对使用才显严密。
@@ -631,12 +637,14 @@ En conclusion, nous vous exhortons, Monsieur le Président, à laisser votre bil
 全文四段，是「书信体 + 议论文」的混合结构：首段用呼语 Monsieur le Président 完成 Interpellation，并以二分设问（doit-il être jugé sur... ou sur...）立起争议；中间两段以 D'abord / Ensuite 两个连接词领起，分别论证「经济」与「安全/外交」，段内遵循「数据 → 因果链 → Imaginez/Supposez 具体化 → 反问施压」的节奏；末段用 C'est pour... que nous parlons 三连 Anaphore 收束并呼吁。全篇靠 Modalisation（nous croyons / mérite / incontestablement / Assurément）维持「恭敬而坚定」的情态。
 
 **好词好句型**
+
 - 《C'est précisément parce que votre bilan a été éclipsé par les scandales que nous nous adressons à vous aujourd'hui.》— c'est... que 强调句型 + précisément 强化原因，把写信动机放在句首突出；可套用在「引言抛立场」或书信开头说明写作缘由。
 - 《Ce renversement n'était pas accidentel : votre Omnibus Budget Reconciliation Act de 1993 a fait passer le taux d'imposition supérieur de 28 à 39,6 pour cent, ce qui a augmenté les recettes fédérales et permis des investissements dans les priorités nationales.》— 冒号后先给具体措施，再用 ce qui 关系从句引出结果，是标准的 Approfondir（深挖因果）；注意 faire passer... de... à... 是「使……从……变为……」的高分表达，可套用在「因果推导」段。
 - 《Imaginez une mère célibataire à Detroit qui, après des années d'aide sociale, a trouvé un emploi stable grâce à l'expansion économique.》— 命令式 Imaginez + 具体人物，把抽象数据落到可感场景；可套用在「数据之后补一个具体例子」来增强说服力。
 - 《C'est pour les emplois que vous avez créés que nous parlons. C'est pour les communautés que vous avez rendues plus sûres que nous parlons. C'est pour la paix que vous avez aidé à bâtir que nous parlons.》— 三句同构的 Anaphore + 强调句，层层加码收在 nous parlons，适合「结论呼吁」段制造节奏。
 
 **重点难点**
+
 - 《...ce qui a augmenté les recettes fédérales...》— ce qui 关系从句，先行词是前面整个主句（法案把税率提高这件事），不是某个名词；学生常误用 qui 或把 ce qui 拆开，导致指代错误。记住：指代整句用 ce qui（作主语）/ ce que（作宾语）。
 - 《pouvez-vous vraiment être considéré comme un échec quand vos politiques ont sorti des millions de personnes de la pauvreté ?》— 情态动词 pouvoir 在此表「合理性/可能性」，配合 quand 引导的反驳状语构成反问施压；学生易漏掉被动 être considéré，写成 pouvez-vous considérer，主语角色就从「被评价者」变成「评价者」，逻辑全变。
 - 《Vos critiques peuvent-ils honnêtement affirmer que ces réalisations sont insignifiantes ? Assurément, ils ne le peuvent pas.》— 第二句用中性代词 le 代替前句的 affirmer que... 整个动作，是法语特有的「代词复指」；学生常写成 ils ne peuvent pas 而漏掉 le，句子虽通但不够严密。另注意主谓倒装 peuvent-ils 在正式反问中必须保留连字符。

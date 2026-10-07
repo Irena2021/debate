@@ -546,12 +546,28 @@ def parse_essays(text):
     return m.group(1).strip(), m.group(2).strip()
 
 
+def _tidy_list(text):
+    """在紧跟非空、非列表行的 `- ` 列表项前补一个空行。
+
+    LLM 常把小标题（如「**好词好句型**」）与紧随的 `- 例句` 直接相连、中间不留空行，
+    Python-Markdown 因此不识别为列表，整段挤成一坨。这里统一补齐空行。
+    """
+    out, prev = [], None
+    for line in text.split("\n"):
+        if (re.match(r"\s*[-*]\s+", line) and prev is not None
+                and prev.strip() and not re.match(r"\s*[-*]\s+", prev)):
+            out.append("")
+        out.append(line)
+        prev = line
+    return "\n".join(out)
+
+
 def _fmt_debrief(en, fr):
     lines = ["### 🔍 范文精讲", ""]
     if en:
-        lines += ["**English**", "", en.strip(), ""]
+        lines += ["**English**", "", _tidy_list(en.strip()), ""]
     if fr:
-        lines += ["**Français**", "", fr.strip(), ""]
+        lines += ["**Français**", "", _tidy_list(fr.strip()), ""]
     return lines
 
 

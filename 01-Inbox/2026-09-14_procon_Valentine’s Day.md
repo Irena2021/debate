@@ -213,12 +213,14 @@ En conclusion, la Saint-Valentin ne saurait être réduite à un simple stratag�
 全文四段，呈「引言—理由一—理由二—结论」的经典议论文骨架：引言用「shop windows fill with hearts」的场景切入并抛出反问，随即用 While 让步句承认反方（commercial excess），再用 remains a valuable occasion 亮出立场。主体两段各由一个序数副词（First / Second）领起，段内走「论点→引语佐证→Imagine 举例→小结回扣」的因果链，把抽象理由落到具体画面。结论用 In conclusion 收束，先重申两个分论点，再用 Of course... Yet... 的让步—转折收尾，最后以 provided we celebrate it with sincerity rather than obligation 提出条件式呼吁。
 
 **好词好句型**
+
 - 《is Valentine's Day still worth celebrating?》— 引言用反问把读者拉进争议，比直接陈述立场更有张力；可套用于「引言抛立场」：先问一句大众关心的问题，再给出自己的答案。
 - 《While critics denounce its commercial excess, Valentine's Day remains a valuable occasion for honouring our closest bonds》— While 引导让步状语从句，先承认对方合理之处再转折立论，是议论文最稳的开场句式；可套用于任何「有人说……但我认为……」的立场句。
 - 《Imagine a couple whose weeks are consumed by work and chores: on February fourteenth, they set aside an evening...》— 用 Imagine 引出具体场景，把抽象论证变成可感画面，冒号后紧跟细节；可套用于「举例论证」：Imagine a + 人物 + whose...，再用冒号展开动作。
 - 《far from superfluous, this celebration strengthens the very bonds that give our lives meaning》— far from + 形容词置于句首作强调，the very + 名词加强语气；可套用于「结论呼吁」或段末升华，把普通结论写得有力。
 
 **重点难点**
+
 - 《the very bonds that give our lives meaning》：the very 不是「非常」，而是「正是、恰恰」的强调用法，后接 that 定语从句。学生常误写成 the very bonds give...，漏掉关系代词 that，导致两个谓语并列。
 - 《no one should feel obliged to spend beyond their means》：should 表「应该」的劝告语气，feel obliged to 是「感到有义务」，beyond one's means 是「超出财力」的固定搭配。易错点是把 obliged 写成 obligated（虽可通，但此处固定搭配用 obliged），以及 means 此处是「财力」而非「方法」，不能改成 mean。
 - 《provided we celebrate it with sincerity rather than obligation》：provided (that) 引导条件状语从句，相当于 if，但语气更正式、更像「前提条件」。学生常与 unless 混淆——unless 是「除非」，逻辑相反；另外 rather than 后接名词 obligation，需与前面 with sincerity 保持平行结构。
@@ -229,12 +231,14 @@ En conclusion, la Saint-Valentin ne saurait être réduite à un simple stratag�
 全文四段，遵循「引言—论据一—论据二—结论」的规范结构：引言以「les vitrines se remplissent de cœurs」的具体意象开篇，用反问「mérite-t-elle encore d'être célébrée ?」抛出争议，再以 Certes... mais... 的让步—转折亮明立场。主体两段分别用 D'abord 和 Ensuite 领起，段内采用「论点→Selon 引语→Or 转折推进→Imaginez 举例→Bref 小结」的因果链（Approfondir），层层深入。结论用 En conclusion 收束，先重申两点，再用 Bien sûr... Pourtant... 让步转折，最后以 à condition de... 的条件式呼吁收尾，情态色彩（Modalisation）贯穿始终。
 
 **好词好句型**
+
 - 《la Saint-Valentin mérite-t-elle encore d'être célébrée ?》— 主谓倒装构成反问，把读者带入争议核心，比平铺直叙更有力；可套用于「引言抛立场」：用动词—主语倒装提问，再作答。
 - 《Certes, les critiques dénoncent ses excès commerciaux, mais elle demeure une occasion précieuse d'honorer nos liens les plus chers》— Certes... mais... 是法语议论文最地道的让步—转折框架，先承认反方再立论；可套用于任何「承认对方有理但坚持己见」的立场句。
 - 《Or, la complexité de la vie peut éclipser ces moments de tendresse》— Or 在此不是「或者」，而是承上启下的逻辑连接词，表「然而、而」，推动论证深入；可套用于「因果推导」：前句陈述事实，Or 引出其后果或转折。
 - 《Imaginez un couple absorbé par le travail : le quatorze février, il s'accorde une soirée...》— 用命令式 Imaginez 引出假设场景，冒号后展开细节，把抽象论证具象化；可套用于「举例论证」：Imaginez + 人物 + 过去分词修饰，再用冒号铺陈动作。
 
 **重点难点**
+
 - 《elle nous invite à nous surpasser pour la personne que nous aimons》：inviter à 后接不定式，代词式动词 se surpasser 需与主语 nous 一致变为 nous surpasser。学生易错写成 nous surpassons（误用变位动词），或漏掉 à 直接用不定式。
 - 《Qu'elle évoque la chaleur ou mette en lumière des aspects à améliorer》：Que... ou que... + 虚拟式（évoque、mette 均为 subjonctif）表示「无论……还是……」，是高级让步结构。难点在于必须用虚拟式而非直陈式，且两个 que 从句都要虚拟式，学生常只改一个。
 - 《la Saint-Valentin ne saurait être réduite à un simple stratagème commercial》：ne saurait + 不定式是条件式现在时 savoir 的否定，表「不能、不应」，语气比 ne peut pas 更正式、更委婉。易错点是把 saurait 当成普通将来时，或漏掉 ne 只写 saurait，破坏否定结构。
@@ -274,12 +278,14 @@ En somme, nous refusons l'idée que l'amour doive s'acheter pour se prouver. C'e
 全文共四段，采用「书信体 + 问题—解决」的论说结构：引言段用数据（$29.1 billion）和「We, the students of Quebec」确立发信人身份并直接呼应收件人 Ms. Ledbetter；两个主体段各以一个分论点开头（First... / Second...），每段内部走「论点→数据/引语支撑→举例→反问施压」的因果链；结尾段用 Anaphore（It is for... that we speak 三连）收束并发出行动呼吁。体裁工具上，通篇用 Interpellation（Ms. Ledbetter, can you honestly claim...）保持对话感，用 Modalisation（neither inevitable nor desirable / must be rethought）表明立场强度，用反问句把举证责任推给对方。
 
 **好词好句型**
+
 - 《We, the students of Quebec, believe this spending is neither inevitable nor desirable.》— 用同位语「We, the students of...」亮明集体身份，再用 neither...nor 双否定框定立场，比单说 I think it is bad 更有分量；可套用在「引言抛立场」，尤其写给官方或机构的信。
 - 《which inevitably encourages people already burdened by personal debt to indulge beyond their means》— which 引导非限制性关系从句承接前句数据，inevitably 强化因果必然性，burdened by / indulge beyond their means 是精准的书面表达；可套用在「因果推导」，把统计数字转成对普通人的影响。
 - 《can you honestly claim that such pressure serves the workers and businesses you represent, rather than the marketing budgets of a few large chains?》— 反问句 + rather than 对比结构，把对方逼到「要么承认、要么否认」的位置；可套用在「反问施压」，结尾前用来动摇对方立场。
 - 《It is for our wallets that we speak; it is for our relationships that we speak; it is for the small, sincere gestures that we speak.》— 强调句 It is...that 加三连排比（Anaphore），节奏递进、情感升温；可套用在「结论呼吁」，把三个诉求并列推向高潮。
 
 **重点难点**
+
 - 关系从句 which 的先行词判断：本句 which inevitably encourages... 的 which 指代的是前面整个「消费 29.1 亿」这一事实，而非某个单词，所以从句谓语用单数 encourages。学生常误把 which 当成只指最近的名词，导致主谓不一致。
 - 情态动词的语气差别：must be rethought 表「必须」，是强义务；can you honestly claim 里的 can 表「能力/资格」，用于反问时带讽刺意味。若换成 should be rethought 语气就软了，说服力下降——要按立场强度选词。
 - 虚拟/条件式的委婉施压：would you not agree that... 用条件式而非 Do you agree，语气更礼貌却更难拒绝，是英语书信里「礼貌施压」的常用手段；学生常直接写 Do you agree，显得生硬甚至冒犯。
@@ -290,12 +296,14 @@ En somme, nous refusons l'idée que l'amour doive s'acheter pour se prouver. C'e
 全文四段，遵循「书信体 + 论点递进」的论说框架：引言段以「Chaque 14 février」的场景描写切入，引数据（29,1 milliards de dollars）后亮出「Nous, jeunes du Québec」的集体身份，并用 Interpellation 直接呼应收件人 Madame la Ministre；两个主体段各由 D'abord... / Ensuite... 领起一个分论点，段内按「论点→引语/数据→Imaginez 举例→反问→诉求」推进；结尾段用 Anaphore（C'est pour... que nous parlons 三连）收束并落到「Agissez dès maintenant」的行动呼吁。体裁工具上，通篇靠 Interpellation（Madame la Ministre, pouvez-vous vraiment affirmer...）维持对话张力，用 Modalisation（ni inévitable ni souhaitable / il faut repenser）标示立场强度，用反问把举证责任推给对方。
 
 **好词好句型**
+
 - 《Nous, jeunes du Québec, estimons que cette dérive n'est ni inévitable ni souhaitable.》— 同位语「Nous, jeunes du Québec」确立集体身份，ni...ni 双否定框定立场，dérive（偏差、失控）一词比 simple problème 更精准有力；可套用在「引言抛立场」，写给部长、市长等官方收件人。
 - 《ce qui pousse inévitablement des personnes déjà endettées à acheter au-delà de leurs moyens》— ce qui 承接前句整件事作主语，inévitablement 强化因果必然，endettées / au-delà de leurs moyens 是地道的书面表达；可套用在「因果推导」，把统计数字落到具体人群身上。
 - 《pouvez-vous vraiment affirmer que cette pression sert les travailleurs et les commerces de chez nous, plutôt que les budgets publicitaires de quelques grandes chaînes ?》— 反问 + plutôt que 对比，把对方逼入「承认或否认」的两难；可套用在「反问施压」，放在主体段末尾动摇对方。
 - 《C'est pour nos portefeuilles que nous parlons ; c'est pour nos relations que nous parlons ; c'est pour les petites attentions sincères que nous parlons.》— 强调句 C'est...que 加三连排比（Anaphore），层层递进、情感升温；可套用在「结论呼吁」，把多个诉求并列推向高潮。
 
 **重点难点**
+
 - ce qui 与 qui 的区分：本句 ce qui pousse... 中 ce qui 作主语，指代前面「消费者要花 29,1 亿」这整件事；若写成 qui 就变成指代最近的名词，意思全错。学生最常在这里混淆，记住「指代整句用 ce qui，指代名词用 qui」。
 - 虚拟式与直陈式的语气差别：结尾 l'idée que l'amour doive s'acheter 用虚拟式（doive），因为主句 nous refusons 表达否定/拒斥态度，从句须用虚拟式；若换成直陈式 doit，语法就错了。这是法语议论文高频扣分点。
 - 条件式的委婉施压：ne conviendriez-vous pas que... 用条件式而非直陈 Convenez-vous，语气礼貌却更难拒绝，是法语书信「礼貌施压」的惯用手法；学生常直接写 Ne convenez-vous pas，显得生硬甚至失礼。
