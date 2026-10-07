@@ -1,6 +1,6 @@
 # Internet
 
-> **元信息**：英·中·法 | 来源：Britannica ProCon | 分类：Social Issues | [原文](https://www.britannica.com/procon/Internet-debate) | 2026-09-14
+> **元信息**：英·中·法 | 来源：Britannica ProCon | 分类：Social Issues | [原文](https://www.britannica.com/procon/Internet-debate) | 2026-10-06
 
 ---
 
@@ -8,51 +8,54 @@
 
 ### 议题速览
 
-- 中：互联网彻底改变了我们的生活，但它到底是在让我们变聪明，还是在让我们变笨、变懒、失去专注力？
-- EN：The Internet has transformed every part of our lives, but is it making us smarter, or is it making us less focused, less capable, and less intelligent?
-- FR：Internet a transformé tous les aspects de notre vie, mais nous rend-il plus intelligents, ou plutôt moins concentrés, moins capables et moins intelligents ?
+- 中：互联网这项革命性发明究竟是在让我们变笨、变懒、失去专注力，还是在赋予我们前所未有的信息与能力？这就是本辩题要争的核心。
+- EN：The debate asks whether the Internet, however revolutionary, is actually making us dumber, lazier, and less focused, or whether it is giving us unprecedented access to information and power.
+- FR：Le débat consiste à savoir si Internet, aussi révolutionnaire soit-il, nous rend réellement plus bêtes, plus paresseux et moins concentrés, ou s'il nous donne un accès et un pouvoir sans précédent à l'information.
 
 ### 正方立场
 
-- 中：互联网的速度和无处不在是前所未有的，它正在重新改造我们的大脑——让我们更难专注、记忆力下降、只愿意快速浏览而不愿深度阅读，还可能导致数字成瘾。
-- EN：The speed and ubiquity of the Internet is unlike any previous technology, and it is rewiring our brains for the worse — reducing our focus, changing our memory, promoting skimming over deep reading, and leading to digital addiction.
-- FR：La vitesse et l'omniprésence d'Internet sont sans précédent, et il modifie notre cerveau pour le pire : il réduit notre concentration, change notre mémoire, favorise la lecture rapide au détriment de la lecture profonde et peut mener à une dépendance numérique.
+- 中：互联网的速度和无处不在是前所未有的，它正在重塑我们的大脑，让我们更难专注、记忆力下降、只愿浏览而不愿深读，还容易上瘾。
+- EN：The Internet's speed and ubiquity are unlike any previous technology, and they are rewiring our brains for the worse—weakening focus, changing memory, encouraging skimming over deep reading, and fostering digital addiction.
+- FR：La vitesse et l'omniprésence d'Internet sont sans précédent, et elles reprogramment notre cerveau pour le pire : concentration affaiblie, mémoire modifiée, lecture en diagonale plutôt que lecture profonde, et dépendance numérique.
 
-- 中：智商分数几十年来一直在下降，而这恰好与互联网等技术的兴起同步——20世纪智商持续上升的「弗林效应」正在逆转，挪威研究发现每代人智商下降约7分。
-- EN：IQ scores have been falling for decades, coinciding with the rise of technologies like the Internet — the Flynn effect (IQ rising three points per decade in the 20th century) is reversing, with a Norwegian study finding a drop of about 7 IQ points per generation.
-- FR：Les scores de QI baissent depuis des décennies, en même temps que l'essor des technologies comme Internet — l'effet Flynn (une hausse de trois points de QI par décennie au 20e siècle) s'inverse, une étude norvégienne ayant constaté une baisse d'environ 7 points de QI par génération.
+- 中：智商分数几十年来持续下降，正好与互联网等技术的兴起同步，说明技术可能正在拉低我们的认知能力。
+- EN：IQ scores have been falling for decades, coinciding with the rise of technologies like the Internet, which suggests these tools may be lowering our cognitive abilities.
+- FR：Les scores de QI baissent depuis des décennies, en même temps que se développent des technologies comme Internet, ce qui suggère que ces outils pourraient diminuer nos capacités cognitives.
 
-- 中：互联网让我们连简单的事情都不会做了——从开灯、煮饭到记路、算时间，我们越来越依赖语音助手和搜索引擎，基本生活能力正在退化。
-- EN：The Internet is causing us to lose the ability to perform simple tasks — from turning on lights and cooking rice to remembering directions and telling time, we increasingly rely on voice assistants and search engines, and our basic life skills are declining.
-- FR：Internet nous fait perdre la capacité d'accomplir des tâches simples — de l'allumage des lumières à la cuisson du riz, en passant par la mémorisation d'itinéraires et la lecture de l'heure, nous dépendons de plus en plus des assistants vocaux et des moteurs de recherche, et nos compétences de base régressent.
+- 中：我们越来越依赖互联网和语音助手完成简单任务，正在丧失独立完成基本事情的能力。
+- EN：We increasingly rely on the Internet and voice assistants for simple tasks, and we are losing the ability to do basic things on our own.
+- FR：Nous dépendons de plus en plus d'Internet et des assistants vocaux pour des tâches simples, et nous perdons la capacité de faire les choses de base par nous-mêmes.
 
 ### 反方立场
 
-- 中：几乎所有新技术刚出现时都被人恐惧，但这些恐惧大多没有根据——人们曾担心火车会伤害女性身体、电话会破坏社交，结果这些担忧都被证明是多余的。
-- EN：Virtually all new technologies have been feared when they first appeared, and those fears have been largely unfounded — people once worried that trains would harm women's bodies or that telephones would destroy social life, yet these fears proved groundless.
-- FR：Presque toutes les nouvelles technologies ont suscité la peur à leur apparition, et ces craintes se sont révélées largement infondées — on craignait autrefois que les trains nuisent au corps des femmes ou que le téléphone détruise la vie sociale, mais ces peurs se sont avérées sans fondement.
+- 中：几乎所有新技术一开始都被恐惧和抵制，但这些担忧大多没有根据，互联网也不例外。
+- EN：Virtually every new technology has been feared and resisted at first, yet those fears have mostly proven unfounded—and the Internet is no exception.
+- FR：Presque toutes les nouvelles technologies ont d'abord été craintes et rejetées, mais ces peurs se sont révélées largement infondées, et Internet ne fait pas exception.
 
-- 中：互联网是多元群体和弱势群体的福音，它让更多人获得平等的信息 access——而且用智商测试来定义「聪明」本身就是有问题的，带有种族、阶级和性别偏见。
-- EN：The Internet is a gift to diverse and challenged populations, giving more people equal access to information — and using IQ tests to define "smart" is itself problematic, as these tests are racist, classist, and sexist.
-- FR：Internet est un cadeau pour les populations diverses et défavorisées, offrant à plus de gens un accès égal à l'information — et utiliser les tests de QI pour définir l'intelligence est en soi problématique, car ces tests sont racistes, classistes et sexistes.
+- 中：互联网为多元群体和弱势人群提供了平等获取信息的机会，而「变笨」的说法本身依赖有偏见的智商测试，还忽视了无法上网的大量人群。
+- EN：The Internet gives diverse and disadvantaged populations equal access to information, while the claim that it "makes us stupid" relies on biased IQ tests and ignores the many people who still lack reliable access.
+- FR：Internet offre un accès égal à l'information aux populations diverses et défavorisées, alors que l'idée qu'il nous « abêtit » repose sur des tests de QI biaisés et ignore les nombreuses personnes qui n'ont toujours pas d'accès fiable.
 
-- 中：大脑运作方式改变不一定是坏事——我们只是把记忆「外包」给了互联网，把脑力用在更有价值的地方，就像不需要记住每个事实本身，只需要知道去哪里找到它。
-- EN：Changing how the brain works is not necessarily bad — we are simply outsourcing memory to the Internet and using our mental resources for more valuable things, like knowing where to find facts rather than memorizing the facts themselves.
-- FR：Changer le fonctionnement du cerveau n'est pas forcément mauvais — nous externalisons simplement la mémoire vers Internet et utilisons nos ressources mentales pour des choses plus utiles, comme savoir où trouver les faits plutôt que de les mémoriser.
+- 中：大脑改变工作方式、我们改变获取信息的方式，并不一定是坏事——把记忆「外包」给网络，其实是善用可用工具。
+- EN：Changing how the brain works and how we access information is not necessarily bad—outsourcing memory to the web can simply mean making the most of the tools available to us.
+- FR：Changer le fonctionnement du cerveau et notre façon d'accéder à l'information n'est pas forcément mauvais : externaliser la mémoire vers le web peut simplement signifier tirer le meilleur parti des outils disponibles.
 
 ### 写作借鉴
 
-- EN：It takes patience and concentration to...
-- 中：用于强调某种能力需要付出努力才能获得，适合在论证「互联网削弱了某种能力」时引出对比。
-- FR：Il faut de la patience et de la concentration pour...
+- EN：It takes patience and concentration to read deeply, and the Internet is training us to do the opposite.
+- 中：深度阅读需要耐心和专注，而互联网正在训练我们做相反的事。
+- 法：La lecture profonde exige de la patience et de la concentration, et Internet nous entraîne à faire le contraire.
+- 用法：引出论点——用对比说明某事物带来的负面影响。
+
+- EN：Many technologies considered commonplace today were once thought to be extremely dangerous to users and harmful to society.
+- 中：许多今天被视为平常的技术，曾经被认为对使用者极其危险、对社会极其有害。
+- 法：Beaucoup de technologies considérées aujourd'hui comme banales étaient autrefois jugées extrêmement dangereuses pour leurs utilisateurs et nuisibles pour la société.
+- 用法：让步转折——先承认对方的恐惧，再指出这种恐惧往往没有根据。
 
 - EN：This might sound a little depressing, but it makes perfect sense if we are making the most of the tools and resources available to us.
-- 中：用于「让步转折」——先承认对方观点听起来有道理，再转折说明其实合理，适合反驳时使用。
-- FR：Cela peut sembler un peu déprimant, mais cela a parfaitement du sens si nous tirons le meilleur parti des outils et des ressources à notre disposition.
-
-- EN：The basis of the argument that... is problematic and ignores...
-- 中：用于「驳斥对方论据」——指出对方论证的基础有问题，并且忽略了某些重要群体或事实。
-- FR：Le fondement de l'argument selon lequel... est problématique et ignore...
+- 中：这听起来也许有点令人沮丧，但如果我们是在充分利用手头的工具和资源，那就完全说得通。
+- 法：Cela peut sembler un peu déprimant, mais c'est tout à fait logique si nous tirons le meilleur parti des outils et des ressources dont nous disposons.
+- 用法：总结——先承认对方观点有道理，再重新解释为自己一方的优势。
 
 ## 📖 背景 Background
 
@@ -62,11 +65,11 @@ Few observers would deny that the Internet has been one of the most significant 
 
 **中文**
 
-很少有观察者会否认互联网是现代历史上最重要的发明之一。它于20世纪60年代由美国国防部的一个名为ARPANET的项目和网络发展而来，主要用于学术和研究目的。从这个网络演变而来的包罗万象的互联网通信系统，已经触及世界的每一个角落、生活的每一个领域以及人类活动和互动的每一个方面，即使没有以激进的方式彻底改变它们。但是，这一革命性发展的负面影响又如何呢？
+很少有观察者会否认互联网是现代历史上最重要的发明之一。它于20世纪60年代由美国国防部的一个名为ARPANET的项目和网络发展而来，主要用于学术和研究目的。从这个网络演变而来的包罗万象的互联网通信系统，已经触及世界的每一个角落、生活的每一个领域、人类活动和互动的每一个方面，即使没有以激进的方式将其彻底改变。但是，这一革命性发展有没有负面影响呢？
 
 **Français**
 
-Peu d'observateurs nieraient qu'Internet a été l'une des inventions les plus importantes de l'histoire moderne. Développé dans les années 1960 à partir d'un projet et d'un réseau du département de la Défense des États-Unis appelé ARPANET, principalement à des fins académiques et de recherche, le système de communication Internet global qui a évolué à partir de ce réseau n'a laissé aucune région du monde, aucun domaine de la vie et aucun aspect de l'activité et de l'interaction humaines intacts, voire transformés de manière radicale. Mais qu'en est-il des aspects négatifs de ce développement révolutionnaire ?
+Peu d'observateurs nieraient qu'Internet a été l'une des inventions les plus importantes de l'histoire moderne. Développé dans les années 1960 à partir d'un projet et réseau du département de la Défense des États-Unis appelé ARPANET, principalement à des fins académiques et de recherche, le système de communication Internet global qui a évolué à partir de ce réseau n'a laissé aucune région du monde, aucun domaine de la vie et aucun aspect de l'activité et de l'interaction humaines intacts, voire transformés de manière radicale. Mais qu'en est-il des aspects négatifs de ce développement révolutionnaire ?
 
 ## ✅ 正方论点 Pros
 
@@ -78,15 +81,15 @@ The Internet has reduced our ability to focus; changed how our memory functions;
 
 **中文**
 
-正方论点1：互联网的速度和无处不在与以往的突破性技术不同，它正在以更糟的方式重新编程我们的大脑。
+正方观点1：互联网的速度和无处不在不同于以往突破性技术，它正在把我们的头脑重新编程，而且越编越糟。
 
-互联网降低了我们的专注能力；改变了我们记忆的运作方式；促使人们浏览文本而非深入、批判性地阅读（这反过来又助长了危险的虚假信息）；并改变了我们与人互动的方式。数字成瘾也是一个令人担忧的问题。在2020年更新的《浅薄：互联网如何改变我们的大脑》一书中，尼古拉斯·卡尔总结道：“评估新信息——衡量其准确性、权衡其相关性和价值、将其置于背景中——需要耐心和专注，而互联网从设计上就颠覆了耐心和专注。当大脑被刺激所淹没时——就像我们盯着联网的电脑屏幕时通常发生的那样——注意力就会分散，思维变得肤浅，记忆力也会受损。我们变得不那么善于反思，更加冲动。我认为，互联网远非增强人类智力，反而使其退化。”2019年的一项研究发现，互联网“能够产生急性和持续性的改变”，涉及三个方面：“a) 注意力能力，因为不断演变的……
+互联网降低了我们的专注能力；改变了我们记忆的运作方式；促使人们浏览式略读文本，而不是深入、批判性地阅读（这反过来又助长了危险的虚假信息）；并改变了我们与人互动的方式。数字成瘾也是一个令人担忧的问题。在2020年更新的《浅薄：互联网如何改变我们的大脑》一书中，尼古拉斯·卡尔总结道：“评估新信息需要耐心和专注——判断其准确性，权衡其相关性和价值，将其置于语境中——而互联网从设计上就颠覆了耐心和专注。当大脑被刺激过度加载时，就像我们盯着联网电脑屏幕时通常发生的那样，注意力会碎裂，思考变得肤浅，记忆力受损。我们变得不那么善于反思，更加冲动。我认为，互联网远没有增强人类智力，反而使其退化。”2019年的一项研究发现，互联网“能够产生急性和持续性的改变”，涉及三个方面：“a）注意力能力，因为不断演变的……
 
 **Français**
 
-Argument pour 1 : La vitesse et l'omniprésence d'Internet sont différentes des technologies révolutionnaires précédentes et reprogramment notre cerveau pour le pire.
+Thèse 1 : La vitesse et l'omniprésence d'Internet diffèrent des technologies révolutionnaires précédentes et reprogramment notre cerveau en mal.
 
-Internet a réduit notre capacité de concentration ; modifié le fonctionnement de notre mémoire ; favorisé le survol du texte au détriment d'une lecture approfondie et critique (ce qui, à son tour, favorise la désinformation dangereuse) ; et changé notre façon d'interagir avec les gens. La dépendance numérique est également une préoccupation. Dans la mise à jour de 2020 de The Shallows : What the Internet Is Doing to Our Brains, Nicholas Carr résume : « Il faut de la patience et de la concentration pour évaluer de nouvelles informations — pour jauger leur exactitude, peser leur pertinence et leur valeur, les replacer dans leur contexte — et Internet, par sa conception même, subvertit la patience et la concentration. Lorsque le cerveau est surchargé de stimuli, comme c'est généralement le cas lorsque nous fixons un écran d'ordinateur connecté à un réseau, l'attention se fragmente, la pensée devient superficielle et la mémoire souffre. Nous devenons moins réfléchis et plus impulsifs. Loin d'améliorer l'intelligence humaine, je soutiens qu'Internet la dégrade. » Une étude de 2019 a révélé qu'Internet « peut produire des altérations à la fois aiguës et durables » dans trois domaines : « a) les capacités attentionnelles, car l'évolution constante…
+Internet a réduit notre capacité de concentration ; modifié le fonctionnement de notre mémoire ; favorisé le survol rapide des textes au détriment d'une lecture profonde et critique (ce qui, à son tour, favorise la désinformation dangereuse) ; et changé notre façon d'interagir avec les gens. La dépendance numérique est également préoccupante. Dans la mise à jour de 2020 de The Shallows : What the Internet Is Doing to Our Brains, Nicholas Carr résume : « Il faut de la patience et de la concentration pour évaluer de nouvelles informations — pour juger de leur exactitude, peser leur pertinence et leur valeur, les replacer dans leur contexte — et Internet, par sa conception même, sape la patience et la concentration. Lorsque le cerveau est surchargé de stimuli, comme c'est généralement le cas lorsque nous fixons un écran d'ordinateur connecté à un réseau, l'attention se fragmente, la pensée devient superficielle et la mémoire souffre. Nous devenons moins réfléchis et plus impulsifs. Loin d'améliorer l'intelligence humaine, je soutiens qu'Internet la dégrade. » Une étude de 2019 a révélé qu'Internet « peut produire des altérations à la fois aiguës et durables » dans trois domaines : « a) les capacités attentionnelles, car l'évolution constante…
 
 ### Pro 2: IQ scores have been falling for decades, coinciding with the rise of technologies, including the Internet.
 
@@ -96,15 +99,15 @@ For the majority of the 20th century, IQ scores rose an average of three points 
 
 **中文**
 
-正方论点2：智商分数几十年来一直在下降，恰逢包括互联网在内的技术兴起。
+正方观点2：智商分数几十年来一直在下降，而这恰好与包括互联网在内的技术的兴起同时发生。
 
-在20世纪的大部分时间里，智商分数平均每十年上升三点，这被称为弗林效应，以新西兰智力研究员詹姆斯·R·弗林命名。弗林认为智商的持续增长与更好的营养、医疗保健和教育有关。然而，2018年挪威的一项研究发现弗林效应出现逆转，由于环境、社会和生活方式的变化，包括过多技术刺激的影响，每代人智商下降7点；具体来说，弗林效应在20世纪70年代中期出生的人群中达到顶峰，此后一直在下降，而这一下降最显著地与互联网的兴起相吻合。正如FCLT Global（一家金融智库）研究传播总监埃文·霍罗维茨所总结的：“人们正在变得越来越笨。这不是一种评判，而是一个全球性的事实。”弗林注意到英国男性青少年智商分数的下降，并推测了一个原因：“看起来英国青少年中存在某种问题。我们所知道的是，青年文化更加注重视觉……”
+在20世纪的大部分时间里，智商分数平均每十年上升三点，这被称为弗林效应，以新西兰智力研究者詹姆斯·R·弗林命名。弗林认为，智商的持续上升与更好的营养、医疗保健和教育有关。然而，2018年挪威的一项研究发现弗林效应出现逆转，由于环境、社会和生活方式的变化，包括过多技术刺激的影响，每代人智商下降7点；具体来说，弗林效应在20世纪70年代中期出生的人身上达到顶峰，但此后一直在下降，而最重要的巧合是，这与互联网的兴起同时发生。正如FCLT Global（一家金融智库）研究传播主任埃文·霍罗威茨所总结的：“人们正变得越来越笨。这不是一种评判，而是一个全球性事实。”弗林注意到英国男性青少年智商分数下降，并推测了一个原因：“看起来英国青少年身上有什么不对劲。我们知道的是，青年文化更注重视觉……”
 
 **Français**
 
-Argument pour 2 : Les scores de QI baissent depuis des décennies, ce qui coïncide avec l'essor des technologies, y compris Internet.
+Thèse 2 : Les scores de QI baissent depuis des décennies, ce qui coïncide avec l'essor des technologies, y compris Internet.
 
-Pendant la majeure partie du XXe siècle, les scores de QI ont augmenté en moyenne de trois points par décennie, ce qu'on appelle l'effet Flynn, du nom de James R. Flynn, un chercheur néo-zélandais en intelligence. Flynn estime que cette augmentation constante du QI était liée à une meilleure nutrition, aux soins de santé et à l'éducation. Cependant, une étude norvégienne de 2018 a constaté une inversion de l'effet Flynn, avec une baisse de 7 points de QI par génération en raison de changements environnementaux, sociaux et de mode de vie, y compris l'effet d'une stimulation technologique excessive ; plus précisément, l'effet Flynn a atteint son apogée pour les personnes nées au milieu des années 1970 mais a diminué depuis, ce qui coïncide, de manière très significative, avec l'essor d'Internet. Comme le résume Evan Horowitz, directeur de la communication de la recherche chez FCLT Global (un groupe de réflexion financier) : « Les gens deviennent plus bêtes. Ce n'est pas un jugement, c'est un fait mondial. » Flynn a noté une baisse des points de QI chez les adolescents britanniques et a émis une hypothèse sur la cause : « On dirait qu'il y a quelque chose qui cloche chez les adolescents britanniques. Ce que nous savons, c'est que la culture jeune est plus visuelle…
+Pendant la majeure partie du XXe siècle, les scores de QI ont augmenté en moyenne de trois points par décennie, ce qu'on appelle l'effet Flynn, d'après James R. Flynn, un chercheur néo-zélandais en intelligence. Flynn pense que cette augmentation constante du QI était liée à une meilleure nutrition, à de meilleurs soins de santé et à une meilleure éducation. Cependant, une étude norvégienne de 2018 a constaté une inversion de l'effet Flynn, avec une baisse de 7 points de QI par génération en raison de changements environnementaux, sociaux et de mode de vie, y compris l'effet d'une trop grande stimulation technologique ; plus précisément, l'effet Flynn a atteint son sommet chez les personnes nées au milieu des années 1970, mais il a diminué depuis, ce qui coïncide, de manière très significative, avec l'essor d'Internet. Comme le résume Evan Horowitz, directeur de la communication de la recherche chez FCLT Global (un groupe de réflexion financier) : « Les gens deviennent plus bêtes. Ce n'est pas un jugement, c'est un fait mondial. » Flynn a noté une baisse des points de QI chez les adolescents britanniques et a émis une hypothèse sur la cause : « On dirait qu'il y a quelque chose qui cloche chez les adolescents britanniques. Ce que nous savons, c'est que la culture jeune est plus visuelle…
 
 ### Pro 3: The Internet is causing us to lose the ability to perform simple tasks.
 
@@ -114,15 +117,15 @@ Pendant la majeure partie du XXe siècle, les scores de QI ont augmenté en moye
 
 **中文**
 
-正方论点3：互联网正在导致我们丧失完成简单任务的能力。
+正方观点3：互联网正在让我们失去完成简单任务的能力。
 
-“嘿，Alexa，打开浴室灯……播放我最喜欢的音乐播放列表，用Instant Pot煮米饭……给我读新闻……今天天气怎么样……”“嘿，Siri，设置一个计时器……给我姐姐打电话……获取去洛杉矶的路线……东京现在几点……我喜欢的那部电视剧是谁主演的……”虽然许多技术太新，尚未得到彻底研究，但我们依赖互联网做一切事情，从发邮件到查看谁在我们前门，再到查找信息，以至于我们忘记了如何完成或从未学会完成简单的任务。而且，网上信息的便捷获取让我们相信自己比实际更聪明。在2018年选举中，弗吉尼亚州官员了解到，Z世代的年轻人想通过邮寄投票，但不知道在哪里买邮票，因为他们太习惯于在线交流而不是通过美国邮政。我们需要数字助手语音播报的GPS地图才能开车穿过我们已居住多年的城镇。天普大学心理学教授诺拉·纽科姆解释说：“GPS设备导致我们的导航能力萎缩，而且……”
+“嘿，Alexa，打开浴室灯……播放我最喜欢的音乐播放列表，用Instant Pot煮米饭……给我读新闻……今天天气怎么样……”“嘿，Siri，设个计时器……给我姐姐打电话……导航到洛杉矶……东京现在几点……我喜欢的那部电视剧是谁主演的……”虽然许多技术太新，尚未得到彻底研究，但我们从电子邮件到查看谁在门口，再到查找信息，事事都依赖互联网，以至于我们忘记了如何完成或从未学会完成简单任务。而且，网上信息的易得性让我们相信自己比实际更聪明。在2018年选举中，弗吉尼亚州官员了解到，Z世代年轻人想邮寄投票，却不知道去哪里买邮票，因为他们太习惯在线交流，而不是通过美国邮政。我们开车穿过自己住了多年的城镇，也需要数字助手语音播报的GPS地图。天普大学心理学教授诺拉·纽科姆解释说：“GPS设备导致我们的导航能力萎缩，而且……”
 
 **Français**
 
-Argument pour 3 : Internet nous fait perdre la capacité d'accomplir des tâches simples.
+Thèse 3 : Internet nous fait perdre la capacité d'accomplir des tâches simples.
 
-« Hé Alexa, allume la lumière de la salle de bain… joue ma playlist musicale préférée, fais cuire du riz dans l'Instant Pot… lis-moi les nouvelles… quel temps fait-il aujourd'hui… » « Hé Siri, mets un minuteur… appelle ma sœur… donne-moi l'itinéraire pour Los Angeles… quelle heure est-il à Tokyo… qui joue dans cette série télé que j'aime… » Bien qu'une grande partie de cette technologie soit trop récente pour avoir été étudiée en profondeur, nous dépendons d'Internet pour tout, de l'e-mail à voir qui est à notre porte en passant par la recherche d'informations, à tel point que nous oublions comment accomplir des tâches simples ou ne les apprenons jamais. Et l'accessibilité des informations en ligne nous fait croire que nous sommes plus intelligents que nous ne le sommes. Lors de l'élection de 2018, les responsables de l'État de Virginie ont appris que les jeunes adultes de la génération Z voulaient voter par correspondance mais ne savaient pas où acheter des timbres, car ils sont tellement habitués à communiquer en ligne plutôt que par la poste américaine. Nous avons besoin de cartes GPS narrées par la voix d'un assistant numérique pour conduire à travers les villes où nous vivons depuis des années. Nora Newcombe, professeure de psychologie à l'université Temple, explique : « Les appareils GPS font atrophier nos compétences de navigation, et il…
+« Hé Alexa, allume la lumière de la salle de bains… joue ma playlist préférée, fais cuire du riz dans l'Instant Pot… lis-moi les nouvelles… quel temps fait-il aujourd'hui… » « Hé Siri, mets un minuteur… appelle ma sœur… donne-moi l'itinéraire pour Los Angeles… quelle heure est-il à Tokyo… qui joue dans cette série que j'aime… » Bien qu'une grande partie de cette technologie soit trop récente pour avoir été étudiée en profondeur, nous dépendons d'Internet pour tout, des e-mails au fait de voir qui est à notre porte en passant par la recherche d'informations, à tel point que nous oublions comment accomplir des tâches simples ou ne les apprenons jamais. Et l'accessibilité des informations en ligne nous fait croire que nous sommes plus intelligents que nous ne le sommes. Lors de l'élection de 2018, les responsables de l'État de Virginie ont appris que les jeunes adultes de la génération Z voulaient voter par correspondance mais ne savaient pas où acheter des timbres, car ils sont tellement habitués à communiquer en ligne plutôt que par la poste américaine. Nous avons besoin de cartes GPS narrées par la voix d'un assistant numérique pour traverser les villes où nous vivons depuis des années. Nora Newcombe, professeure de psychologie à l'université Temple, explique : « Les appareils GPS font atrophier nos compétences de navigation, et il…
 
 ## ❌ 反方论点 Cons
 
@@ -134,15 +137,15 @@ Many technologies and inventions considered commonplace today were once thought 
 
 **中文**
 
-反对观点1：几乎所有新技术，包括互联网，都曾令人恐惧，而这些恐惧在很大程度上是没有根据的。
+反对观点1：几乎所有的全新技术，包括互联网在内，都曾令人恐惧，而那些恐惧在很大程度上是没有根据的。
 
-许多今天被视为司空见惯的技术和发明，曾经被认为对使用者极其危险、对社会极其有害。新技术遭遇了技术恐惧症，人们回避并害怕它们。例如，有人担心女性乘坐火车会受到伤害，因为她们的“身体并非为每小时50英里的速度而设计”；她们的“子宫会在加速到那种速度时飞出身体”。还有人担心，无论性别如何，身体在如此高速下会直接融化。信息技术也未能逃脱延续数百年的技术恐惧症。希腊哲学家苏格拉底担心书写会取代知识和记忆。印刷机造成了“令人困惑且有害的书籍泛滥”，哲学家戈特弗里德·威廉认为这“可能导致人类重新陷入野蛮状态”。同样，报纸被认为会让人们在独自阅读新闻时与社会隔离，而不是聚集在教堂讲坛前获取信息。电报“对真相来说太快了”，而它的……
+许多在今天看来司空见惯的技术和发明，曾经被认为对使用者极其危险、对社会极其有害。新技术遭遇了技术恐惧症，人们回避并害怕它们。例如，有人担心女性乘坐火车会受到伤害，因为她们的“身体并非为每小时50英里的速度而设计”；她们的“子宫会在加速到那种速度时飞出身体”。还有人担心，无论男女，身体都会在如此高的速度下融化。信息技术也未能逃脱延续数百年的技术恐惧症（。古希腊哲学家苏格拉底担心书写会取代知识和记忆。印刷机造成了“令人困惑且有害的书籍泛滥”，据哲学家戈特弗里德·威廉说，这“可能导致倒退到野蛮状态”。同样，报纸会让人们在社交上彼此孤立，因为人们独自阅读新闻，而不是聚集在教堂讲坛前获取信息。电报“对真相来说太快了”，而且它的“……
 
 **Français**
 
-Argument contre 1 : Pratiquement toutes les nouvelles technologies, y compris Internet, ont suscité la peur, et ces peurs étaient en grande partie infondées.
+Contre-argument 1 : Pratiquement toutes les nouvelles technologies, y compris Internet, ont suscité la peur, et ces peurs étaient en grande partie infondées.
 
-Beaucoup de technologies et d'inventions considérées aujourd'hui comme banales étaient autrefois jugées extrêmement dangereuses pour leurs utilisateurs et nuisibles à la société. Les nouvelles technologies ont été accueillies par la technophobie, les gens les évitant et les craignant. Par exemple, certains craignaient que les femmes ne soient blessées en montant dans un train, parce que leur « corps n'était pas conçu pour aller à 80 kilomètres à l'heure » ; leur « utérus s'envolerait de leur corps lorsqu'elles seraient accélérées à cette vitesse ». D'autres craignaient que le corps, quel que soit son sexe, ne fonde simplement à une vitesse aussi élevée. Les technologies de l'information n'ont pas échappé à cette technophobie vieille de plusieurs siècles. Le philosophe grec Socrate craignait que l'écriture ne remplace le savoir et la mémoire. L'imprimerie a créé une « abondance confuse et nuisible de livres » qui, selon le philosophe Gottfried Wilhelm, « pourrait conduire à un retour à la barbarie ». De même, le journal allait isoler socialement les gens, car ils liraient les nouvelles seuls au lieu de se rassembler devant la chaire de l'église pour s'informer. Le télégraphe était « trop rapide pour la vérité », et son……
+De nombreuses technologies et inventions considérées aujourd'hui comme banales étaient autrefois jugées extrêmement dangereuses pour leurs utilisateurs et nuisibles à la société. Les nouvelles technologies se heurtaient à la technophobie, car les gens les évitaient et les craignaient. Par exemple, certains craignaient que les femmes ne soient blessées en montant dans un train, parce que leur « corps n'était pas conçu pour aller à 80 kilomètres à l'heure » ; leur « utérus s'envolerait de [leur] corps lorsqu'elles seraient accélérées à cette vitesse ». D'autres craignaient que les corps, quel que soit leur sexe, ne fondent tout simplement à une vitesse aussi élevée. Les technologies de l'information n'ont pas échappé à cette technophobie vieille de plusieurs siècles (. Le philosophe grec Socrate craignait que l'écriture ne remplace le savoir et la mémoire. L'imprimerie a créé une « abondance confuse et nuisible de livres » qui, selon le philosophe Gottfried Wilhelm, « pourrait conduire à un retour à la barbarie ». De même, le journal allait isoler socialement les gens, car ils liraient les nouvelles seuls au lieu de se rassembler devant la chaire de l'église pour s'informer. Le télégraphe était « trop rapide pour la vérité », et son « …
 
 ### Con 2: The Internet is a gift to diverse and challenged populations needing equal access to information.
 
@@ -152,15 +155,15 @@ The basis of the argument that the Internet is “making us stupid” is problem
 
 **中文**
 
-反对观点2：互联网是送给需要平等获取信息的多元且处境不利人群的礼物。
+反对观点2：互联网是送给需要平等获取信息的多元化和弱势群体的礼物。
 
-认为互联网“让我们变蠢”这一论点的基础是有问题的，而且忽视了大量人群。首先，“愚蠢”与聪明的概念严重依赖智商和其他标准化测试，而这些测试带有种族主义、阶级主义和性别主义色彩。此外，大约有2100万到4200万美国人（即6%到13%）在家中无法可靠地宽带上网。而49%的美国人口（1.62亿人）没有以宽带速度使用互联网。因此，当我们问互联网是否“让我们变蠢”时，我们必须质疑这个“我们”包括谁。对于那些确实能够上网的人来说，互联网是一个了不起的工具。BioQUEST课程联盟执行主任克里斯汀·詹金斯解释说：“获取信息具有巨大的力量，而互联网以前所未有的方式为人们提供了获取信息的途径……过去只能通过并非人人都能获得、而且常常过时的印刷材料获取的信息，现在对更多人来说都更容易获得了。”社会……
+认为互联网“让我们变蠢”的论点，其依据本身就有问题，而且忽视了大量人群。首先，“愚蠢”与“聪明”这种对立观念在很大程度上依赖于智商和其他标准化测试，而这些测试带有种族歧视、阶级歧视和性别歧视。此外，大约有2100万到4200万美国人（占6%到13%）在家中无法稳定地使用宽带上网。而49%的美国人口（1.62亿人）没有以宽带速度使用互联网。因此，当我们问互联网是否“让我们变蠢”时，我们必须质疑这个“我们”到底包括谁。对于那些确实能够上网的人来说，互联网是一个了不起的工具。BioQUEST课程联盟的执行主任克里斯汀·詹金斯解释说：“获取信息的力量极其强大，而互联网以前所未有的方式让人们获取信息……过去只能通过纸质材料获取的信息，并非人人都能得到，而且常常已经过时，如今对更多人来说要容易获得得多。”社会……
 
 **Français**
 
-Argument contre 2 : Internet est un cadeau pour les populations diverses et défavorisées qui ont besoin d'un accès égal à l'information.
+Contre-argument 2 : Internet est un cadeau pour les populations diverses et défavorisées qui ont besoin d'un accès égal à l'information.
 
-Le fondement de l'argument selon lequel Internet « nous abrutit » est problématique et ignore de vastes populations. D'abord, l'idée de « stupidité » opposée à l'intelligence repose fortement sur le QI et d'autres tests standardisés, qui sont racistes, classistes et sexistes. De plus, entre 21 et 42 millions d'Américains, soit entre 6 % et 13 %, n'ont pas d'accès haut débit fiable à Internet chez eux. Et 49 % de la population américaine (162 millions de personnes) n'utilise pas Internet à des vitesses haut débit. Nous devons donc nous demander qui est inclus dans ce « nous » lorsque nous demandons si Internet « nous abrutit ». Pour ceux qui y ont accès, Internet est un outil impressionnant. Kristin Jenkins, directrice exécutive du BioQUEST Curriculum Consortium, explique : « L'accès à l'information est extrêmement puissant, et Internet a donné accès à l'information d'une manière que nous n'avions jamais connue auparavant… Des informations autrefois accessibles par des documents imprimés qui n'étaient pas disponibles pour tout le monde et souvent dépassés sont maintenant beaucoup plus facilement accessibles à bien plus de personnes. » Social……
+Le fondement de l'argument selon lequel Internet « nous abêtit » est problématique et ignore de larges pans de la population. D'abord, l'idée de « stupidité » opposée à l'intelligence repose largement sur le QI et d'autres tests standardisés, qui sont racistes, classistes et sexistes. De plus, entre 21 et 42 millions d'Américains, soit entre 6 % et 13 %, n'ont pas d'accès fiable à Internet haut débit chez eux. Et 49 % de la population américaine (162 millions de personnes) n'utilise pas Internet à haut débit. Ainsi, nous devons nous demander qui est inclus dans ce « nous » lorsque nous demandons si Internet « nous abêtit ». Pour ceux qui y ont accès, Internet est un outil impressionnant. Kristin Jenkins, directrice exécutive du BioQUEST Curriculum Consortium, a expliqué : « L'accès à l'information est extrêmement puissant, et Internet a permis cet accès à des personnes d'une manière que nous n'avions jamais connue auparavant… Des informations autrefois accessibles par des documents imprimés qui n'étaient pas disponibles pour tout le monde et souvent dépassés sont maintenant bien plus facilement accessibles à beaucoup plus de gens. » Social…
 
 ### Con 3: Changing how the brain works and how we access and process information is not necessarily bad.
 
@@ -170,15 +173,131 @@ Neuroscientist Erman Misirlisoy argues that “Internet usage has ‘Googlified�
 
 **中文**
 
-反对观点3：改变大脑的运作方式以及我们获取和处理信息的方式，未必是坏事。
+观点三：改变大脑的运作方式以及我们获取和处理信息的方式，未必是坏事。
 
-神经科学家埃尔曼·米西尔利索伊认为：“使用互联网已经让我们的头脑‘谷歌化’，使我们更加依赖知道在哪里获取事实，而更不擅长记住事实本身。这听起来可能有点令人沮丧，但如果我们充分利用可用的工具和资源，这完全合理。当互联网随时都能告诉我们‘鸵鸟的眼睛比它的大脑还大’时，谁还需要浪费脑力去记住它呢？让我们把大脑留给更重要的问题吧……而且，就像世界上几乎所有事情一样，适度和有思考的消费很可能大有帮助。”虽然我们现在确实倾向于用互联网查找更多事实，但想想互联网出现之前我们是怎么做的。我们本来就知道这些信息吗？还是我们查阅烹饪书，或者打电话给会烤鸡的朋友？加州大学圣克鲁兹分校心理学副教授本杰明·C·斯托姆解释说：“这种对互联网日益增加的依赖是否与那种……不同，还有待观察。”
+神经科学家埃尔曼·米西尔利索伊认为：“互联网的使用已经让我们的头脑‘谷歌化’了，使我们更加依赖知道去哪里获取事实，而更不擅长记住事实本身。这听起来可能有点令人沮丧，但如果我们是在充分利用可用的工具和资源，这就完全说得通。当互联网随时都能告诉我们‘鸵鸟的眼睛比它的大脑还大’时，谁还需要浪费脑力去记这种事呢？让我们把大脑留给更重要的问题吧……[而且]就像世界上几乎所有事情一样，适度和有思考的消费很可能大有帮助。”虽然我们现在确实更倾向于用互联网查更多事实，但想想互联网出现之前我们是怎么做的。我们本来就知道这些信息吗？还是我们去翻食谱，或者打电话问一个会烤鸡的朋友？加州大学圣克鲁兹分校心理学副教授本杰明·C·斯托姆解释说：“这种对互联网日益增加的依赖是否与那种类型的……有所不同，还有待观察。”
 
 **Français**
 
-Argument contre 3 : Changer le fonctionnement du cerveau et notre façon d'accéder à l'information et de la traiter n'est pas nécessairement mauvais.
+Point 3 : Changer le fonctionnement du cerveau et notre façon d’accéder à l’information et de la traiter n’est pas forcément mauvais.
 
-Le neuroscientifique Erman Misirlisoy soutient que « l'usage d'Internet a “googlisé” notre cerveau, nous rendant plus dépendants du fait de savoir où accéder aux informations et moins capables de nous souvenir des faits eux-mêmes. Cela peut sembler un peu déprimant, mais c'est parfaitement logique si nous tirons le meilleur parti des outils et des ressources à notre disposition. Qui a besoin de gaspiller ses ressources mentales à retenir que “l'œil de l'autruche est plus gros que son cerveau”, quand Internet peut nous le dire en un instant ? Gardons notre cerveau pour des problèmes plus importants… [Et] comme pour pratiquement tout dans le monde, la modération et une consommation réfléchie sont susceptibles d'être très utiles. » Même si nous avons tendance à utiliser Internet pour rechercher davantage de faits aujourd'hui, pensons à ce que nous faisions avant Internet. Connaissions-nous ces informations ? Ou consultions-nous un livre de cuisine, ou appelions-nous un ami qui sait comment rôtir un poulet ? Benjamin C. Storm, professeur associé de psychologie à l'Université de Californie à Santa Cruz, explique : « Il reste à voir si cette dépendance accrue à Internet est en quoi que ce soit différente du type de……
+Le neuroscientifique Erman Misirlisoy soutient que « l’usage d’Internet a “googlisé” notre cerveau, nous rendant plus dépendants du fait de savoir où trouver des informations et moins capables de mémoriser les faits eux-mêmes. Cela peut sembler un peu déprimant, mais c’est parfaitement logique si nous tirons le meilleur parti des outils et des ressources à notre disposition. Qui a besoin de gaspiller ses ressources mentales à retenir que “l’œil de l’autruche est plus gros que son cerveau”, quand Internet peut nous le dire en un instant ? Gardons notre cerveau pour des problèmes plus importants… [Et] comme pour pratiquement tout dans le monde, la modération et une consommation réfléchie sont probablement très utiles. » Même si nous avons tendance à utiliser Internet pour vérifier davantage de faits aujourd’hui, pensons à ce que nous faisions avant Internet. Connaissions-nous ces informations ? Ou consultions-nous un livre de cuisine, ou appelions-nous un ami qui sait faire rôtir un poulet ? Benjamin C. Storm, professeur associé de psychologie à l’université de Californie à Santa Cruz, explique : « Il reste à voir si cette dépendance accrue à Internet est en quoi que ce soit différente du type d’inc… »
+
+## ✍️ 范文 · 议论文 Model Essay (C1)
+
+**English**
+
+Few would deny that the Internet is one of the most significant inventions in modern history. Developed in the 1960s from a U.S. Department of Defense project called ARPANET, it has left no area of life untouched. Yet this ubiquity raises a troubling question: could a tool built to share knowledge be quietly degrading the minds that use it? I believe the Internet, by design, undermines our attention, memory, and social cognition, and that this harm demands our vigilance.
+
+First, the Internet is reprogramming our brains for the worse, because its constant stream of stimuli subverts the patience and concentration that deep thought requires. Nicholas Carr argues that the Internet subverts both: when the brain is overloaded, attention splinters, thinking becomes superficial, and memory suffers, making us less reflective and more impulsive. A 2019 study found that the Internet produces acute and sustained alterations in attentional capacities, memory processes, and social cognition, since the evolving stream of online information encourages divided attention at the expense of sustained concentration. Because our attention is fragmented, studies show that people reading digital text skim more and retain less than those reading on paper, with effects spanning from less reading comprehension to less empathy. The consequence is unacceptable: reading less critically leads readers to believe and spread false information, and to misunderstand important documents such as contracts and voter referendums. The Internet therefore does not merely distract us; it erodes the very faculties on which clear judgment depends.
+
+Second, the Internet is causing us to lose the ability to perform simple tasks, because we offload to it the knowledge we once committed to memory. We rely on the Internet for everything from email to looking up information, so much so that we forget how to complete simple tasks, and the accessibility of information online makes us believe we are smarter than we are. In the 2018 election, Virginia officials learned that young adults in Generation Z wanted to vote by mail but did not know where to buy stamps, because they are used to communicating online rather than via U.S. mail. Nora Newcombe of Temple University explains that GPS devices cause our navigational skills to atrophy, because we no longer see an overview of the area or actively navigate. Because we outsource such skills, Benjamin Storm of the University of California at Santa Cruz warns that offloading robs us of the opportunity to develop the long-term knowledge structures that help us make creative connections. The Internet thus trades durable competence for fragile convenience.
+
+In conclusion, the Internet undeniably transforms how we read, remember, navigate, and relate to one another, and these transformations are not neutral. By splintering our attention, weakening our memory, and encouraging us to offload essential skills, it degrades the reflective intelligence that democratic life demands. This does not mean we must reject the Internet, but we must use it with lucidity and restraint, for a tool that shapes our minds so profoundly can never be treated as a mere convenience.
+
+**Français**
+
+Rares sont les observateurs qui nieraient qu’Internet compte parmi les inventions les plus marquantes de l’histoire moderne. Développé dans les années 1960 à partir d’ARPANET, d’abord à des fins scientifiques, il n’a laissé aucun domaine de la vie humaine intact. Or cette omniprésence soulève une question troublante : un outil conçu pour partager le savoir pourrait-il dégrader en silence les esprits qui l’utilisent ? Je suis convaincu que, par sa nature même, Internet affaiblit notre attention, notre mémoire et notre cognition sociale, et que ce dommage exige notre vigilance.
+
+D’abord, Internet reprogramme notre cerveau pour le pire, car le flux constant de stimuli qu’il impose subvertit la patience et la concentration qu’exige la pensée profonde. Nicholas Carr soutient qu’évaluer une information nouvelle demande patience et concentration, et qu’Internet subvertit l’une et l’autre : lorsque le cerveau est surchargé, l’attention se fragmente, la pensée devient superficielle et la mémoire souffre. Une étude de 2019 a montré que le flux sans cesse changeant d’informations encourage une attention divisée au détriment de la concentration soutenue, produisant des altérations dans trois domaines : les capacités attentionnelles, les processus de mémoire et la cognition sociale. Parce que notre attention est fragmentée, les lecteurs de textes numériques survolent davantage et retiennent moins que ceux qui lisent sur papier, ce qui va d’une moindre compréhension à moins d’empathie. La conséquence est inacceptable : lire moins critiquement amène les lecteurs à croire et à propager de fausses informations, et à mal comprendre des documents importants comme des contrats ou des référendums. Internet ne nous distrait donc pas seulement ; il érode les facultés mêmes dont dépend un jugement lucide.
+
+Ensuite, Internet nous fait perdre la capacité d’accomplir des tâches simples, parce que nous lui déléguons les connaissances que nous confiions autrefois à notre mémoire. Nous dépendons désormais d’Internet pour tout, au point d’oublier comment accomplir des tâches simples, ou de ne jamais l’apprendre, et l’accessibilité de l’information en ligne nous fait croire que nous sommes plus intelligents que nous ne le sommes. Lors de l’élection de 2018, les responsables de l’État de Virginie ont découvert que les jeunes adultes de la génération Z voulaient voter par la poste mais ne savaient pas où acheter des timbres. Nora Newcombe explique que les appareils GPS font atrophier nos compétences de navigation, car nous ne voyons plus l’ensemble du territoire et ne nous orientons plus activement. Parce que nous externalisons ainsi nos habiletés, Benjamin Storm avertit que ce délestage nous prive de l’occasion de développer les structures de connaissances durables qui nous aident à établir des liens créatifs et à approfondir notre savoir. Internet échange donc une compétence durable contre un confort fragile.
+
+En conclusion, Internet transforme incontestablement notre façon de lire, de mémoriser, de nous orienter et d’entrer en relation, et ces transformations ne sont pas neutres. En fragmentant notre attention, en affaiblissant notre mémoire et en nous poussant à déléguer des habiletés essentielles, il dégrade l’intelligence réfléchie qu’exige la vie démocratique. Cela ne signifie pas qu’il faille rejeter Internet, mais bien qu’il faut l’utiliser avec lucidité et retenue, car un outil qui façonne nos esprits aussi profondément ne saurait être traité comme un simple confort.
+
+### 🔍 范文精讲
+
+**English**
+
+**结构分析**
+全文共四段，采用「引言立论—理由一—理由二—结论呼吁」的经典议论文框架：引言用反问抛出问题并明确立场，两个主体段各以一个分论点开头（First… / Second…），段内按「机制—证据—后果」推进，结论回扣三个关键词并给出行动呼吁。体裁工具上，引言用反问（could a tool built to share knowledge be quietly degrading the minds that use it?）制造张力，主体段用因果链层层深入（because… so… The consequence is…），结论用 not… but… 的对比结构收束。
+
+**好词好句型**
+- 《could a tool built to share knowledge be quietly degrading the minds that use it?》— 用反问把全文核心矛盾压缩成一句，且 quietly 一词暗示「不易察觉的危害」，比直接陈述更有压迫感；可套用在「引言抛立场」，先问再答。
+- 《The Internet therefore does not merely distract us; it erodes the very faculties on which clear judgment depends.》— not merely… it… 的递进否定，把「分心」升级为「侵蚀判断力」，very 加强语气；可套用在「因果推导」段末，把具体危害拔高到根本层面。
+- 《The Internet thus trades durable competence for fragile convenience.》— trade A for B 结构对仗工整，durable 与 fragile 形成反差，一句话概括整段；可套用在「段落收束」，用一组对比词总结代价。
+- 《This does not mean we must reject the Internet, but we must use it with lucidity and restraint》— not… but… 先让步再主张，避免结论走极端；可套用在「结论呼吁」，先排除误解再提出要求。
+
+**重点难点**
+- 《the very faculties on which clear judgment depends》— 介词 + which 引导的定语从句，on which 不能换成 that，因为 depend on 的介词被提前；学生常漏掉介词或误用 that，写作时要先判断动词搭配。
+- 《could a tool built to share knowledge be quietly degrading…》— 情态动词 could 在此表推测性反问，不是过去式；若换成 can 会变成一般能力疑问，失去「是否可能」的委婉施压语气。
+- 《This does not mean we must reject the Internet, but we must use it…》— must 表「必须」，语气强；若想更委婉可用 should，但此处作者刻意用 must 强调责任，学生需根据立场强弱选择情态动词。
+
+**Français**
+
+**结构分析**
+全文四段，遵循「引言—论据一—论据二—结论」的规范结构：引言以否定式开场（Rares sont les observateurs qui nieraient…）确立共识，再用反问（pourrait-il dégrader… ?）引出立场；两个主体段分别以 D’abord… / Ensuite… 开头，段内按「机制—例证—后果」展开；结论用 En conclusion 收束，并以让步—主张结构（Cela ne signifie pas… mais bien…）提出行动。体裁工具上，引言用反问施压，主体段用因果连接词（car, parce que, donc）串联逻辑，结论用排比（En fragmentant… en affaiblissant… en nous poussant…）强化呼吁。
+
+**好词好句型**
+- 《un outil conçu pour partager le savoir pourrait-il dégrader en silence les esprits qui l’utilisent ?》— 条件式 pourrait-il 构成委婉反问，en silence 暗示危害隐蔽，比直陈更有张力；可套用在「引言抛立场」，用条件式反问引出论点。
+- 《Internet ne nous distrait donc pas seulement ; il érode les facultés mêmes dont dépend un jugement lucide.》— ne… pas seulement 的递进否定，mêmes 加强「正是这些能力」，dont 引导关系从句；可套用在「因果推导」段末，把危害提升到根本层面。
+- 《Internet échange donc une compétence durable contre un confort fragile.》— échanger A contre B 结构对仗，durable 与 fragile 形成反差，一句概括全段；可套用在「段落收束」，用对比词总结代价。
+- 《Cela ne signifie pas qu’il faille rejeter Internet, mais bien qu’il faut l’utiliser avec lucidité et retenue》— 先让步再主张，faille 用虚拟式表「应当」的委婉，mais bien 加强转折；可套用在「结论呼吁」，先排除误解再提要求。
+
+**重点难点**
+- 《les facultés mêmes dont dépend un jugement lucide》— dont 代替 de + 先行词，此处 dépendre de 的介词被提前；学生常误用 que 或 duquel，需先确认动词搭配是 dépendre de。
+- 《Cela ne signifie pas qu’il faille rejeter Internet》— 否定主句后接虚拟式 faille，因为「不意味着」带有主观判断色彩；若写成 qu’il faut 会失去虚拟式的委婉与正式感。
+- 《pourrait-il dégrader en silence les esprits qui l’utilisent ?》— 条件式 pourrait 表推测性反问，不是过去将来；若换成 peut 会变成一般能力疑问，失去「是否可能」的委婉施压语气。
+
+## ✉️ 范文 · 公开信 Lettre ouverte (C1)
+
+**English**
+
+Dear Mr. Minister of Health,
+
+The Internet, born from a 1960s U.S. Department of Defense project called ARPANET, has transformed modern life. Yet we, the students of Quebec, have watched its costs mount in silence. We are not here to reject technology; we are here to demand that you confront its documented harms.
+
+First, consider what the Internet is doing to our minds. A 2019 study found that it produces sustained alterations in attentional capacities, memory processes, and social cognition, because the constant stream of online information encourages divided attention at the expense of sustained concentration. This matters enormously because several studies show that people reading digital text skim more and retain less than those reading on paper, leading to less comprehension, less critical analysis, and less empathy. The mechanism is not mysterious: when a screen constantly offers hyperlinks, notifications, and the promise of something new, the brain learns to treat every text as a stepping stone rather than a destination, so the deep, linear processing that builds understanding never occurs. Over time, this habit reshapes not only how we read but who we become as thinkers. Worse still, uncritical reading pushes readers to believe and spread false information, and to misunderstand contracts and voter referendums. Nicholas Carr, in his 2020 update to The Shallows, warns that the Internet "by design, subverts patience and concentration," so that thinking becomes superficial and memory suffers. Can you honestly claim, Mr. Minister, that a generation trained to skim is being prepared for citizenship? We think not.
+
+Second, the Internet is quietly eroding our basic competencies. Because we now offload memory to search engines, we lose the long-term knowledge structures that let us make creative connections, as psychologist Benjamin Storm explains. The evidence is concrete: in the 2018 election, Virginia officials learned that Generation Z voters wanted to vote by mail but did not know where to buy stamps. Nora Newcombe of Temple University confirms that GPS devices cause our navigational skills to atrophy. Meanwhile, a 2018 Norwegian study found a reversal of the Flynn effect, a drop of 7 IQ points per generation, coinciding with the rise of the Internet. This decline signals a generation less equipped to solve unfamiliar problems, weigh evidence independently, and adapt when familiar tools fail. A student who cannot recall a basic fact without a search bar, or find a route without a voice prompt, is not merely inconvenienced; she is being quietly stripped of the self-reliance that education is meant to build. Is this the progress you wish to defend, Mr. Minister? We urge you to fund digital literacy and attention education in every Quebec school.
+
+It is for our minds that we speak. It is for our future that we speak. It is for our dignity as learners that we speak. Act now, Mr. Minister: protect our attention, teach us to read deeply, and take your responsibilities before another generation is diminished.
+
+**Français**
+
+Monsieur le Ministre de la Santé,
+
+Internet, né d'un projet du département de la Défense américain appelé ARPANET dans les années 1960, a transformé chaque aspect de notre vie moderne. Pourtant, nous, les jeunes du Québec, observons ses effets néfastes sans que rien ne bouge. Nous ne rejetons pas la technologie; nous exigeons que vous preniez acte de ses méfaits documentés. C'est pourquoi nous nous adressons à vous, Monsieur le Ministre.
+
+D'abord, il faut regarder en face ce qu'Internet fait à nos cerveaux. Une étude de 2019 a démontré qu'Internet produit des altérations durables des capacités d'attention, des processus de mémoire et de la cognition sociale, car le flux constant d'informations encourage une attention divisée au détriment de la concentration soutenue. Cela est d'autant plus grave que les lecteurs de textes numériques survolent davantage et retiennent moins que ceux qui lisent sur papier, ce qui entraîne une moindre compréhension, une moindre analyse critique et une moindre empathie. Pire encore, cette lecture superficielle pousse les lecteurs à croire et à propager de fausses informations, et à mal comprendre des documents aussi importants que des contrats ou des référendums. Nicholas Carr, dans la mise à jour de 2020 de The Shallows, avertit que le Web, « par sa conception même, sape la patience et la concentration », si bien que la pensée devient superficielle et que la mémoire souffre. Autrement dit, ce n'est pas seulement la lecture qui s'appauvrit : c'est la pensée elle-même qui perd sa profondeur, car sans concentration durable, aucune idée complexe ne peut être construite, pesée, puis défendue. Monsieur le Ministre, pouvez-vous vraiment affirmer qu'une génération entraînée à survoler est préparée à exercer sa citoyenneté? Nous en doutons fortement.
+
+Ensuite, Internet érode insidieusement nos compétences de base. Parce que nous déléguons notre mémoire aux moteurs de recherche, nous perdons les structures de connaissances à long terme qui nous permettent de faire des liens créatifs et d'approfondir notre savoir, comme l'explique le psychologue Benjamin Storm. Les faits sont éloquents: lors de l'élection de 2018, les autorités de Virginie ont découvert que les jeunes de la génération Z voulaient voter par la poste, mais ne savaient pas où acheter des timbres. Nora Newcombe, de l'université Temple, confirme que les GPS font atrophier nos compétences de navigation, puisque l'usager se contente d'écouter une voix au lieu de naviguer activement. Par ailleurs, une étude norvégienne de 2018 a constaté une inversion de l'effet Flynn, soit une baisse de 7 points de QI par génération, coïncidant avec l'essor d'Internet. Ce chiffre signifie que, pour la première fois depuis des décennies, une génération pourrait être moins outillée intellectuellement que celle qui l'a précédée, et que ce recul touche précisément les facultés que l'école prétend développer. Monsieur le Ministre, est-ce là le progrès que vous souhaitez défendre? Nous vous demandons instamment de financer, dans chaque école du Québec, l'éducation aux médias numériques et à l'attention.
+
+C'est pour nos esprits que nous parlons. C'est pour notre avenir que nous parlons. C'est pour notre dignité d'apprenants que nous parlons. Agissez maintenant, Monsieur le Ministre: protégez notre attention, apprenez-nous à lire en profondeur, et assumez vos responsabilités avant qu'une nouvelle génération ne soit diminuée.
+
+### 🔍 范文精讲
+
+**English**
+
+**结构分析**
+全文四段，采用「公开信 + 问题—后果—呼吁」的论说结构：首段以 ARPANET 背景切入，用 "We are not here to reject... we are here to demand..." 亮明立场并呼应收件人；第二、三段各以一个领域（心智 / 基本能力）展开，段内用 "First... Second..." 标记，靠 "This matters enormously because... The mechanism is not mysterious... Worse still..." 层层加深因果；末段用 "It is for... that we speak" 三连首语重复推向高潮，最后以 "Act now, Mr. Minister" 直接施压。体裁工具上，反复出现 "Mr. Minister" 的 Interpellation、反问句施压、以及 "Can you honestly claim... We think not" 的情态对立。
+
+**好词好句型**
+- 《We are not here to reject technology; we are here to demand that you confront its documented harms.》— 用 not... but 式对举先排除误解再抛要求，立场干净有力；可套用在「引言抛立场」，先否认极端再提出主张。
+- 《The mechanism is not mysterious: when a screen constantly offers hyperlinks, notifications, and the promise of something new, the brain learns to treat every text as a stepping stone rather than a destination》— 冒号后把抽象因果拆成具体机制，stepping stone / destination 的比喻让论证可感；可套用在「因果推导」，用 "The mechanism is..." 引出过程解释。
+- 《Can you honestly claim, Mr. Minister, that a generation trained to skim is being prepared for citizenship? We think not.》— 反问 + 自答，把压力直接给到收件人；可套用在「反问施压」，句末用 "We think not" 收束。
+- 《It is for our minds that we speak. It is for our future that we speak. It is for our dignity as learners that we speak.》— It is... that 强调句 + 三连首语重复，节奏递进；可套用在「结论呼吁」，把核心价值排比后接行动句。
+
+**重点难点**
+- "the deep, linear processing that builds understanding never occurs" 中 that 引导定语从句修饰 processing，谓语是 never occurs；学生易误把 builds 当主句谓语，注意主句主语是 processing。
+- "demand that you confront its documented harms" 中 demand that 后接动词原形 confront（虚拟语气），不能写成 confronts；同类词还有 insist/suggest/require。
+- "Can you honestly claim... We think not." 反问并非真要答案，而是施压；若写成 "Can you...? Yes/No" 会削弱语气，注意反问后直接给判断。
+
+**Français**
+
+**结构分析**
+全文四段，是典型的「致部长公开信 + 递进论证」：首段用 ARPANET 背景引入，以 "Nous ne rejetons pas... nous exigeons..." 对举亮立场，并用 "C'est pourquoi nous nous adressons à vous" 完成呼应收件人；第二、三段分别以 "D'abord... Ensuite..." 领起，段内靠 "Cela est d'autant plus grave que... Pire encore... Autrement dit..." 把因果不断加深；末段用 "C'est pour... que nous parlons" 三连首语重复推向高潮，最后 "Agissez maintenant, Monsieur le Ministre" 直接呼吁。体裁工具包括反复的 Interpellation（Monsieur le Ministre）、反问施压、以及 "Nous en doutons fortement" 的情态表态。
+
+**好词好句型**
+- 《Nous ne rejetons pas la technologie; nous exigeons que vous preniez acte de ses méfaits documentés.》— 先否定再要求，exiger que 后接虚拟式 preniez，立场鲜明；可套用在「引言抛立场」，用 ne... pas / mais 式对举。
+- 《Cela est d'autant plus grave que les lecteurs de textes numériques survolent davantage et retiennent moins que ceux qui lisent sur papier》— d'autant plus... que 把论点升级并接比较级，逻辑紧凑；可套用在「因果推导」，强调后果严重性。
+- 《ce n'est pas seulement la lecture qui s'appauvrit : c'est la pensée elle-même qui perd sa profondeur》— 冒号 + 强调结构 ce n'est pas... qui / c'est... qui，把问题从表层推到本质；可套用在「深化论点」，做递进转折。
+- 《C'est pour nos esprits que nous parlons. C'est pour notre avenir que nous parlons. C'est pour notre dignité d'apprenants que nous parlons.》— 强调句 + 三连首语重复，节奏强；可套用在「结论呼吁」，排比后接 "Agissez maintenant"。
+
+**重点难点**
+- "nous exigeons que vous preniez acte" 中 exiger que 后必须用虚拟式（preniez），不能写 prenez；同类还有 demander que、souhaiter que。
+- "les GPS font atrophier nos compétences" 是 faire + 不定式结构，表示「使……发生」，注意 faire 后动词不变位；学生易误写成 font atrophient。
+- "est-ce là le progrès que vous souhaitez défendre?" 中 là 指代前文，que 引导定语从句修饰 progrès；反问用于施压而非求答，若改成陈述会失去力度。
 
 ## 📚 引用来源 Sources
 
