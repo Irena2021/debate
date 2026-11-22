@@ -1,0 +1,44 @@
+{
+  "id": "benevolat-obligatoire",
+  "source": "quebec",
+  "title": "Le bénévolat devrait-il être obligatoire à l'école ?",
+  "title_en": "Should volunteering be mandatory in school?",
+  "category": "Education",
+  "url": "",
+  "intro": "Some schools require students to complete community service to graduate. Supporters see it as civic education; critics see forced generosity as a contradiction. The debate asks whether volunteering should be a school requirement or a free choice.",
+  "pro": [
+    {
+      "title": "It exposes students to community needs",
+      "body": "A requirement ensures that all students, not only those with motivated families, experience service. It can challenge stereotypes, build empathy and show that citizenship involves obligations as well as rights.",
+      "counterpoint": "Compulsory service may produce resentment rather than genuine commitment."
+    },
+    {
+      "title": "It develops useful skills",
+      "body": "Organising, communicating, showing up on time and working with different people are valuable beyond school. These skills are often invisible in exams but visible in later jobs and studies.",
+      "counterpoint": "Part-time jobs and sports also teach these skills."
+    },
+    {
+      "title": "It builds a habit of participation",
+      "body": "People who volunteer young are more likely to participate later; a school requirement can start that habit and connect students with organisations they would never otherwise discover.",
+      "counterpoint": "Forced participation may discourage later volunteering."
+    }
+  ],
+  "con": [
+    {
+      "title": "Forced volunteering is not volunteering",
+      "body": "Service done for a grade or diploma is motivated by obligation, not generosity. The label becomes misleading, and students may learn to perform good citizenship rather than practise it.",
+      "counterpoint": "Many worthwhile activities are required, such as physical education or internships."
+    },
+    {
+      "title": "It adds pressure to already busy students",
+      "body": "Homework, jobs, family duties and sport leave little time. A requirement can punish students who support their families or work to pay for school, turning a good intention into another source of stress.",
+      "counterpoint": "Schools can offer flexible, in-school options and count existing commitments."
+    },
+    {
+      "title": "It can exploit young people as free labour",
+      "body": "Organisations may come to rely on unpaid students instead of funding staff. The line between service and cheap labour can blur, especially when the work is essential rather than educational.",
+      "counterpoint": "Properly supervised service teaches skills and does not replace paid work."
+    }
+  ],
+  "sources": ""
+}

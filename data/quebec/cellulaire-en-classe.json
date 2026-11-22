@@ -1,0 +1,44 @@
+{
+  "id": "cellulaire-en-classe",
+  "source": "quebec",
+  "title": "Le cellulaire doit-il être interdit en classe ?",
+  "title_en": "Should cellphones be banned in classrooms?",
+  "category": "Education",
+  "url": "",
+  "intro": "Smartphones are part of teenagers' social lives, but they also compete for attention during lessons. Some schools ban them outright, others allow them for learning, and others leave the decision to teachers. The debate asks where the line should be drawn between safety, autonomy and concentration.",
+  "pro": [
+    {
+      "title": "Phones fragment attention",
+      "body": "Even a silent phone can interrupt concentration: notifications, the fear of missing out and the habit of checking make sustained work harder. A clear classroom rule protects learning time for everyone, not only for the most disciplined students.",
+      "counterpoint": "Adults also use phones constantly; schools should teach self-regulation rather than impose a blanket ban."
+    },
+    {
+      "title": "School should be a protected social space",
+      "body": "Phones can carry bullying, exclusion and social pressure into the classroom. Limiting them during lessons gives students a break from constant comparison and online conflict, and leaves room for face-to-face relationships.",
+      "counterpoint": "Bullying also happens face to face; banning phones does not solve the underlying problem."
+    },
+    {
+      "title": "A ban is simple and fair",
+      "body": "Rules that depend on each teacher's judgment are applied unevenly. A school-wide limit is easier to explain, enforce and defend to parents, and it protects teachers from constant negotiation.",
+      "counterpoint": "Simplicity can be rigid; some students need phones for medical, accessibility or translation reasons."
+    }
+  ],
+  "con": [
+    {
+      "title": "Phones are safety and communication tools",
+      "body": "Parents want to reach children in emergencies, and students may need to coordinate transport or health needs. A total ban can create anxiety and practical problems for families.",
+      "counterpoint": "Families can contact the school office; emergencies are rare and can be handled centrally."
+    },
+    {
+      "title": "Phones can support learning",
+      "body": "Dictionary apps, translation, polling and research can enrich lessons when used deliberately. Banning them removes a tool that many students already master and that some will need in their future work.",
+      "counterpoint": "The same device offers endless distractions; schools can provide controlled tools instead."
+    },
+    {
+      "title": "Bans breed conflict and inconsistency",
+      "body": "Enforcement consumes teacher time, and students find workarounds. Teaching responsible use may be more durable than prohibition, because it prepares students to make choices when no adult is watching.",
+      "counterpoint": "Schools already set many rules; a phone ban is no harder to apply than a dress code."
+    }
+  ],
+  "sources": ""
+}

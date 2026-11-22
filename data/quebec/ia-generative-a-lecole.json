@@ -1,0 +1,44 @@
+{
+  "id": "ia-generative-a-lecole",
+  "source": "quebec",
+  "title": "Faut-il encadrer l'IA générative à l'école ?",
+  "title_en": "Should schools regulate generative AI?",
+  "category": "Education",
+  "url": "",
+  "intro": "Generative AI tools can produce essays, solve problems, translate texts and create images in seconds. Schools must decide whether to ban them, regulate their use, or teach students to use them critically. The debate is not only about cheating: it is also about what learning, fairness and preparation for the future should mean.",
+  "pro": [
+    {
+      "title": "Schools should teach responsible AI use",
+      "body": "AI is already part of work and daily life, so banning it at school leaves students unprepared for the world they will enter. Schools can teach verification, citation, prompt quality and critical judgment. A supervised framework turns AI into a learning tool rather than a hidden shortcut.",
+      "counterpoint": "Schools are not technology labs; teaching tool use can crowd out the foundational skills students still need."
+    },
+    {
+      "title": "AI can support students who need help",
+      "body": "Personalised feedback, explanations in another language and extra practice can help struggling students, especially when teachers have limited time. If access is provided by the school, it can reduce rather than widen inequality.",
+      "counterpoint": "Wealthier students already have better tools and private tutoring; school access may not level the field."
+    },
+    {
+      "title": "Clear rules protect fairness and trust",
+      "body": "Without a common policy, students do not know what is allowed, and teachers cannot judge work consistently. A transparent framework with declared AI use preserves trust and avoids arbitrary punishment.",
+      "counterpoint": "Rules are hard to enforce because detection tools are unreliable and can produce false accusations."
+    }
+  ],
+  "con": [
+    {
+      "title": "AI weakens writing and reasoning",
+      "body": "Writing is how students learn to organise ideas. Outsourcing drafts to a machine may produce polished texts while leaving the thinking undeveloped. The skill that matters is not producing words quickly, but knowing which words are right.",
+      "counterpoint": "Calculators did not eliminate mathematics; the skill simply changed and moved toward problem-solving."
+    },
+    {
+      "title": "Detection and bans create an arms race",
+      "body": "Teachers cannot reliably prove AI use, and bans push the practice underground. The result is suspicion, unequal enforcement and time lost to policing instead of teaching.",
+      "counterpoint": "Poor enforcement is an argument for better rules, not for having no rules at all."
+    },
+    {
+      "title": "AI raises privacy, bias and dependency risks",
+      "body": "Tools may collect student data, reproduce stereotypes and give confident but wrong answers. Schools may lack the resources to evaluate vendors, protect data and supervise use.",
+      "counterpoint": "These risks can be managed with procurement rules, data protection and digital literacy."
+    }
+  ],
+  "sources": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "proteger-donnees-personnelles-jeunes",
+  "source": "quebec",
+  "title": "Faut-il mieux protéger les données personnelles des jeunes ?",
+  "title_en": "Should young people's personal data be better protected?",
+  "category": "Technology",
+  "url": "",
+  "intro": "Young people share photos, messages, location and opinions online, often through platforms designed to collect data. Schools, parents and governments disagree about how far protection should go. The debate asks whether minors need special safeguards or whether education and parental responsibility are enough.",
+  "pro": [
+    {
+      "title": "Minors cannot fully consent",
+      "body": "Children may not understand how data is stored, sold or reused years later. Special protection recognises that consent from a minor is not always meaningful, and that platforms are designed by adults for profit.",
+      "counterpoint": "Parents can consent on their behalf and teach responsible habits."
+    },
+    {
+      "title": "Digital footprints last",
+      "body": "Photos and comments posted in adolescence can follow people into adulthood, affecting reputation, relationships and opportunities. Limits on collection and easier deletion give young people a second chance to define themselves.",
+      "counterpoint": "People should learn to live with their online history rather than expect it to disappear."
+    },
+    {
+      "title": "Commercial pressure is asymmetric",
+      "body": "Platforms design interfaces to encourage sharing, and children are less able to resist. Regulation can correct an imbalance that individual families cannot fix alone, especially when parents do not know what data is collected.",
+      "counterpoint": "Regulation may push young people onto less safe, unregulated services."
+    }
+  ],
+  "con": [
+    {
+      "title": "Protection can become exclusion",
+      "body": "Strict age checks and restrictions may lock teenagers out of services they need for school, health or social connection. Protecting young people should not mean removing them from the digital world.",
+      "counterpoint": "Services can offer safe, age-appropriate versions instead of excluding minors."
+    },
+    {
+      "title": "Education is more durable than bans",
+      "body": "Teaching privacy, critical thinking and digital hygiene prepares young people for a lifetime online. A purely legal approach may create a false sense of safety while leaving habits unchanged.",
+      "counterpoint": "Education cannot protect a child from a platform's data practices."
+    },
+    {
+      "title": "Parents are best placed to decide",
+      "body": "Families know their child's maturity and can set rules that fit their values. Uniform state rules may replace parental judgment and ignore differences between children of the same age.",
+      "counterpoint": "Not all parents have the time or knowledge to monitor platforms."
+    }
+  ],
+  "sources": ""
+}

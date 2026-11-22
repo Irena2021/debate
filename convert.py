@@ -78,7 +78,13 @@ LLM = build_llm()
 # ---------------------------------------------------------------------------
 # Prompt
 # ---------------------------------------------------------------------------
-SYSTEM_PROMPT = """你是魁北克省 Secondary 5（高中五年级）学生的英语议论文（argumentative essay）辅导老师。学生备考魁省省考，希望同时用三种语言（中文 / 英文 / 法语）理解辩题。
+SOURCE_NAMES = {
+    "procon": "Britannica ProCon",
+    "idebate": "iDebate Debatabase",
+    "quebec": "Quebec 题库",
+}
+
+SYSTEM_PROMPT = """你是魁北克省 Secondary 5（高中五年级）学生的英语/法语议论文（argumentative essay / texte argumentatif）辅导老师。学生备考魁省省考，希望同时用三种语言（法语 / 英语 / 中文）理解辩题。
 
 下面提供学生从辩论网站收集的一个英文辩题素材（含背景 + 正反论点）。
 
@@ -449,13 +455,21 @@ def fmt_point(p, tr):
 def build_note(item, guide_md, intro_tr, pro_trs, con_trs,
                essay=None, letter=None):
     title = item.get("title", "").strip()
-    source_name = "Britannica ProCon" if item.get("source") == "procon" else "iDebate Debatabase"
+    source = item.get("source", "")
+    source_name = SOURCE_NAMES.get(source, "iDebate Debatabase")
     url = item.get("url", "")
     date = datetime.now().strftime("%Y-%m-%d")
     category = item.get("category", "其他")
+    langs = "法·英·中（法语优先）" if source == "quebec" else "英·中·法"
 
     L = [f"# {title}", ""]
-    L.append(f"> **元信息**：英·中·法 | 来源：{source_name} | 分类：{category} | [原文]({url}) | {date}")
+    if item.get("title_en") and item["title_en"].strip() != title:
+        L += [f"*{item['title_en'].strip()}*", ""]
+    meta = [f"**元信息**：{langs}", f"来源：{source_name}", f"分类：{category}"]
+    if url:
+        meta.append(f"[原文]({url})")
+    meta.append(date)
+    L.append("> " + " | ".join(meta))
     L.append("")
     L.append("---")
     L.append("")
@@ -484,12 +498,13 @@ def build_note(item, guide_md, intro_tr, pro_trs, con_trs,
             L.append(fmt_point(p, tr))
             L.append("")
 
+    fr_first = source == "quebec"
     if essay and (essay[0] or essay[1]):
-        L.append(fmt_essays(*essay))
+        L.append(fmt_essays(*essay, fr_first=fr_first))
         L.append("")
 
     if letter and (letter[0] or letter[1]):
-        L.append(fmt_letters(*letter))
+        L.append(fmt_letters(*letter, fr_first=fr_first))
         L.append("")
 
     if item.get("sources"):
@@ -520,6 +535,53 @@ def build_user_prompt(item):
 MAX_ESSAY_INTRO = 1600      # 范文简报里背景的最大长度（原文约 1500，基本全给）
 MAX_ESSAY_BODY = 2400       # 范文简报里每个论点的摘要长度（原文最多约 2200，全给，避免数据被截断）
 
+STRICT_ADDENDUM = """
+
+【本题特别约束（违反即不合格）】
+- 本题简报没有提供任何统计数据、调查、研究或专家引述。EN 与 FR 全文都不得出现：阿拉伯数字、百分比、年份、具体人数/金额/比例；也不得出现 study/research/survey/report/according to/experts/scientists 或其法语对应（étude, enquête, recherche, selon, experts, scientifiques）。
+- 不得使用「de plus en plus / increasingly / more and more / des milliers / des millions / thousands of / millions of / hundreds of / une large majorité / several provinces」等趋势、规模或未经支持的概括。
+- 需要具象例子时，只能用明确标注的假设句：Imaginez… / Supposez… / Imagine… / Suppose…，且不得给出数字。
+- 用一般性因果推理（car → ce qui entraîne）代替数据；评的是论证深度，不是数字。"""
+
+
+_STAT_RE = re.compile(r"\b\d[\d ,.]*\b|\b\d+(?:[.,]\d+)?\s*%|\b(?:percent|pour cent)\b", re.I)
+_AUTHORITY_RE = re.compile(
+    r"\b(?:according to|selon)\b"
+    r"|\b(?:stud(?:y|ies)|research|surveys?|reports?)\b[^.]{0,80}?"
+    r"\b(?:show|shows|suggest|suggests|find|finds|found|indicate|indicates|"
+    r"report|reports|estimate|estimates|reveal|reveals|point|points)\b"
+    r"|\b(?:a|an|recent|new|several|numerous|many|une?|plusieurs|de nombreuses?)\s+"
+    r"(?:study|survey|report|étude|enquête|recherche)s?\b"
+    r"|\b(?:experts?|scientists?|researchers?|scientifiques?|chercheurs?)\b"
+    r"|\b(?:études?|enquêtes?|recherches?)\b[^.]{0,80}?"
+    r"\b(?:montrent|montre|révèlent|révèle|indiquent|indique|suggèrent|suggère|"
+    r"estiment|estime|confirment|confirme)\b",
+    re.I,
+)
+_VAGUE_RE = re.compile(
+    r"\b(?:des milliers|des millions|millions? of|thousands? of|hundreds? of)\b", re.I)
+_TREND_RE = re.compile(
+    r"\b(?:de plus en plus|increasingly|more and more)\b"
+    r"|\b(?:within|in)\s+(?:barely|only|just)?\s*(?:a few|two|three|several)\s+years\b",
+    re.I,
+)
+_SPELLED_STAT_RE = re.compile(
+    r"\b(?:nearly|about|around|more than|less than|fewer than|almost)\s+"
+    r"(?:half|a third|two thirds|one in (?:two|three|four|five|ten))\b"
+    r"|\bone in (?:two|three|four|five|ten)\b"
+    r"|\b(?:large|vast|clear)\s+majority\b"
+    r"|\bseveral\s+(?:provinces|countries|regions)\b",
+    re.I,
+)
+
+
+def risky_facts(text):
+    """严格模式下检查「编造事实」：数字、研究引述、模糊规模、趋势断言。"""
+    if not text:
+        return False
+    return any(r.search(text) for r in
+               (_STAT_RE, _AUTHORITY_RE, _VAGUE_RE, _TREND_RE, _SPELLED_STAT_RE))
+
 
 def build_essay_prompt(item):
     """范文只喂「精简简报」：辩题 + 背景摘要 + 论点标题与摘要，省 token、少截断。"""
@@ -534,6 +596,8 @@ def build_essay_prompt(item):
             parts.append(f"\n【{label}】")
             for p in pts:
                 parts.append(f"- {p.get('title', '').strip()}：{p.get('body', '')[:MAX_ESSAY_BODY]}")
+    if item.get("source") == "quebec":
+        parts.append(STRICT_ADDENDUM)
     return "\n".join(parts)
 
 
@@ -562,24 +626,38 @@ def _tidy_list(text):
     return "\n".join(out)
 
 
-def _fmt_debrief(en, fr):
+def _fmt_debrief(en, fr, fr_first=False):
     lines = ["### 🔍 范文精讲", ""]
-    if en:
-        lines += ["**English**", "", _tidy_list(en.strip()), ""]
-    if fr:
-        lines += ["**Français**", "", _tidy_list(fr.strip()), ""]
+    order = [("Français", fr), ("English", en)] if fr_first else [("English", en), ("Français", fr)]
+    for label, text in order:
+        if text:
+            lines += [f"**{label}**", "", _tidy_list(text.strip()), ""]
     return lines
 
 
-def fmt_essays(en, fr, den="", dfr=""):
-    lines = ["## ✍️ 范文 · 议论文 Model Essay (C1)", ""]
-    if en:
-        lines += ["**English**", "", en.strip(), ""]
-    if fr:
-        lines += ["**Français**", "", fr.strip(), ""]
+def _fmt_pair(en, fr, den="", dfr="", fr_first=False):
+    lines = []
+    order = [("Français", fr), ("English", en)] if fr_first else [("English", en), ("Français", fr)]
+    for label, text in order:
+        if text:
+            lines += [f"**{label}**", "", text.strip(), ""]
     if den or dfr:
-        lines += _fmt_debrief(den, dfr)
+        lines += _fmt_debrief(den, dfr, fr_first)
+    return lines
+
+
+def fmt_essays(en, fr, den="", dfr="", fr_first=False):
+    lines = ["## ✍️ 范文 · 议论文 Model Essay (C1)", ""]
+    lines += _fmt_pair(en, fr, den, dfr, fr_first)
     return "\n".join(lines).rstrip()
+
+
+def _strip_artifact(text):
+    """去掉模型偶尔混进精讲正文的分隔标记与占位说明。"""
+    text = re.sub(r"(?m)^<<<(?:FR|EN|END)>>>.*$\n?", "", text or "")
+    text = re.sub(r"(?m)^（(?:法语版|英文版)精讲：[^\n]*）\s*$\n?", "", text)
+    text = re.sub(r"(?m)^（说明：[^\n]*）\s*$\n?", "", text)
+    return text.strip()
 
 
 def build_debrief(en, fr):
@@ -594,6 +672,7 @@ def build_debrief(en, fr):
     for _ in range(2):
         raw = chat(DEBRIEF_SYSTEM, payload, max_tokens=8000)
         den, dfr = parse_essays(raw)
+        den, dfr = _strip_artifact(den), _strip_artifact(dfr)
         if den or dfr:
             return den, dfr
     return "", ""
@@ -675,20 +754,27 @@ def _build_pair(system_prompt, item, attempts=3):
 
     模型不总守规矩（长度跑偏、英文里混法语），所以生成后**校验**：
     - 两篇都在 480–520（`_in_range`）；
-    - 英文无法语渗透（`_bleed_en`）。
+    - 英文无法语渗透（`_bleed_en`）；
+    - 魁省补充题额外检查编造事实（`risky_facts`）。
     不达标就重试，最多 `attempts` 次，取分数最高的一对。
     """
+    strict = item.get("source") == "quebec"
+    tries = max(attempts, 5) if strict else attempts
     best, best_sc = ("", ""), -1
-    for _ in range(attempts):
+    for _ in range(tries):
         en, fr = parse_essays(chat(system_prompt, build_essay_prompt(item), max_tokens=8192))
         if not _valid(en, fr):
             continue
         en, fr = _fit_lang(en, "英文"), _fit_lang(fr, "法语")
-        sc = int(_in_range(en)) + int(_in_range(fr)) - (2 if _bleed_en(en) else 0)
+        risky = strict and (risky_facts(en) or risky_facts(fr))
+        sc = (int(_in_range(en)) + int(_in_range(fr))
+              - (2 if _bleed_en(en) else 0) - (4 if risky else 0))
         if sc > best_sc:
             best, best_sc = (en, fr), sc
-        if sc == 2:                           # 两篇都达标且无渗透，直接采用
+        if sc == 2:                           # 两篇都达标、无渗透、无编造
             break
+    if strict and (risky_facts(best[0]) or risky_facts(best[1])):
+        print("  [告警] 范文仍含高风险事实表述，请人工复核")
     return best
 
 
@@ -696,14 +782,9 @@ def build_essays(item):
     return _build_pair(ESSAY_SYSTEM, item)
 
 
-def fmt_letters(en, fr, den="", dfr=""):
+def fmt_letters(en, fr, den="", dfr="", fr_first=False):
     lines = ["## ✉️ 范文 · 公开信 Lettre ouverte (C1)", ""]
-    if en:
-        lines += ["**English**", "", en.strip(), ""]
-    if fr:
-        lines += ["**Français**", "", fr.strip(), ""]
-    if den or dfr:
-        lines += _fmt_debrief(den, dfr)
+    lines += _fmt_pair(en, fr, den, dfr, fr_first)
     return "\n".join(lines).rstrip()
 
 
@@ -736,16 +817,20 @@ def siyuan_create(path, title, markdown):
 
 def note_date(item):
     """沿用该辩题已有笔记的日期（重跑时不改文件名日期）；没有就用今天。"""
-    stem = f"{item.get('source', 'topic')}_{slugify(item.get('title', ''))}"
+    if item.get("source") == "quebec" and item.get("id"):
+        stem = f"quebec_{item['id']}"
+    else:
+        stem = f"{item.get('source', 'topic')}_{slugify(item.get('title', ''))}"
     matches = sorted(INBOX_DIR.glob(f"*_{stem}.md"))
     return matches[0].name[:10] if matches else datetime.now().strftime("%Y-%m-%d")
 
 
 def doc_stem(item, date=None):
     src = item.get("source", "topic")
-    title = item.get("title", "")
     d = date or datetime.now().strftime("%Y-%m-%d")
-    return f"{d}_{src}_{slugify(title)}"
+    if src == "quebec" and item.get("id"):
+        return f"{d}_{src}_{item['id']}"
+    return f"{d}_{src}_{slugify(item.get('title', ''))}"
 
 
 def save_local(item, md, date=None):

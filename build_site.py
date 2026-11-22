@@ -31,13 +31,14 @@ BASE = Path(__file__).parent
 INBOX = BASE / "01-Inbox"
 OUT = BASE / "docs"
 TOPIC_DIR = OUT / "topic"
+CURATION_FILE = BASE / "exam_topics.json"
 
 try:
     import markdown as md_lib
 except ImportError:
     md_lib = None
 
-SOURCE_LABEL = {"procon": "ProCon", "idebate": "iDebate"}
+SOURCE_LABEL = {"procon": "ProCon", "idebate": "iDebate", "quebec": "魁省补充"}
 
 
 # ---------------------------------------------------------------------------
@@ -98,6 +99,12 @@ h1.page-title { font-size: 1.7rem; line-height: 1.35; margin: 0 0 10px; font-wei
 .badge { display: inline-block; font-size: 0.7rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; color: #fff; letter-spacing: 0.03em; }
 .badge.procon { background: #0e7490; }
 .badge.idebate { background: var(--accent); }
+.badge.quebec { background: #b45309; }
+
+header.top .nav { margin-left: auto; display: flex; gap: 14px; font-size: 0.86rem; font-weight: 600; }
+header.top .nav a { color: var(--muted); }
+header.top .nav a:hover { color: var(--accent-strong); text-decoration: none; }
+@media (max-width: 640px) { header.top .sub { display: none; } }
 
 table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; margin: 1.3em 0; font-size: 0.94rem; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
 th, td { padding: 11px 13px; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); vertical-align: top; word-break: break-word; overflow-wrap: break-word; text-align: left; }
@@ -142,6 +149,27 @@ h3:has(+ p) { border-bottom-color: transparent; }
 .card-date { white-space: nowrap; }
 .empty { color: var(--muted); text-align: center; padding: 40px 0; }
 
+.guide-intro { max-width: 780px; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 6px; font-size: 0.84rem; color: var(--muted); }
+.prio { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; }
+.prio-A { background: #dcfce7; color: #166534; }
+.prio-B { background: #e0f2fe; color: #075985; }
+.prio-C { background: #fef3c7; color: #92400e; }
+.level-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 18px 0 8px; }
+.level-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+.level-card h3 { margin: 0 0 4px; border: 0; padding: 0; font-size: 1rem; }
+.level-card .task { color: var(--muted); font-size: 0.82rem; margin: 0 0 10px; }
+.level-card ol { margin: 0; padding-left: 20px; }
+.level-card li { margin: 6px 0; font-size: 0.88rem; }
+.level-card li .en { color: var(--muted); font-size: 0.78rem; display: block; }
+.theme-block { margin: 24px 0; overflow-x: auto; }
+.theme-block h3 { margin: 0 0 8px; }
+.topic-table { min-width: 640px; }
+.topic-table td, .topic-table th { font-size: 0.88rem; }
+.topic-table .lv { font-size: 0.8rem; color: var(--muted); }
+.topic-table .en-sub { color: var(--muted); font-size: 0.78rem; display: block; }
+.muted { color: var(--muted); }
+
 .layout { max-width: 1200px; margin: 0 auto; display: flex; align-items: flex-start; }
 .sidebar { width: 280px; flex-shrink: 0; position: sticky; top: 56px; height: calc(100vh - 56px); overflow-y: auto; padding: 18px 10px 40px; border-right: 1px solid var(--border); }
 .sidebar .back { display: block; margin: 0 0 12px 6px; }
@@ -185,6 +213,7 @@ PAGE_TEMPLATE = """\
   <button id="navToggle" class="nav-toggle" aria-label="打开目录">☰</button>
   <h1><a href="../index.html">Debate 辩论素材库</a></h1>
   <span class="sub">{category}</span>
+  <nav class="nav"><a href="../exam-guide.html">考试话题总览</a></nav>
 </div></header>
 <div id="overlay" class="overlay"></div>
 <div class="layout">
@@ -218,13 +247,16 @@ INDEX_TEMPLATE = """\
 <header class="top"><div class="wrap">
   <h1>Debate 辩论素材库</h1>
   <span class="sub">议论文正反论点 · <span id="count">{total}</span> 个辩题</span>
+  <nav class="nav"><a href="exam-guide.html">考试话题总览</a></nav>
 </div></header>
 <main class="wrap">
+  <p class="guide-intro"><a href="exam-guide.html">→ 按魁省考试话题和水平选题目（推荐从这里开始）</a></p>
   <div class="filters">
     <div class="src-group">
       <button class="src-btn active" data-src="all">全部</button>
       <button class="src-btn" data-src="procon">ProCon</button>
       <button class="src-btn" data-src="idebate">iDebate</button>
+      <button class="src-btn" data-src="quebec">魁省补充</button>
     </div>
     <input id="search" type="search" placeholder="搜索辩题 / 分类…">
   </div>
@@ -246,8 +278,8 @@ APP_JS = """\
     });
   }
   function badge(n) {
-    var id = n.source === 'idebate' ? 'idebate' : 'procon';
-    var label = n.source === 'idebate' ? 'iDebate' : 'ProCon';
+    var id = n.source === 'idebate' ? 'idebate' : (n.source === 'quebec' ? 'quebec' : 'procon');
+    var label = n.source === 'idebate' ? 'iDebate' : (n.source === 'quebec' ? '魁省补充' : 'ProCon');
     return '<span class="badge ' + id + '">' + label + '</span>';
   }
 
@@ -390,6 +422,8 @@ def parse_note(path):
     source = "procon"
     if "iDebate" in meta_line or "idebate" in meta_line.lower():
         source = "idebate"
+    elif "Quebec 题库" in meta_line or "魁省补充" in meta_line:
+        source = "quebec"
 
     category = "其他"
     m = re.search(r"分类：([^|]+)", meta_line)
@@ -432,7 +466,7 @@ def render_body(body_md):
 # ---------------------------------------------------------------------------
 def build_page(note):
     title_esc = html.escape(note["title"])
-    sid = "idebate" if note["source"] == "idebate" else "procon"
+    sid = note["source"] if note["source"] in SOURCE_LABEL else "procon"
     badge = f'<span class="badge {sid}">{SOURCE_LABEL.get(note["source"], note["source"])}</span>'
     category_html = f'<span>{html.escape(note["category"])}</span>' if note["category"] else ""
     date_html = f'<span>{html.escape(note["date"])}</span>' if note["date"] else ""
@@ -471,6 +505,114 @@ def build_data_js(notes):
     return "window.NOTES = " + json.dumps(data, ensure_ascii=False) + ";"
 
 
+def _norm_title(s):
+    return " ".join((s or "").split()).casefold()
+
+
+def build_exam_guide(notes):
+    """生成 docs/exam-guide.html：魁省考试话题一页总览，链接到各详情页。"""
+    if not CURATION_FILE.exists():
+        print("[跳过] 找不到 exam_topics.json，未生成考试话题总览页")
+        return ""
+    cur = json.loads(CURATION_FILE.read_text(encoding="utf-8"))
+    by_title = {}
+    for n in notes:
+        by_title.setdefault(_norm_title(n["title"]), n)
+
+    levels = {x["id"]: x for x in cur.get("levels", [])}
+    themes = {x["id"]: x for x in cur.get("themes", [])}
+    topics = {x["key"]: x for x in cur.get("topics", [])}
+    esc = html.escape
+
+    def title_link(t):
+        n = by_title.get(_norm_title(t["match"]))
+        if n:
+            return f'<a href="topic/{esc(n["slug"])}.html">{esc(t["fr"])}</a>'
+        return f'{esc(t["fr"])} <span class="muted">（待生成）</span>'
+
+    missing = [t for t in topics.values() if _norm_title(t["match"]) not in by_title]
+
+    level_cards = []
+    for lid, lv in levels.items():
+        items = []
+        for key in cur.get("weeks", {}).get(lid, []):
+            t = topics.get(key)
+            if not t:
+                continue
+            items.append(f'<li>{title_link(t)}<span class="en">{esc(t["en"])}</span></li>')
+        level_cards.append(
+            f'<div class="level-card"><h3>{esc(lv["label"])}</h3>'
+            f'<p class="task">{esc(lv["task_fr"])}<br>{esc(lv["task_en"])}</p>'
+            f'<ol>{"".join(items)}</ol></div>'
+        )
+
+    theme_blocks = []
+    for tid, th in themes.items():
+        rows = []
+        for t in topics.values():
+            if t["theme"] != tid:
+                continue
+            lv_labels = " · ".join(levels[x]["label"] for x in t["levels"] if x in levels)
+            p = esc(t["priority"])
+            rows.append(
+                f'<tr><td>{title_link(t)}<span class="en-sub">{esc(t["en"])}</span></td>'
+                f'<td class="lv">{esc(lv_labels)}</td>'
+                f'<td><span class="prio prio-{p}">{p}</span></td>'
+                f'<td>{esc(t["focus_fr"])}<span class="en-sub">{esc(t["focus_en"])}</span></td></tr>'
+            )
+        if rows:
+            theme_blocks.append(
+                f'<div class="theme-block"><h3>{esc(th["label"])} · {esc(th["label_fr"])}</h3>'
+                f'<table class="topic-table"><thead><tr><th>题目 Sujet</th><th>水平</th>'
+                f'<th>优先级</th><th>写作焦点</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+            )
+
+    missing_note = ""
+    if missing:
+        missing_note = (
+            f'<p class="guide-intro muted">有 {len(missing)} 个题目的笔记尚未生成，'
+            f'页面上以「待生成」标注；生成后重新运行 build_site.py 即可变为链接。</p>'
+        )
+
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魁省考试话题总览</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1><a href="index.html">Debate 辩论素材库</a></h1>
+  <span class="sub">魁省考试话题 · {len(topics)} 题</span>
+  <nav class="nav"><a href="index.html">全部素材</a></nav>
+</div></header>
+<main class="wrap">
+  <h1 class="page-title">魁省考试话题总览</h1>
+  <p class="guide-intro">只收录魁省省考最可能出现的主题，按「水平 + 主题」排好。先看下面的 8 周主线，
+  需要正反论点、三语导读和法/英范文时，点题目进入对应的 debate 详情页。页面默认以法语为主，英语对照。</p>
+  <div class="legend">
+    <span><span class="prio prio-A">A</span> 优先写</span>
+    <span><span class="prio prio-B">B</span> 第二轮</span>
+    <span><span class="prio prio-C">C</span> 17 岁 / 成人选做</span>
+    <span>· 每个水平 8 周，每周一题</span>
+  </div>
+  {missing_note}
+  <h2>按水平：8 周主线</h2>
+  <div class="level-grid">{''.join(level_cards)}</div>
+  <h2>全部话题（按主题）</h2>
+  {''.join(theme_blocks)}
+  <h2>使用说明</h2>
+  <p class="guide-intro">新补充的 10 个魁省高频题，笔记里的范文按「法语在前、英语在后」排列；
+  原有的 ProCon / iDebate 题目两版范文都保留，英语在前，但用法语版练习即可。
+  A 类先写，B 类第二轮，C 类只给 17 岁和成人。题目下方若没有链接，说明笔记还没生成，回到本页刷新即可。</p>
+</main>
+</body>
+</html>
+"""
+
+
 def main():
     files = sorted(INBOX.glob("*.md")) if INBOX.exists() else []
     if not files:
@@ -502,7 +644,11 @@ def main():
     (OUT / "app.js").write_text(APP_JS, encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
 
-    print(f"完成：{len(notes)} 个辩题 → docs/（index + topic/ + style.css + data.js + app.js）")
+    guide = build_exam_guide(notes)
+    if guide:
+        (OUT / "exam-guide.html").write_text(guide, encoding="utf-8")
+
+    print(f"完成：{len(notes)} 个辩题 → docs/（index + exam-guide + topic/ + style.css + data.js + app.js）")
 
 
 if __name__ == "__main__":

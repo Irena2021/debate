@@ -1,0 +1,44 @@
+{
+  "id": "limiter-les-devoirs",
+  "source": "quebec",
+  "title": "Faut-il limiter les devoirs à la maison ?",
+  "title_en": "Should homework be limited?",
+  "category": "Education",
+  "url": "",
+  "intro": "Homework is meant to consolidate learning and build responsibility, but it also competes with family time, sport, sleep and part-time work. Some schools are experimenting with time limits, while others defend regular practice. The question is whether homework reduces inequality or reinforces it.",
+  "pro": [
+    {
+      "title": "Homework assumes a stable home",
+      "body": "Not every student has a quiet room, an adult who can help, or reliable internet access. Tasks that depend on the home environment reward advantage rather than effort. Schools cannot pretend that all students start from the same conditions after the bell rings.",
+      "counterpoint": "Schools can offer supervised homework periods and avoid tasks that require expensive resources."
+    },
+    {
+      "title": "Too much homework harms wellbeing",
+      "body": "Long school days followed by hours of tasks leave little time for sleep, exercise and family. Rest and play are part of learning, not a break from it, and exhausted students do not learn better.",
+      "counterpoint": "Moderate practice builds discipline and prepares students for the demands of later study."
+    },
+    {
+      "title": "Quality matters more than quantity",
+      "body": "Short, focused tasks can consolidate a specific skill; long repetitive assignments often produce fatigue and copying. A time limit forces teachers to choose what really matters and to explain it clearly.",
+      "counterpoint": "Teachers already struggle to cover the curriculum; limits may reduce practice further."
+    }
+  ],
+  "con": [
+    {
+      "title": "Practice consolidates learning",
+      "body": "Skills such as reading, writing and problem-solving improve with regular repetition. Homework gives students time to apply what was taught, to notice gaps and to practise without the pressure of a clock.",
+      "counterpoint": "Classwork can include guided practice; homework is not the only place for repetition."
+    },
+    {
+      "title": "Homework builds autonomy",
+      "body": "Managing deadlines, organising materials and working without immediate supervision are skills students need after secondary school. A strict limit may remove that training just when it becomes useful.",
+      "counterpoint": "Autonomy can be taught through projects and in-class choices, not only through after-hours tasks."
+    },
+    {
+      "title": "Families expect and value homework",
+      "body": "Many parents see homework as a link to school and a way to follow their child's progress. Removing it may reduce engagement and leave families with fewer reasons to discuss what is being learned.",
+      "counterpoint": "Engagement should not depend on parents becoming substitute teachers."
+    }
+  ],
+  "sources": ""
+}

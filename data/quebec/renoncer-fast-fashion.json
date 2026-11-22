@@ -1,0 +1,44 @@
+{
+  "id": "renoncer-fast-fashion",
+  "source": "quebec",
+  "title": "Faut-il renoncer à la fast fashion ?",
+  "title_en": "Should we give up fast fashion?",
+  "category": "Environment",
+  "url": "",
+  "intro": "Fast fashion makes trendy clothes cheap and widely available, but it relies on rapid production, low wages and frequent disposal. Consumers, brands and governments disagree about who should change. The debate asks whether individuals should give up fast fashion or whether the problem requires systemic regulation.",
+  "pro": [
+    {
+      "title": "The environmental cost is too high",
+      "body": "Producing and discarding huge volumes of clothing uses water, energy and materials, and creates waste. Buying less and keeping clothes longer is a direct response that every consumer can begin immediately.",
+      "counterpoint": "Individual choices matter little without changes in production and regulation."
+    },
+    {
+      "title": "It depends on exploitative labour",
+      "body": "Low prices are often possible because workers are paid little and work in unsafe conditions. Refusing fast fashion sends a signal that this model is unacceptable, even if the signal is imperfect.",
+      "counterpoint": "Boycotts can hurt the workers they aim to protect."
+    },
+    {
+      "title": "It encourages overconsumption",
+      "body": "Constant new collections train consumers to treat clothes as disposable. Choosing quality over quantity challenges that logic and pushes brands to compete on durability rather than speed.",
+      "counterpoint": "Fast fashion also democratises style for people with limited budgets."
+    }
+  ],
+  "con": [
+    {
+      "title": "Affordability matters",
+      "body": "For many families, fast fashion is the only realistic option. Telling people to buy expensive, durable clothes ignores economic inequality and turns a systemic problem into a personal moral test.",
+      "counterpoint": "Second-hand shops and clothing swaps offer affordable alternatives."
+    },
+    {
+      "title": "Individual guilt is not a policy",
+      "body": "Consumers cannot verify supply chains or force brands to change. Regulation, transparency and extended producer responsibility are more effective than asking individuals to shop perfectly.",
+      "counterpoint": "Consumer pressure has pushed brands to improve."
+    },
+    {
+      "title": "It supports jobs in producing countries",
+      "body": "The industry provides work for many people who depend on export orders. A sudden boycott could destroy livelihoods without offering those workers a better alternative.",
+      "counterpoint": "Better wages and safety standards would protect jobs without accepting exploitation."
+    }
+  ],
+  "sources": ""
+}

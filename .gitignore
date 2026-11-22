@@ -6,5 +6,6 @@
 __pycache__/
 *.pyc
 output/
-data/
+data/*
+!data/quebec/
 input/

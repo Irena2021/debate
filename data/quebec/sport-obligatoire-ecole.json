@@ -1,0 +1,44 @@
+{
+  "id": "sport-obligatoire-ecole",
+  "source": "quebec",
+  "title": "Le sport devrait-il être obligatoire à l'école ?",
+  "title_en": "Should sport be compulsory at school?",
+  "category": "Education",
+  "url": "",
+  "intro": "Physical education is part of the curriculum, but schools disagree about how compulsory it should be. Some require regular sport for all students; others offer choice and focus on movement in general. The debate asks whether mandatory sport improves health or turns exercise into a punishment.",
+  "pro": [
+    {
+      "title": "It protects health and habits",
+      "body": "Regular activity supports physical and mental health, and school is the one place where all students can access it. Habits formed in adolescence often last, while inactivity learned early is hard to reverse.",
+      "counterpoint": "Health can be promoted through varied activities, not only competitive sport."
+    },
+    {
+      "title": "It reaches students who would opt out",
+      "body": "Optional programmes tend to attract already active students. A requirement gives less confident students a chance to discover an activity, build strength and experience the benefits of movement.",
+      "counterpoint": "Forced participation can humiliate students who feel excluded by teams and competition."
+    },
+    {
+      "title": "It supports focus and wellbeing",
+      "body": "Movement breaks up sedentary days and can improve attention and mood. A shared requirement signals that health is part of education, not an optional hobby for the already sporty.",
+      "counterpoint": "Students can be active outside school; schedules are already crowded."
+    }
+  ],
+  "con": [
+    {
+      "title": "Competition can exclude",
+      "body": "Team sports often reward the strongest and leave others on the bench. Mandatory competitive sport can reinforce body insecurity and turn exercise into a source of shame rather than pleasure.",
+      "counterpoint": "Physical education can include dance, swimming, hiking and individual activities."
+    },
+    {
+      "title": "Choice matters more than obligation",
+      "body": "Students are more likely to stay active when they choose activities they enjoy. A requirement may create resistance and teach students that movement is a punishment imposed by adults.",
+      "counterpoint": "Many teenagers would choose inactivity if given the option."
+    },
+    {
+      "title": "Resources are unequal",
+      "body": "Schools lack facilities, equipment and specialised teachers, so mandatory programmes vary widely in quality. Students in underfunded schools may receive the least interesting and least safe version of sport.",
+      "counterpoint": "The solution is investment, not abandoning the requirement."
+    }
+  ],
+  "sources": ""
+}

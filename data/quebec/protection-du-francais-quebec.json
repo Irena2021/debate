@@ -1,0 +1,44 @@
+{
+  "id": "protection-du-francais-quebec",
+  "source": "quebec",
+  "title": "Le Québec doit-il renforcer la protection du français ?",
+  "title_en": "Should Quebec strengthen the protection of French?",
+  "category": "Quebec",
+  "url": "",
+  "intro": "French is the common public language of Quebec, but it is a minority language in North America. Debates about language laws raise questions of identity, integration, individual rights and the future of French. The debate asks whether Quebec should strengthen protection of French or rely on existing measures and persuasion.",
+  "pro": [
+    {
+      "title": "French needs active protection",
+      "body": "A minority language surrounded by a dominant English-speaking continent cannot be left to market forces. Strong public measures help ensure that French remains the common language of work, education and public life.",
+      "counterpoint": "Protection can become coercion and alienate the very people it aims to include."
+    },
+    {
+      "title": "A common language supports integration",
+      "body": "Clear expectations around French in public institutions help newcomers and citizens participate fully. A shared language can reduce fragmentation and give everyone access to the same public debate.",
+      "counterpoint": "Newcomers may need time and support; rigid rules can exclude them."
+    },
+    {
+      "title": "Language carries culture and identity",
+      "body": "Protecting French preserves a distinct society and its cultural production. Losing ground in daily use weakens that identity, even if the language remains official on paper.",
+      "counterpoint": "Culture can thrive in multilingual settings; language laws are not the only way to support it."
+    }
+  ],
+  "con": [
+    {
+      "title": "Coercion can be counterproductive",
+      "body": "Measures that restrict access to services or jobs may create resentment and push people away from French. Persuasion, education and quality services may be more effective than penalties.",
+      "counterpoint": "Without constraints, English may dominate in practice."
+    },
+    {
+      "title": "Bilingualism is an asset",
+      "body": "Quebecers who speak French and English can work and connect across borders. Policies that discourage English may reduce opportunities for young people and weaken the province's openness.",
+      "counterpoint": "Bilingualism does not require weakening French."
+    },
+    {
+      "title": "Rights and inclusion matter",
+      "body": "Language rules can affect minorities, immigrants and Indigenous communities in unintended ways. A balanced approach should protect French without treating other languages as threats.",
+      "counterpoint": "Protecting a minority language is itself a rights issue."
+    }
+  ],
+  "sources": ""
+}

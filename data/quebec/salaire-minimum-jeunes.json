@@ -1,0 +1,44 @@
+{
+  "id": "salaire-minimum-jeunes",
+  "source": "quebec",
+  "title": "Faut-il augmenter le salaire minimum des jeunes ?",
+  "title_en": "Should the minimum wage for young workers be raised?",
+  "category": "Work",
+  "url": "",
+  "intro": "Some jurisdictions set a lower minimum wage for young workers, while others apply the same rate to everyone. Supporters of a youth rate say it protects jobs and encourages hiring; critics say it undervalues young workers and creates inequality. The debate asks whether young people should be paid less because of their age.",
+  "pro": [
+    {
+      "title": "A lower rate encourages hiring",
+      "body": "Employers may be more willing to offer a first job to inexperienced workers if the cost is lower. That experience can lead to better jobs later, especially for young people who have no work history.",
+      "counterpoint": "Lower wages may trap young people in low-paid work instead of building experience."
+    },
+    {
+      "title": "Young workers need training",
+      "body": "New workers require supervision and make more mistakes at first. A lower rate reflects that investment and gives employers a reason to take a chance on someone without experience.",
+      "counterpoint": "All new workers need training, regardless of age."
+    },
+    {
+      "title": "It protects small businesses",
+      "body": "Small employers operate on thin margins and may reduce hours or staff if labour costs rise. A youth rate can preserve entry-level positions in cafes, shops and seasonal businesses.",
+      "counterpoint": "Businesses should not rely on paying young people less to survive."
+    }
+  ],
+  "con": [
+    {
+      "title": "Equal work deserves equal pay",
+      "body": "Two workers doing the same job should not be paid differently because of age. Age-based rates send a message that young people's work is worth less, even when their responsibilities are identical.",
+      "counterpoint": "Experience and responsibility can justify different rates."
+    },
+    {
+      "title": "Young people have real costs",
+      "body": "Many young workers contribute to family income, pay rent or save for school. A lower wage can deepen financial stress and make it harder to focus on studies.",
+      "counterpoint": "Most young workers live with parents and have fewer expenses."
+    },
+    {
+      "title": "It can create unfair competition",
+      "body": "Employers may prefer young workers because they are cheaper, displacing older workers or reducing hours for everyone. The result can be a segmented labour market rather than a first step.",
+      "counterpoint": "Youth rates are limited to entry-level jobs and do not affect most positions."
+    }
+  ],
+  "sources": ""
+}

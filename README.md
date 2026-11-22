@@ -1,23 +1,26 @@
 # Debate 辩论素材库
 
-给魁北克 Secondary 5 学生准备的英语议论文（argumentative essay）辩论素材系统：自动抓取两个权威辩论网站的辩题（正反论点）→ 用 DeepSeek 生成三语导读 → 同步到思源笔记 → 发布成静态网站。
+给魁北克学生准备的**法语为主、英语对照**的议论文（texte argumentatif / argumentative essay）素材系统：抓取 ProCon + iDebate 辩题，补充 10 个魁省高频本土话题 → 用 DeepSeek 生成三语导读与法/英范文 → 同步到思源笔记 → 发布成静态网站，并生成一页「魁省考试话题总览」。
 
 ---
 
 ## 一、项目介绍
 
-**目标**：帮学生备考魁省省考议论文写作，积累大量英文正反论点素材，快速理解议题、掌握论证思路、学会套用英文句型。
+**目标**：帮 11 岁 / Sec 3 / Sec 5 / 成人 FLS 四个层次备考魁省议论文写作，用一页总览直接选题，再用详情页积累正反论点、法语范文与可套用句型。
 
-**数据来源（两个）**：
+**数据来源（三类）**：
 
 | 来源 | 说明 | 规模 |
 |---|---|---|
 | Britannica ProCon | 美国社会议题，正反论点各 3~5 条，带引用 | 约 113 个主题 |
 | iDebate Debatabase | 「This House believes…」辩论动议，更学术，每个论点自带反驳 | 15 个分类、数百个辩题 |
+| Quebec 题库（本地补充） | 魁省高频话题：AI、手机、作业、数据隐私、志愿服务、校园体育、远程办公、快时尚、法语地位、青年最低工资 | 10 个主题 |
 
 **核心能力**：
-- 自动抓取两个网站的辩题（背景 + 正方论点 + 反方论点 + 引用来源）
-- 用 DeepSeek 生成三语导读（议题速览 + 正反立场概括 + 英文写作句型）
+- 自动抓取两个网站的辩题，并合并本地补充的魁省高频题
+- 用 DeepSeek 生成三语导读（法语优先）+ 法/英议论文与公开信双范文
+- 新补充题强制校验：不得出现数字、研究引述、趋势断言（反编造红线）
+- `exam_topics.json` 策划表 → 自动生成 `docs/exam-guide.html` 一页选题总览
 - 笔记同时存本地和思源笔记（独立项目区 / Debate）
 - 自动构建成静态网站，发布到 Cloudflare Pages
 
@@ -36,9 +39,12 @@ build_site.py  渲染成静态网站      → docs/（供 Cloudflare 发布）
 | 路径 | 作用 |
 |---|---|
 | `fetch.py` | 第 1 步：抓 ProCon + iDebate 辩题 |
-| `convert.py` | 第 2 步：调 DeepSeek 生成三语导读 |
-| `build_site.py` | 第 3 步：把笔记渲染成静态网站 |
-| `sources.json` | **数据源配置（两个网站）** |
+| `convert.py` | 第 2 步：调 DeepSeek 生成三语导读与法/英范文 |
+| `repair_facts.py` | 定点修复范文里的编造事实（数字、研究引述、趋势断言） |
+| `build_site.py` | 第 3 步：渲染网站 + 自动生成 `exam-guide.html` 一页总览 |
+| `sources.json` | **抓取源配置（ProCon + iDebate）** |
+| `exam_topics.json` | **魁省考试选题策划表**：水平、主题、优先级、8 周主线 |
+| `data/quebec/` | 本地补充的 10 个魁省高频题 JSON（**会提交 git**） |
 | `.env` | 密钥配置（DeepSeek key、思源 token 等，勿提交） |
 | `run_all.bat` | 双击运行：fetch + convert + build + git push |
 | `data/` | 抓到的原始辩题 JSON（可再生成，已 gitignore） |
@@ -84,7 +90,8 @@ pip install markdown      # 建站必需（否则笔记正文变成纯文本）
 cd E:\Projects\debate
 python fetch.py          # 抓辩题（每个来源默认 20 个）
 python convert.py        # 调 DeepSeek 生成三语导读
-python build_site.py     # 重新生成 docs/
+python repair_facts.py   # 可选：修复范文里不可核实的事实表述
+python build_site.py     # 重新生成 docs/（含 exam-guide.html）
 git add 01-Inbox/ docs/
 git commit -m "feat: 更新辩论素材"
 git push origin main
@@ -117,8 +124,12 @@ python fetch.py --limit 30       # 每个源抓 30 个
 
 python convert.py                # 处理 data/ 下所有未处理辩题
 python convert.py <文件.json>     # 只处理单个辩题
+python convert.py --local-only data/quebec/*.json  # 只生成魁省补充题，不同步思源
 
-python build_site.py             # 把 01-Inbox/*.md 渲染成 docs/
+python repair_facts.py            # 修复 01-Inbox/*quebec*.md 的编造事实
+python repair_facts.py <笔记.md>   # 只修指定笔记
+
+python build_site.py             # 把 01-Inbox/*.md 渲染成 docs/ 并生成考试总览页
 ```
 
 ---

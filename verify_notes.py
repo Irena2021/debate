@@ -36,10 +36,15 @@ def split_sections(md):
 
 
 def pair(section_md):
-    """取该段里 精讲之前 的英文块与法文块。"""
+    """取该段里 精讲之前 的英文块与法文块（兼容英在前或法在前）。"""
     body = section_md.split("### ")[0]
     m = re.search(r"\*\*English\*\*\s*(.*?)\s*\*\*Français\*\*\s*(.*)", body, re.S)
-    return (m.group(1).strip(), m.group(2).strip()) if m else ("", "")
+    if m:
+        return m.group(1).strip(), m.group(2).strip()
+    m = re.search(r"\*\*Français\*\*\s*(.*?)\s*\*\*English\*\*\s*(.*)", body, re.S)
+    if m:
+        return m.group(2).strip(), m.group(1).strip()
+    return "", ""
 
 
 def status(t):

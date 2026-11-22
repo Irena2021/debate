@@ -1,0 +1,44 @@
+{
+  "id": "teletravail-norme",
+  "source": "quebec",
+  "title": "Le télétravail doit-il devenir la norme ?",
+  "title_en": "Should telework become the norm?",
+  "category": "Work",
+  "url": "",
+  "intro": "Remote work expanded rapidly during the pandemic and has remained common in many offices. Some see it as a permanent gain in freedom; others worry about isolation, collaboration and unequal conditions. The debate asks whether telework should become the default rather than an exception.",
+  "pro": [
+    {
+      "title": "It improves work-life balance",
+      "body": "Removing commuting gives time back for family, sleep and health. Flexible schedules can help caregivers and people with disabilities stay in the workforce, rather than forcing them to choose between work and personal responsibilities.",
+      "counterpoint": "Work and home blur, and some workers end up available at all hours."
+    },
+    {
+      "title": "It reduces commuting costs and pollution",
+      "body": "Fewer daily trips ease congestion and lower emissions. Employers can also save on office space and reinvest in salaries or equipment, while employees spend less on transport and meals.",
+      "counterpoint": "Remote work can encourage longer commutes and dispersed housing, offsetting some gains."
+    },
+    {
+      "title": "It can increase focus",
+      "body": "Quiet home time suits concentrated tasks, while offices suit collaboration. A hybrid default lets teams choose the right setting for the work instead of applying one model to every task.",
+      "counterpoint": "Home distractions and poor equipment can reduce productivity."
+    }
+  ],
+  "con": [
+    {
+      "title": "It weakens collaboration and training",
+      "body": "Informal conversations, mentoring and quick problem-solving are harder at a distance. New employees may struggle to learn the culture, and isolated workers may miss the support that keeps them engaged.",
+      "counterpoint": "Good management and planned meetings can compensate."
+    },
+    {
+      "title": "It creates unequal conditions",
+      "body": "Not everyone has a quiet room, reliable internet or a supportive household. A default that suits professionals with spare bedrooms may disadvantage younger workers, parents and people in crowded homes.",
+      "counterpoint": "Employers can provide equipment and allow office use."
+    },
+    {
+      "title": "It can empty city centres",
+      "body": "Cafes, public transport and local businesses depend on daily workers. Remote-by-default may concentrate activity in residential areas and weaken the shared spaces that make cities lively.",
+      "counterpoint": "Cities can adapt, and workers gain time and money."
+    }
+  ],
+  "sources": ""
+}

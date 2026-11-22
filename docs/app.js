@@ -6,8 +6,8 @@
     });
   }
   function badge(n) {
-    var id = n.source === 'idebate' ? 'idebate' : 'procon';
-    var label = n.source === 'idebate' ? 'iDebate' : 'ProCon';
+    var id = n.source === 'idebate' ? 'idebate' : (n.source === 'quebec' ? 'quebec' : 'procon');
+    var label = n.source === 'idebate' ? 'iDebate' : (n.source === 'quebec' ? '魁省补充' : 'ProCon');
     return '<span class="badge ' + id + '">' + label + '</span>';
   }
 

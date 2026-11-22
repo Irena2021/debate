@@ -1,0 +1,390 @@
+{
+  "levels": [
+    {
+      "id": "grade5",
+      "label": "11 岁 / 5 年级",
+      "label_fr": "11 ans / 5e année",
+      "task_fr": "Un paragraphe : opinion + 2 raisons + 1 exemple (80–120 mots).",
+      "task_en": "One paragraph: opinion + 2 reasons + 1 example (80–120 words)."
+    },
+    {
+      "id": "sec3",
+      "label": "14 岁 / Sec 3",
+      "label_fr": "14 ans / 3e secondaire",
+      "task_fr": "4 paragraphes : introduction, 2 arguments, conclusion avec concession (250–300 mots).",
+      "task_en": "4 paragraphs: introduction, 2 arguments, conclusion with concession (250–300 words)."
+    },
+    {
+      "id": "sec5",
+      "label": "17 岁 / Sec 5",
+      "label_fr": "17 ans / 5e secondaire",
+      "task_fr": "Texte argumentatif ou lettre ouverte d'environ 500 mots, avec concession et réfutation.",
+      "task_en": "Argumentative essay or open letter, about 500 words, with concession and rebuttal."
+    },
+    {
+      "id": "adult",
+      "label": "成人 / FLS",
+      "label_fr": "Adulte / FLS B1–C1",
+      "task_fr": "Progression B1→C1 : paragraphe d'opinion, puis texte de 300 mots, puis lettre ouverte de 500 mots.",
+      "task_en": "B1→C1 progression: opinion paragraph, then a 300-word text, then a 500-word open letter."
+    }
+  ],
+  "themes": [
+    { "id": "tech", "label": "科技与数字生活", "label_fr": "Technologie et vie numérique" },
+    { "id": "environment", "label": "环境与消费", "label_fr": "Environnement et consommation" },
+    { "id": "education", "label": "教育与校园", "label_fr": "Éducation et vie scolaire" },
+    { "id": "society", "label": "社会与伦理", "label_fr": "Société et éthique" },
+    { "id": "culture", "label": "文化与公共资源", "label_fr": "Culture et ressources publiques" },
+    { "id": "work", "label": "工作与经济", "label_fr": "Travail et économie" },
+    { "id": "quebec", "label": "魁北克本地议题", "label_fr": "Enjeux québécois" }
+  ],
+  "topics": [
+    {
+      "key": "internet",
+      "match": "Internet",
+      "fr": "Internet et le bien-être",
+      "en": "Internet",
+      "levels": ["grade5", "sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "tech",
+      "focus_fr": "Le Web améliore-t-il nos vies ? Attention, information, liens sociaux.",
+      "focus_en": "Does the Internet improve our lives? Attention, information, social ties."
+    },
+    {
+      "key": "tiktok",
+      "match": "TikTok",
+      "fr": "TikTok et les jeunes",
+      "en": "TikTok",
+      "levels": ["grade5", "sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "tech",
+      "focus_fr": "Réseaux sociaux : attention, image de soi, données personnelles.",
+      "focus_en": "Social media: attention, self-image, personal data."
+    },
+    {
+      "key": "internet-access",
+      "match": "This house believes that internet access is a human right",
+      "fr": "L'accès à Internet est-il un droit ?",
+      "en": "Internet access is a human right",
+      "levels": ["sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "tech",
+      "focus_fr": "Fracture numérique : école, emploi, services publics.",
+      "focus_en": "Digital divide: school, work, public services."
+    },
+    {
+      "key": "data-privacy",
+      "match": "Faut-il mieux protéger les données personnelles des jeunes ?",
+      "fr": "Les données personnelles des jeunes",
+      "en": "Young people's data privacy",
+      "levels": ["sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "tech",
+      "focus_fr": "Consentement, traces numériques, pouvoir des plateformes.",
+      "focus_en": "Consent, digital footprints, platform power."
+    },
+    {
+      "key": "ai-school",
+      "match": "Faut-il encadrer l'IA générative à l'école ?",
+      "fr": "L'IA générative à l'école",
+      "en": "Generative AI in schools",
+      "levels": ["sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "tech",
+      "focus_fr": "Apprentissage, triche, esprit critique, avenir du travail.",
+      "focus_en": "Learning, cheating, critical thinking, the future of work."
+    },
+    {
+      "key": "cellphones",
+      "match": "Le cellulaire doit-il être interdit en classe ?",
+      "fr": "Le cellulaire en classe",
+      "en": "Cellphones in classrooms",
+      "levels": ["grade5", "sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "tech",
+      "focus_fr": "Attention, sécurité, autonomie, cyberintimidation.",
+      "focus_en": "Attention, safety, autonomy, cyberbullying."
+    },
+    {
+      "key": "alternative-energy",
+      "match": "Alternative Energy",
+      "fr": "Les énergies alternatives",
+      "en": "Alternative Energy",
+      "levels": ["sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "environment",
+      "focus_fr": "Transition énergétique : coûts, emplois, climat.",
+      "focus_en": "Energy transition: costs, jobs, climate."
+    },
+    {
+      "key": "gmo",
+      "match": "Genetically Modified Organisms (GMO)",
+      "fr": "Les OGM",
+      "en": "Genetically Modified Organisms (GMO)",
+      "levels": ["sec5", "adult"],
+      "priority": "A",
+      "theme": "environment",
+      "focus_fr": "Santé, environnement, sécurité alimentaire, brevets.",
+      "focus_en": "Health, environment, food security, patents."
+    },
+    {
+      "key": "advertising",
+      "match": "This House believes that advertising is harmful",
+      "fr": "La publicité est-elle nuisible ?",
+      "en": "Advertising is harmful",
+      "levels": ["grade5", "sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "environment",
+      "focus_fr": "Manipulation, publicité pour enfants, surconsommation.",
+      "focus_en": "Manipulation, advertising to children, overconsumption."
+    },
+    {
+      "key": "buy-local",
+      "match": "This House would buy locally produced food",
+      "fr": "Faut-il acheter local ?",
+      "en": "Buy locally produced food",
+      "levels": ["grade5", "sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "environment",
+      "focus_fr": "Économie locale, climat, prix, saisonnalité.",
+      "focus_en": "Local economy, climate, price, seasonality."
+    },
+    {
+      "key": "fast-fashion",
+      "match": "Faut-il renoncer à la fast fashion ?",
+      "fr": "La fast fashion",
+      "en": "Fast fashion",
+      "levels": ["sec3", "sec5", "adult"],
+      "priority": "A",
+      "theme": "environment",
+      "focus_fr": "Climat, conditions de travail, surconsommation.",
+      "focus_en": "Climate, labour conditions, overconsumption."
+    },
+    {
+      "key": "animal-dissection",
+      "match": "Animal Dissection",
+      "fr": "La dissection animale à l'école",
+      "en": "Animal Dissection",
+      "levels": ["grade5", "sec3", "sec5"],
+      "priority": "B",
+      "theme": "education",
+      "focus_fr": "Éthique animale, alternatives numériques, apprentissage.",
+      "focus_en": "Animal ethics, digital alternatives, learning."
+    },
+    {
+      "key": "homework",
+      "match": "Faut-il limiter les devoirs à la maison ?",
+      "fr": "Les devoirs à la maison",
+      "en": "Homework limits",
+      "levels": ["grade5", "sec3"],
+      "priority": "B",
+      "theme": "education",
+      "focus_fr": "Équité, bien-être, autonomie, vie familiale.",
+      "focus_en": "Equity, wellbeing, autonomy, family life."
+    },
+    {
+      "key": "school-sport",
+      "match": "Le sport devrait-il être obligatoire à l'école ?",
+      "fr": "Le sport obligatoire à l'école",
+      "en": "Compulsory school sport",
+      "levels": ["grade5", "sec3"],
+      "priority": "B",
+      "theme": "education",
+      "focus_fr": "Santé, compétition, ressources, plaisir du mouvement.",
+      "focus_en": "Health, competition, resources, enjoyment of movement."
+    },
+    {
+      "key": "volunteering",
+      "match": "Le bénévolat devrait-il être obligatoire à l'école ?",
+      "fr": "Le bénévolat obligatoire",
+      "en": "Mandatory volunteering",
+      "levels": ["sec3", "sec5", "adult"],
+      "priority": "B",
+      "theme": "education",
+      "focus_fr": "Citoyenneté, temps, exploitation, engagement véritable.",
+      "focus_en": "Citizenship, time, exploitation, genuine engagement."
+    },
+    {
+      "key": "school-voucher",
+      "match": "This House would fund education using a voucher scheme",
+      "fr": "Les bons scolaires",
+      "en": "Fund education using a voucher scheme",
+      "levels": ["sec5", "adult"],
+      "priority": "B",
+      "theme": "education",
+      "focus_fr": "Choix de l'école, égalité, financement public.",
+      "focus_en": "School choice, equality, public funding."
+    },
+    {
+      "key": "olympics",
+      "match": "Olympics",
+      "fr": "Les Jeux olympiques",
+      "en": "Olympics",
+      "levels": ["grade5", "sec3", "sec5"],
+      "priority": "B",
+      "theme": "society",
+      "focus_fr": "Coûts, héritage, sport, image de la ville.",
+      "focus_en": "Costs, legacy, sport, city image."
+    },
+    {
+      "key": "child-performers",
+      "match": "This House would ban child performers",
+      "fr": "Les enfants artistes",
+      "en": "Ban child performers",
+      "levels": ["sec3", "sec5", "adult"],
+      "priority": "B",
+      "theme": "society",
+      "focus_fr": "Protection de l'enfance, école, liberté artistique.",
+      "focus_en": "Child protection, schooling, artistic freedom."
+    },
+    {
+      "key": "beauty-contests",
+      "match": "This House would ban beauty contests",
+      "fr": "Les concours de beauté",
+      "en": "Ban beauty contests",
+      "levels": ["sec3", "sec5", "adult"],
+      "priority": "B",
+      "theme": "society",
+      "focus_fr": "Image corporelle, liberté, stéréotypes de genre.",
+      "focus_en": "Body image, freedom, gender stereotypes."
+    },
+    {
+      "key": "private-lives",
+      "match": "This House believes the private lives of public figures should be open to press scrutiny.",
+      "fr": "La vie privée des personnalités publiques",
+      "en": "Private lives of public figures",
+      "levels": ["sec5", "adult"],
+      "priority": "B",
+      "theme": "society",
+      "focus_fr": "Liberté de la presse, vie privée, responsabilité.",
+      "focus_en": "Press freedom, privacy, accountability."
+    },
+    {
+      "key": "internet-democracy",
+      "match": "This house believes the internet encourages democracy",
+      "fr": "Internet renforce-t-il la démocratie ?",
+      "en": "Internet encourages democracy",
+      "levels": ["sec5", "adult"],
+      "priority": "B",
+      "theme": "society",
+      "focus_fr": "Participation, désinformation, polarisation.",
+      "focus_en": "Participation, disinformation, polarisation."
+    },
+    {
+      "key": "museums-free",
+      "match": "This House would make all museums free of charge",
+      "fr": "La gratuité des musées",
+      "en": "Make all museums free of charge",
+      "levels": ["grade5", "sec3", "sec5", "adult"],
+      "priority": "B",
+      "theme": "culture",
+      "focus_fr": "Accès, financement, tourisme, patrimoine.",
+      "focus_en": "Access, funding, tourism, heritage."
+    },
+    {
+      "key": "copyright",
+      "match": "This House would cut the length of copyright protection",
+      "fr": "La durée du droit d'auteur",
+      "en": "Cut the length of copyright protection",
+      "levels": ["sec5", "adult"],
+      "priority": "B",
+      "theme": "culture",
+      "focus_fr": "Création, accès à la culture, revenus des artistes.",
+      "focus_en": "Creation, access to culture, artists' income."
+    },
+    {
+      "key": "cultural-property",
+      "match": "This House would return cultural property residing in museums to its place of origin",
+      "fr": "La restitution des biens culturels",
+      "en": "Return cultural property to its place of origin",
+      "levels": ["sec5", "adult"],
+      "priority": "B",
+      "theme": "culture",
+      "focus_fr": "Colonisation, patrimoine, musées, identité.",
+      "focus_en": "Colonisation, heritage, museums, identity."
+    },
+    {
+      "key": "aboriginal-culture",
+      "match": "This House would protect aboriginal culture",
+      "fr": "La protection des cultures autochtones",
+      "en": "Protect aboriginal culture",
+      "levels": ["sec5", "adult"],
+      "priority": "B",
+      "theme": "quebec",
+      "focus_fr": "Réconciliation, langues, droits collectifs.",
+      "focus_en": "Reconciliation, languages, collective rights."
+    },
+    {
+      "key": "french",
+      "match": "Le Québec doit-il renforcer la protection du français ?",
+      "fr": "La protection du français au Québec",
+      "en": "Protection of French in Quebec",
+      "levels": ["sec5", "adult"],
+      "priority": "B",
+      "theme": "quebec",
+      "focus_fr": "Identité, droits linguistiques, intégration.",
+      "focus_en": "Identity, language rights, integration."
+    },
+    {
+      "key": "telework",
+      "match": "Le télétravail doit-il devenir la norme ?",
+      "fr": "Le télétravail comme norme",
+      "en": "Telework as the norm",
+      "levels": ["sec5", "adult"],
+      "priority": "A",
+      "theme": "work",
+      "focus_fr": "Équilibre, isolement, inégalités, villes.",
+      "focus_en": "Balance, isolation, inequality, cities."
+    },
+    {
+      "key": "youth-wage",
+      "match": "Faut-il augmenter le salaire minimum des jeunes ?",
+      "fr": "Le salaire minimum des jeunes",
+      "en": "Youth minimum wage",
+      "levels": ["sec5", "adult"],
+      "priority": "B",
+      "theme": "work",
+      "focus_fr": "Égalité, emploi, coûts des entreprises.",
+      "focus_en": "Equality, employment, business costs."
+    },
+    {
+      "key": "salary-cap",
+      "match": "This house would introduce mandatory salary capping",
+      "fr": "Le plafonnement des salaires",
+      "en": "Mandatory salary capping",
+      "levels": ["sec5", "adult"],
+      "priority": "C",
+      "theme": "work",
+      "focus_fr": "Équité, innovation, liberté contractuelle.",
+      "focus_en": "Equity, innovation, freedom of contract."
+    },
+    {
+      "key": "maid",
+      "match": "MAID: Medical Aid in Dying",
+      "fr": "L'aide médicale à mourir",
+      "en": "MAID: Medical Aid in Dying",
+      "levels": ["sec5", "adult"],
+      "priority": "C",
+      "theme": "society",
+      "focus_fr": "Autonomie, dignité, protection des personnes vulnérables.",
+      "focus_en": "Autonomy, dignity, protection of vulnerable people."
+    },
+    {
+      "key": "affirmative-action",
+      "match": "This House believes in the use of affirmative action",
+      "fr": "La discrimination positive",
+      "en": "Affirmative action",
+      "levels": ["sec5", "adult"],
+      "priority": "C",
+      "theme": "society",
+      "focus_fr": "Égalité des chances, mérite, effets pervers.",
+      "focus_en": "Equal opportunity, merit, unintended effects."
+    }
+  ],
+  "weeks": {
+    "grade5": ["animal-dissection", "cellphones", "museums-free", "buy-local", "olympics", "advertising", "homework", "school-sport"],
+    "sec3": ["tiktok", "internet-access", "beauty-contests", "child-performers", "animal-dissection", "advertising", "homework", "fast-fashion"],
+    "sec5": ["internet-access", "data-privacy", "ai-school", "alternative-energy", "advertising", "museums-free", "volunteering", "telework"],
+    "adult": ["museums-free", "advertising", "buy-local", "gmo", "ai-school", "telework", "cultural-property", "maid"]
+  }
+}
