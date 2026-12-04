@@ -217,6 +217,57 @@ Cela peut créer une concurrence déloyale
 Les employeurs peuvent préférer les jeunes travailleurs parce qu'ils coûtent moins cher, ce qui évince les travailleurs plus âgés ou réduit les heures de tout le monde. Le résultat peut être un marché du travail segmenté plutôt qu'un premier pas dans la vie professionnelle.
 
 Thèse adverse : les taux pour les jeunes sont limités aux emplois d'entrée et ne concernent pas la plupart des postes.
+<!-- LEVEL_ESSAYS_START -->
+
+## ✍️ 范文 · 议论文 Model Essay (A1–A2 · 11 岁)
+**Français**
+
+Je pense qu'il ne faut pas augmenter le salaire minimum des jeunes. D'abord, un salaire plus bas aide les jeunes sans expérience à trouver un premier emploi. En effet, quand le salaire demandé est moins élevé, le patron peut prendre le temps de former un débutant. Ensuite, les petits commerces peuvent garder leurs employés et donner une chance aux débutants. Par exemple, dans un café, le patron hésite à embaucher un jeune s'il doit payer très cher. Il préfère alors ne pas créer de poste. Donc, un salaire minimum plus bas pour les jeunes est une bonne idée.
+
+**English**
+
+I think the minimum wage for young people should not be increased. First, a lower wage helps young people without experience find a first job. Indeed, when the wage asked for is lower, the owner can take the time to train a beginner. Then, small shops can keep their employees and give beginners a chance. For example, in a café, the owner hesitates to hire a young person if he has to pay a lot. So he prefers not to create a position. Therefore, a lower minimum wage for young people is a good idea.
+
+### 写作提示（中文）
+
+- 开头用 "Je pense que..." 直接表明立场，句型简单清晰。
+- 两个理由分别用 d'abord 和 ensuite 引出，每个理由写一句话即可，避免复杂从句。
+- 例子用 "Par exemple, dans un café..." 引入日常场景，最后用 Donc 总结观点。
+- 全文保持现在时，词汇控制在 A1–A2 范围，不引用数据或研究。
+## ✍️ 范文 · 议论文 Model Essay (B1 · Sec 3)
+**Français**
+
+Faut-il augmenter le salaire minimum des jeunes ?
+
+Dans beaucoup de cafés et de magasins, on voit des jeunes qui travaillent le soir après l'école. Ils font souvent le même travail que les adultes, mais ils gagnent moins. Faut-il augmenter le salaire minimum des jeunes ? Pour ma part, je pense que oui, car un travail égal mérite un salaire égal.
+
+D'abord, payer moins un jeune pour les mêmes tâches est injuste. Prenons l'exemple d'un serveur de dix-sept ans et d'un serveur adulte dans le même restaurant : ils accueillent les clients, portent les plateaux et rangent la salle de la même façon. Si le jeune reçoit moins d'argent pour ce travail identique, on donne l'impression que son effort vaut moins. Or, son loyer ou ses besoins d'étudiant ne sont pas plus petits que ceux de son collègue. Cette différence de traitement peut aussi créer des tensions dans l'équipe, car personne n'aime se sentir moins considéré pour un effort comparable.
+
+Ensuite, un salaire plus juste motive les jeunes et les rend plus responsables. Quand un lycéen voit que son travail est reconnu à sa vraie valeur, il arrive à l'heure, il apprend plus vite et il reste plus longtemps dans l'entreprise. Dans un petit commerce, un employé motivé rend un meilleur service aux clients, et le patron y gagne aussi. Un jeune qui se sent respecté accepte plus facilement les remarques et progresse dans ses tâches.
+
+Certes, certains disent qu'un salaire plus bas aide les petits patrons à embaucher des jeunes sans expérience. Mais on peut former un débutant tout en le payant correctement. En conclusion, je suis convaincu qu'il faut augmenter le salaire minimum des jeunes, car le respect du travail commence par un salaire juste.
+
+**English**
+
+Should the minimum wage for young people be increased?
+
+In many cafés and shops, we see young people working in the evening after school. They often do the same work as adults, but they earn less. Should the minimum wage for young people be increased? For my part, I think it should, because equal work deserves equal pay.
+
+First, paying a young person less for the same tasks is unfair. Take the example of a seventeen-year-old waiter and an adult waiter in the same restaurant: they welcome customers, carry trays and tidy the room in the same way. If the young person receives less money for this identical work, it gives the impression that their effort is worth less. Yet their rent or their needs as a student are no smaller than their colleague's. This difference in treatment can also create tensions within the team, because nobody likes to feel less valued for a comparable effort.
+
+Next, a fairer wage motivates young people and makes them more responsible. When a high-school student sees that their work is recognised at its true value, they arrive on time, learn faster and stay longer in the company. In a small shop, a motivated employee provides better service to customers, and the owner benefits too. A young person who feels respected accepts remarks more easily and makes progress in their tasks.
+
+Admittedly, some say that a lower wage helps small employers hire young people without experience. But a beginner can be trained while still being paid properly. In conclusion, I am convinced that the minimum wage for young people should be increased, because respect for work begins with fair pay.
+
+### 写作提示（中文）
+
+- 引言可以用“身边常见现象”开头（如咖啡馆、商店里的年轻打工者），自然引出辩题，再用一句话亮明立场。
+- 两个主体段各用一个日常例子支撑：第一段可举“同店同工不同酬”的对比；第二段可举“工资公平带来积极性与责任感”的例子。
+- 结论先让步（承认对方关于小企业招人的担忧），用 certes… mais 转折，再重申自己的立场；注意不要出现数字、百分比或研究引用。
+- 连接词按 d'abord / ensuite / certes… mais / en conclusion 的顺序使用，保持 B1 水平的清楚短句。
+
+<!-- LEVEL_ESSAYS_END -->
+
 ## ✍️ 范文 · 议论文 Model Essay (C1)
 
 **Français**

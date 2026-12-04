@@ -217,6 +217,59 @@ Les ressources sont inégales
 Les écoles manquent d'installations, de matériel et d'enseignants spécialisés, si bien que la qualité des programmes obligatoires varie fortement. Les élèves des écoles sous-financées reçoivent peut-être la version la moins intéressante et la moins sûre du sport.
 
 Contre-argument : la solution est l'investissement, pas l'abandon de l'obligation.
+<!-- LEVEL_ESSAYS_START -->
+
+## ✍️ 范文 · 议论文 Model Essay (A1–A2 · 11 岁)
+
+**Français**
+
+Je pense que le sport devrait être obligatoire à l'école. D'abord, le sport est bon pour la santé : les élèves bougent et ils sont moins fatigués en classe. Ensuite, le sport aide à apprendre des choses importantes, comme le respect et le travail en groupe. Par exemple, dans mon école, nous jouons au basket ensemble, et les élèves timides parlent plus avec les autres. Donc, le sport obligatoire est une bonne idée, car tous les élèves peuvent bouger et apprendre ensemble.
+
+**English**
+
+I think sport should be compulsory at school. First, sport is good for health: students move and they are less tired in class. Then, sport helps to learn important things, like respect and working in a group. For example, in my school, we play basketball together, and shy students talk more with others. So, compulsory sport is a good idea, because all students can move and learn together.
+
+### 写作提示（中文）
+
+- 先写一句明确观点，再用 d'abord 和 ensuite 各写一个理由，每个理由用简单句。
+- 例子用 par exemple 引出，写学校里一起运动、学生更愿意交流的场景，不要写具体数据。
+- 结尾用 donc 总结观点；全文控制在约 80–120 词，避免长句和复杂时态。
+- 不要写数字、百分比、研究或调查，也不要写“越来越……”这类趋势判断。
+
+## ✍️ 范文 · 议论文 Model Essay (B1 · Sec 3)
+**Français**
+
+Le sport devrait-il être obligatoire à l'école ?
+
+Dans beaucoup d'écoles, les élèves passent leurs journées assis en classe, puis rentrent chez eux pour faire leurs devoirs. Le sport reste souvent un choix personnel, et beaucoup l'abandonnent vite, faute de temps ou d'habitude. Pourtant, bouger régulièrement fait partie d'une vie équilibrée. À mon avis, le sport devrait être obligatoire à l'école.
+
+D'abord, le sport obligatoire protège la santé de tous les élèves. Quand le sport est facultatif, seuls les élèves déjà sportifs continuent, tandis que les autres restent immobiles. Par exemple, dans ma classe, certains élèves ne bougent presque jamais de la semaine ; une séance obligatoire leur donnerait au moins un moment d'activité régulier. Ils apprendraient aussi à mieux connaître leur corps et à prendre de bonnes habitudes qu'ils garderaient peut-être en grandissant.
+
+Ensuite, une obligation commune donne à chacun la chance de découvrir une activité. Les élèves timides ou peu confiants n'osent pas s'inscrire seuls à un club. Si le sport fait partie de l'emploi du temps, ils essaient différents sports avec leurs camarades, sans se sentir jugés. Un élève qui pense ne pas aimer le sport peut ainsi trouver une activité qui lui plaît, comme la natation ou le badminton, et gagner confiance en lui au fil des séances.
+
+Certes, certains élèves n'aiment pas le sport et peuvent se sentir mal à l'aise, surtout dans les activités de compétition. Mais l'école peut proposer des activités variées et non compétitives, où chacun progresse à son rythme. En conclusion, le sport obligatoire me semble utile : il aide les élèves à bouger et à découvrir des activités, à condition que l'école reste attentive au plaisir de chacun.
+
+**English**
+
+Should sport be compulsory at school?
+
+In many schools, students spend their days sitting in class, then go home to do their homework. Sport often remains a personal choice, and many give it up quickly, for lack of time or habit. Yet moving regularly is part of a balanced life. In my opinion, sport should be compulsory at school.
+
+First, compulsory sport protects the health of all students. When sport is optional, only students who are already sporty continue, while the others stay still. For example, in my class, some students hardly move at all during the week; a compulsory session would give them at least one regular moment of activity. They would also learn to know their bodies better and to build good habits that they might keep as they grow up.
+
+Next, a shared requirement gives everyone a chance to discover an activity. Shy or less confident students do not dare to sign up for a club on their own. If sport is part of the timetable, they try different sports with their classmates, without feeling judged. A student who thinks they do not like sport can thus find an activity they enjoy, such as swimming or badminton, and gain confidence over the sessions.
+
+Admittedly, some students do not like sport and may feel uncomfortable, especially in competitive activities. But schools can offer varied, non-competitive activities, where everyone progresses at their own pace. In conclusion, compulsory sport seems useful to me: it helps students move and discover activities, provided that the school remains attentive to everyone's enjoyment.
+
+### 写作提示（中文）
+
+- 引言用一个日常现象（学生久坐、运动变成个人选择）自然引出辩题，最后一句明确立场，不要展开论证。
+- 两个主体段各用 d'abord / ensuite 开头，先讲道理再举一个身边的小例子（同班同学、课程表、社团报名），例子要具体但不要编造数据或研究。
+- 结论先用 certes… mais 承认反方合理之处（有人不喜欢竞争性运动），再提出一个简单条件（学校提供多样化、非竞争性活动），最后用 en conclusion 重申立场。
+- 全文避免数字、百分比和“de plus en plus”这类趋势断言；用 B1 常见词汇和短句，连接词清楚即可。
+
+<!-- LEVEL_ESSAYS_END -->
+
 ## ✍️ 范文 · 议论文 Model Essay (C1)
 
 **Français**

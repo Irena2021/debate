@@ -193,6 +193,52 @@ Language rules can affect minorities, immigrants and Indigenous communities in u
 **Français**
 
 Les droits et l'inclusion comptent. Les règles linguistiques peuvent affecter de manière imprévue les minorités, les immigrants et les communautés autochtones. Une approche équilibrée devrait protéger le français sans traiter les autres langues comme des menaces. Contre-argument : protéger une langue minoritaire est en soi une question de droits.
+<!-- LEVEL_ESSAYS_START -->
+
+## ✍️ 范文 · 议论文 Model Essay (A1–A2 · 11 岁)
+**Français**
+
+Je pense que le Québec doit renforcer la protection du français. D'abord, le français est la langue de la culture et de l'identité québécoise. Quand on parle français, on comprend mieux l'histoire et les traditions du Québec. Ensuite, une langue commune aide les nouveaux arrivants à s'intégrer dans la société. Elle permet de parler avec les voisins, les professeurs et les amis. Par exemple, dans ma classe, un nouvel élève apprend le français et il se fait des amis plus facilement. Il joue avec nous et il est content. Donc, protéger le français est important pour tous.
+
+**English**
+
+I think Quebec should strengthen the protection of French. First, French is the language of Quebec culture and identity. When we speak French, we understand the history and traditions of Quebec better. Then, a common language helps newcomers integrate into society. It allows them to talk with neighbours, teachers and friends. For example, in my class, a new student is learning French and makes friends more easily. He plays with us and he is happy. So, protecting French is important for everyone.
+
+### 写作提示（中文）
+
+- 开头用 "Je pense que..." 直接表明观点，符合小学生写作水平。
+- 两个理由分别用 D'abord 和 Ensuite 引出，例子用 Par exemple，结论用 Donc，结构清晰。
+- 例子可以写身边的事（如班上新同学），用现在时和简单句，避免复杂从句。
+- 注意不要出现数字、百分比或"de plus en plus"等趋势断言，也不要编造研究数据。
+## ✍️ 范文 · 议论文 Model Essay (B1 · Sec 3)
+**Français**
+
+Chaque jour, dans les rues de Montréal, on entend le français, mais aussi l'anglais et d'autres langues. Cette réalité amène une question simple : le Québec doit-il renforcer la protection du français ? À mon avis, oui, il faut des mesures plus solides pour que notre langue commune garde sa place dans la vie quotidienne.
+
+D'abord, le français est une langue minoritaire en Amérique du Nord. Sans règles claires, il peut perdre du terrain dans le travail et les services. Par exemple, dans certains commerces, un client qui parle français reçoit parfois une réponse en anglais. Si on ne protège pas la langue, ces petites situations deviennent normales et le français recule peu à peu. Les gens finissent par changer de langue sans même y penser, et l'habitude s'installe.
+
+Ensuite, une langue commune aide tout le monde à s'intégrer. Quand les nouveaux arrivants savent que le français est la langue de l'école, du travail et des services publics, ils ont des repères clairs. Dans mon quartier, une famille immigrée a appris le français grâce aux cours publics et participe maintenant aux activités du centre communautaire. Une protection renforcée donne donc à chacun les moyens de prendre part à la vie publique et de se sentir chez lui.
+
+Certes, on peut penser que les lois ne suffisent pas et que la persuasion est plus douce. Mais sans appui clair, les bonnes intentions restent fragiles. En conclusion, je crois que le Québec doit renforcer la protection du français, car cette langue porte notre identité et permet une société plus unie.
+
+**English**
+
+Every day, in the streets of Montreal, we hear French, but also English and other languages. This reality raises a simple question: should Quebec strengthen the protection of French? In my opinion, yes, stronger measures are needed so that our shared language keeps its place in daily life.
+
+First, French is a minority language in North America. Without clear rules, it can lose ground in work and services. For example, in some shops, a customer who speaks French sometimes gets an answer in English. If we do not protect the language, these small situations become normal and French gradually retreats. People end up switching languages without even thinking about it, and the habit takes hold.
+
+Next, a shared language helps everyone integrate. When newcomers know that French is the language of school, work and public services, they have clear reference points. In my neighbourhood, an immigrant family learned French through public courses and now takes part in community centre activities. Stronger protection therefore gives everyone the means to take part in public life and to feel at home.
+
+Admittedly, one might think that laws are not enough and that persuasion is gentler. But without clear support, good intentions remain fragile. In conclusion, I believe Quebec must strengthen the protection of French, because this language carries our identity and allows for a more united society.
+
+### 写作提示（中文）
+
+- 引言可用“街头听到多种语言”这类日常场景切入，自然引出辩题，再用一句明确表态（如“À mon avis, oui…”）。
+- 两个主体段各用一个生活化例子支撑论点（如商店服务语言、社区中心活动），避免引用研究或数据；连接词按 d'abord / ensuite / certes… mais / en conclusion 推进。
+- 结论先让步（承认法律不是万能、说服教育也重要），再用“Mais…”转折重申立场，注意全文控制在 250–300 词、B1 句式简洁清晰。
+
+<!-- LEVEL_ESSAYS_END -->
+
 ## ✍️ 范文 · 议论文 Model Essay (C1)
 
 **Français**

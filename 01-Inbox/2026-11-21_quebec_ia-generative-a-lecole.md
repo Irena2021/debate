@@ -205,6 +205,58 @@ Les outils peuvent collecter les données des élèves, reproduire des stéréot
 
 Contre-argument : ces risques peuvent être gérés grâce à des règles d'achat, à la protection des données et à l'éducation numérique.
 
+<!-- LEVEL_ESSAYS_START -->
+
+## ✍️ 范文 · 议论文 Model Essay (A1–A2 · 11 岁)
+**Français**
+
+Je pense qu'il faut encadrer l'IA générative à l'école. D'abord, les élèves ne savent pas toujours ce qui est permis en classe. Ils peuvent hésiter ou faire une erreur sans le vouloir. Un cadre clair les aide donc à travailler sans tricher. Ensuite, l'école peut apprendre aux élèves à vérifier les informations. Elle peut aussi leur montrer comment poser de bonnes questions à l'IA. Par exemple, un élève utilise l'IA pour comprendre un exercice difficile. Ensuite, il explique la réponse avec ses propres mots devant la classe. Ainsi, l'IA devient un outil utile et non un raccourci caché.
+
+**English**
+
+I think generative AI should be regulated at school. First, students do not always know what is allowed in class. They may hesitate or make a mistake without meaning to. A clear framework therefore helps them work without cheating. Next, the school can teach students to check information. It can also show them how to ask good questions to AI. For example, a student uses AI to understand a difficult exercise. Then he explains the answer in his own words in front of the class. In this way, AI becomes a useful tool and not a hidden shortcut.
+
+### 写作提示（中文）
+
+- 开头用 "Je pense qu'il faut..." 直接表明观点，简单清晰。
+- 两个理由用 "D'abord... Ensuite..." 引出，每个理由用一句话说清，避免复杂从句。
+- 例子用 "Par exemple..." 引入，写一个学生用 AI 理解难题再用自己的话解释的场景，具体但不编造事实。
+- 结尾用 "Ainsi / donc" 收束，把观点和例子连起来，词汇控制在 A1–A2 范围。
+## ✍️ 范文 · 议论文 Model Essay (B1 · Sec 3)
+**Français**
+
+Faut-il encadrer l'IA générative à l'école ?
+
+Aujourd'hui, beaucoup d'élèves utilisent l'IA générative pour faire leurs devoirs, parfois sans le dire à personne. Certains s'en servent pour comprendre une leçon, d'autres pour rédiger un texte à leur place. Cette situation pose une vraie question : faut-il encadrer l'IA générative à l'école ? À mon avis, l'école doit fixer des règles claires, car un cadre protège à la fois les élèves et les enseignants.
+
+D'abord, un cadre permet aux élèves de savoir ce qui est autorisé. Sans règle commune, chacun fait un peu ce qu'il veut : certains cachent leur usage, d'autres se sentent injustement accusés. Par exemple, si un professeur demande de déclarer quand on a utilisé l'IA pour préparer un exposé, l'élève sait où il en est, et la note reste juste pour tout le monde. Une règle connue de tous évite aussi les malentendus entre camarades, car personne ne peut soupçonner son voisin de tricher sans raison.
+
+Ensuite, encadrer l'IA, c'est aussi apprendre à s'en servir correctement. L'école peut montrer comment vérifier une information, citer une source ou reformuler une réponse avec ses propres mots. Un élève qui reçoit une explication claire sur un point difficile peut progresser, à condition qu'il compare cette réponse avec son cours et qu'il pose des questions à son professeur. Ainsi, l'IA devient un outil de travail et non un moyen de contourner l'effort.
+
+Certes, certains pensent qu'il suffit d'interdire l'IA pour éviter la triche. Mais une interdiction totale ne prépare pas les élèves au monde qui les attend, et elle les pousse souvent à cacher leurs pratiques. En conclusion, je pense que l'école doit encadrer l'IA générative avec des règles simples et transparentes, plutôt que de la laisser libre ou de la bannir.
+
+**English**
+
+Should schools set rules for generative AI?
+
+Today, many students use generative AI to do their homework, sometimes without telling anyone. Some use it to understand a lesson, others to write a text in their place. This situation raises a real question: should schools set rules for generative AI? In my view, schools must establish clear rules, because a framework protects both students and teachers.
+
+First, a framework lets students know what is allowed. Without common rules, everyone does more or less what they want: some hide their use, others feel unfairly accused. For example, if a teacher asks students to declare when they have used AI to prepare a presentation, the student knows where they stand, and grading remains fair for everyone. A rule known to all also avoids misunderstandings between classmates, because no one can suspect their neighbor of cheating without reason.
+
+Next, setting rules for AI also means learning to use it properly. Schools can show how to verify information, cite a source, or rephrase an answer in one's own words. A student who receives a clear explanation of a difficult point can make progress, provided they compare that answer with their lesson and ask their teacher questions. In this way, AI becomes a work tool and not a way of avoiding effort.
+
+Admittedly, some people think that simply banning AI is enough to prevent cheating. But a total ban does not prepare students for the world ahead, and it often pushes them to hide their practices. In conclusion, I believe schools should regulate generative AI with simple, transparent rules, rather than leaving it unrestricted or banning it.
+
+### 写作提示（中文）
+
+- 引言用一个日常现象（学生用 AI 做作业）引出辩题，最后一句明确立场：学校应立规矩。
+- 两个主体段各用一个论点加一个日常例子：第一段讲“规则让学生知道什么可以做”，第二段讲“规则教学生正确使用 AI”。
+- 结论先让步（有人主张直接禁止），再用 certes… mais 转折，最后用 en conclusion 重申立场。
+- 注意全文避免数字、百分比和研究引用，也不要使用“de plus en plus”这类趋势断言。
+- 连接词按要求使用：d'abord / ensuite / certes… mais / en conclusion。
+
+<!-- LEVEL_ESSAYS_END -->
+
 ## ✍️ 范文 · 议论文 Model Essay (C1)
 
 **Français**

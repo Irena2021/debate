@@ -40,10 +40,11 @@ build_site.py  渲染成静态网站      → docs/（供 Cloudflare 发布）
 |---|---|
 | `fetch.py` | 第 1 步：抓 ProCon + iDebate 辩题 |
 | `convert.py` | 第 2 步：调 DeepSeek 生成三语导读与法/英范文 |
+| `add_level_essays.py` | 给 10 个魁省话题补 11 岁 / Sec 3 简化版议论文范文 |
 | `repair_facts.py` | 定点修复范文里的编造事实（数字、研究引述、趋势断言） |
 | `build_site.py` | 第 3 步：渲染网站 + 自动生成 `exam-guide.html` 一页总览 |
 | `sources.json` | **抓取源配置（ProCon + iDebate）** |
-| `exam_topics.json` | **魁省考试选题策划表**：水平、主题、优先级、8 周主线 |
+| `exam_topics.json` | **魁省考试选题策划表**：水平、主题、优先级、10 周主线 |
 | `data/quebec/` | 本地补充的 10 个魁省高频题 JSON（**会提交 git**） |
 | `.env` | 密钥配置（DeepSeek key、思源 token 等，勿提交） |
 | `run_all.bat` | 双击运行：fetch + convert + build + git push |
@@ -126,6 +127,8 @@ python convert.py                # 处理 data/ 下所有未处理辩题
 python convert.py <文件.json>     # 只处理单个辩题
 python convert.py --local-only data/quebec/*.json  # 只生成魁省补充题，不同步思源
 
+python add_level_essays.py        # 给魁省话题补 11 岁 / Sec 3 简化版范文
+python add_level_essays.py --fix-short  # 只把字数不足的简化版扩写到达标
 python repair_facts.py            # 修复 01-Inbox/*quebec*.md 的编造事实
 python repair_facts.py <笔记.md>   # 只修指定笔记
 

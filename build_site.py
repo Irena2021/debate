@@ -574,6 +574,8 @@ def build_exam_guide(notes):
             f'页面上以「待生成」标注；生成后重新运行 build_site.py 即可变为链接。</p>'
         )
 
+    n_weeks = max((len(v) for v in cur.get("weeks", {}).values()), default=0)
+
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -590,16 +592,16 @@ def build_exam_guide(notes):
 </div></header>
 <main class="wrap">
   <h1 class="page-title">魁省考试话题总览</h1>
-  <p class="guide-intro">只收录魁省省考最可能出现的主题，按「水平 + 主题」排好。先看下面的 8 周主线，
+  <p class="guide-intro">只收录魁省省考最可能出现的主题，按「水平 + 主题」排好。先看下面的 {n_weeks} 周主线，
   需要正反论点、三语导读和法/英范文时，点题目进入对应的 debate 详情页。页面默认以法语为主，英语对照。</p>
   <div class="legend">
     <span><span class="prio prio-A">A</span> 优先写</span>
     <span><span class="prio prio-B">B</span> 第二轮</span>
     <span><span class="prio prio-C">C</span> 17 岁 / 成人选做</span>
-    <span>· 每个水平 8 周，每周一题</span>
+    <span>· 每个水平 {n_weeks} 周，每周一题</span>
   </div>
   {missing_note}
-  <h2>按水平：8 周主线</h2>
+  <h2>按水平：{n_weeks} 周主线</h2>
   <div class="level-grid">{''.join(level_cards)}</div>
   <h2>全部话题（按主题）</h2>
   {''.join(theme_blocks)}

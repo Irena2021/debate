@@ -217,6 +217,57 @@ Cela peut exploiter les jeunes comme une main-d'œuvre gratuite
 Les organisations peuvent finir par compter sur des élèves non rémunérés au lieu de financer des employés. La frontière entre service et travail à bas coût peut devenir floue, surtout quand la tâche est essentielle plutôt qu'éducative.
 
 Thèse adverse : un service correctement encadré transmet des compétences et ne remplace pas un travail rémunéré.
+<!-- LEVEL_ESSAYS_START -->
+
+## ✍️ 范文 · 议论文 Model Essay (A1–A2 · 11 岁)
+**Français**
+
+Je pense que le bénévolat devrait être obligatoire à l'école. D'abord, tous les élèves peuvent découvrir la communauté et aider les autres. Ils voient des personnes différentes et ils apprennent à être gentils avec tout le monde. Ensuite, le bénévolat apprend à organiser son temps et à parler avec des personnes différentes. Par exemple, un élève peut aider dans une maison de quartier et il apprend à être patient et poli. Il peut aussi aider les petits enfants ou les personnes âgées. Donc, le bénévolat obligatoire est une bonne idée pour tous les élèves.
+
+**English**
+
+I think volunteering should be mandatory at school. First, all students can discover the community and help others. They see different people and they learn to be kind to everyone. Then, volunteering teaches you to organise your time and to talk with different people. For example, a student can help in a community centre and he learns to be patient and polite. He can also help small children or elderly people. So, mandatory volunteering is a good idea for all students.
+
+### 写作提示（中文）
+
+- 先写一句明确观点，用“Je pense que…”开头，直接表明支持或反对。
+- 正文用 d'abord / ensuite 各带一个理由，每个理由一句话即可，避免长句。
+- 用 par exemple 引出一个具体的小例子，最后用 donc 收尾总结，全文控制在 80–120 词。
+- 不要写数字、百分比或“de plus en plus”这类趋势说法，也不要编造研究或调查。
+## ✍️ 范文 · 议论文 Model Essay (B1 · Sec 3)
+
+**Français**
+
+Le bénévolat devrait-il être obligatoire à l'école ?
+
+Dans beaucoup d'écoles, les élèves participent à des actions de solidarité, mais ces activités restent souvent un choix personnel. Faut-il rendre le bénévolat obligatoire pour tous les élèves ? À mon avis, le bénévolat devrait être obligatoire à l'école, car il permet à chacun de découvrir la vie en communauté.
+
+D'abord, une obligation donne à tous les élèves la chance de s'engager. Sans cette règle, seuls les jeunes dont la famille encourage déjà l'entraide participent. Par exemple, dans une classe, certains élèves aident régulièrement dans une association de quartier, tandis que d'autres n'ont jamais eu cette occasion. Si l'école propose une activité obligatoire, comme aider dans une maison de retraite ou participer à un projet de quartier, tous les élèves vivent cette expérience et apprennent à connaître les besoins des autres.
+
+Ensuite, le bénévolat développe des compétences utiles pour la vie quotidienne. Les élèves apprennent à organiser leur temps, à communiquer avec des personnes différentes et à travailler en groupe. Par exemple, un élève qui aide à préparer une collecte de vêtements doit arriver à l'heure, écouter les consignes et coopérer avec les autres. Ces qualités ne s'apprennent pas toujours en classe, mais elles sont importantes pour les études et pour le travail futur.
+
+Certes, certains pensent que le bénévolat doit rester un choix libre, car une obligation peut donner l'impression d'une contrainte. Mais je reste convaincu que l'école doit offrir cette expérience à tous, tout en laissant aux élèves une certaine liberté dans le choix de l'activité. En conclusion, rendre le bénévolat obligatoire à l'école permet à chacun de découvrir la solidarité et d'acquérir des compétences utiles.
+
+**English**
+
+Should volunteering be mandatory at school?
+
+In many schools, students take part in community actions, but these activities often remain a personal choice. Should volunteering be made mandatory for all students? In my opinion, volunteering should be mandatory at school, because it allows everyone to discover community life.
+
+First, a requirement gives all students the chance to get involved. Without this rule, only young people whose families already encourage mutual aid participate. For example, in a class, some students regularly help in a neighbourhood association, while others have never had this opportunity. If the school offers a mandatory activity, such as helping in a retirement home or taking part in a neighbourhood project, all students live this experience and learn about the needs of others.
+
+Then, volunteering develops skills that are useful for daily life. Students learn to organise their time, to communicate with different people and to work in a group. For example, a student who helps prepare a clothing collection must arrive on time, listen to instructions and cooperate with others. These qualities are not always learned in class, but they are important for studies and for future work.
+
+Admittedly, some people think that volunteering should remain a free choice, because a requirement can give the impression of a constraint. But I remain convinced that the school must offer this experience to everyone, while leaving students some freedom in choosing the activity. In conclusion, making volunteering mandatory at school allows everyone to discover solidarity and to acquire useful skills.
+
+### 写作提示（中文）
+
+- 引言用一个常见现象引出问题，并明确亮出立场；两个主体段分别用 d'abord 和 ensuite 引出论点，每段配一个具体但日常的例子。
+- 结论先用 certes… mais 做让步，再重申立场，最后用 en conclusion 收束；全文避免数字、百分比、研究引用和“de plus en plus”这类趋势断言。
+- 控制篇幅在约 250–300 词，句子保持 B1 水平，连接词清楚，例子贴近校园和社区生活。
+
+<!-- LEVEL_ESSAYS_END -->
+
 ## ✍️ 范文 · 议论文 Model Essay (C1)
 
 **Français**

@@ -197,6 +197,57 @@ Cela peut vider les centres-villes
 Les cafés, les transports publics et les commerces locaux dépendent des travailleurs quotidiens. Le télétravail par défaut peut concentrer l'activité dans les zones résidentielles et affaiblir les espaces partagés qui rendent les villes vivantes.
 
 Contre-argument : les villes peuvent s'adapter, et les travailleurs gagnent du temps et de l'argent.
+<!-- LEVEL_ESSAYS_START -->
+
+## ✍️ 范文 · 议论文 Model Essay (A1–A2 · 11 岁)
+**Français**
+
+Je pense que le télétravail ne doit pas devenir la norme. D'abord, travailler à la maison isole les employés. Ils restent seuls devant leur écran et ils parlent peu avec les autres. Ensuite, il est difficile de collaborer et d'apprendre avec les collègues à distance. On pose moins de questions et on partage moins les idées. Par exemple, un nouvel employé comprend mal les habitudes de l'équipe quand il reste seul chez lui. Il ne voit pas comment les collègues travaillent ensemble. Donc, je préfère garder le bureau comme lieu principal, avec le télétravail seulement parfois.
+
+**English**
+
+I think remote work should not become the norm. First, working at home isolates employees. They stay alone in front of their screen and they talk little with others. Then, it is hard to collaborate and learn with colleagues from a distance. People ask fewer questions and share fewer ideas. For example, a new employee understands the team's habits poorly when he stays alone at home. He does not see how colleagues work together. So, I prefer to keep the office as the main place, with remote work only sometimes.
+
+### 写作提示（中文）
+
+- 开头用 "Je pense que..." 直接表明立场，句子要短。
+- 两个理由用 D'abord / Ensuite 引出，各写一句即可，避免复杂从句。
+- 例子用 Par exemple 引出，选一个具体但常见的情景（如新员工在家工作），不要编造数据。
+- 结尾用 Donc 总结观点，呼应开头，保持时态为现在时。
+## ✍️ 范文 · 议论文 Model Essay (B1 · Sec 3)
+**Français**
+
+Le télétravail doit-il devenir la norme ?
+
+Aujourd'hui, beaucoup de gens travaillent parfois à la maison, mais la plupart retournent encore au bureau chaque jour. Faut-il faire du télétravail la façon normale de travailler ? Pour ma part, je pense que le télétravail ne doit pas devenir la norme, mais rester une possibilité que chacun peut choisir selon sa situation.
+
+D'abord, le bureau reste un lieu important pour apprendre et collaborer. Quand on est nouveau dans une entreprise, on a besoin de voir ses collègues, de poser des questions et d'observer comment les autres travaillent. Par exemple, un jeune employé qui commence sa carrière comprend mieux son métier en partageant la journée avec une personne expérimentée qu'en restant seul devant son écran. Les échanges rapides, les conseils donnés au passage et les discussions informelles permettent d'apprendre beaucoup plus vite que par messages interposés.
+
+Ensuite, le travail à distance peut isoler certaines personnes. Tout le monde n'a pas une pièce calme à la maison, et certains ont besoin du contact quotidien pour se sentir bien. Par exemple, une personne qui vit seule peut passer toute la semaine sans parler à personne en dehors des réunions en ligne, ce qui rend le travail plus lourd à porter. À la longue, ce manque de relations peut démoraliser et faire perdre le sentiment d'appartenir à une équipe.
+
+Certes, le télétravail fait gagner du temps et réduit les déplacements, et il convient très bien à certaines tâches. Mais en conclusion, je reste convaincu qu'il doit rester une option choisie, et non la règle pour tous, car le lien humain au travail reste essentiel.
+
+**English**
+
+Should remote work become the norm?
+
+Today, many people sometimes work from home, but most still go to the office every day. Should remote work become the normal way of working? For my part, I think remote work should not become the norm, but remain a possibility that each person can choose according to their situation.
+
+First, the office remains an important place for learning and collaborating. When you are new in a company, you need to see your colleagues, ask questions and observe how others work. For example, a young employee starting their career understands their job better by sharing the day with an experienced person than by staying alone in front of a screen. Quick exchanges, advice given in passing and informal discussions allow people to learn much faster than through messages.
+
+Next, remote work can isolate some people. Not everyone has a quiet room at home, and some people need daily contact to feel good. For example, a person who lives alone may spend the whole week without talking to anyone outside online meetings, which makes work harder to bear. Over time, this lack of relationships can demoralize people and make them lose the feeling of belonging to a team.
+
+Admittedly, remote work saves time and reduces travel, and it suits certain tasks very well. But in conclusion, I remain convinced that it should stay an option people choose, and not the rule for everyone, because human connection at work remains essential.
+
+### 写作提示（中文）
+
+- 引言用一个日常现象（有人在家工作、多数人仍去办公室）引出问题，再用 "Pour ma part" 明确反方立场。
+- 两个主体段各用 "D'abord" / "Ensuite" 引出论点，并用 "Par exemple" 给出具体但日常的例子（新人学习、独居者孤立）。
+- 结论先用 "Certes… mais" 让步承认远程办公的好处，再用 "en conclusion" 重申立场。
+- 全文避免数字、百分比、研究和 "de plus en plus" 类趋势断言，保持 B1 水平的清楚短句。
+
+<!-- LEVEL_ESSAYS_END -->
+
 ## ✍️ 范文 · 议论文 Model Essay (C1)
 
 **Français**

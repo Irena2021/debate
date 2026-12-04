@@ -217,6 +217,57 @@ Les parents sont les mieux placés pour décider
 Les familles connaissent la maturité de leur enfant et peuvent fixer des règles adaptées à leurs valeurs. Des règles étatiques uniformes risquent de remplacer le jugement parental et d'ignorer les différences entre enfants du même âge.
 
 Objection : tous les parents n'ont pas le temps ni les connaissances nécessaires pour surveiller les plateformes.
+<!-- LEVEL_ESSAYS_START -->
+
+## ✍️ 范文 · 议论文 Model Essay (A1–A2 · 11 岁)
+**Français**
+
+Je pense qu'il faut mieux protéger les données personnelles des jeunes. D'abord, les jeunes ne comprennent pas toujours où vont leurs informations. Ils cliquent souvent sur des sites sans regarder les détails. Ensuite, ce qu'ils publient reste longtemps en ligne. Par exemple, une photo partagée à l'école peut être vue par des personnes inconnues. Cette photo peut rester sur Internet pendant des années. Donc, il faut des règles claires pour aider les jeunes et leurs familles. Ces règles peuvent expliquer comment utiliser Internet de façon sûre.
+
+**English**
+
+I think we need to protect young people's personal data better. First, young people do not always understand where their information goes. They often click on websites without looking at the details. Then, what they post stays online for a long time. For example, a photo shared at school can be seen by strangers. This photo can stay on the Internet for years. So, we need clear rules to help young people and their families. These rules can explain how to use the Internet safely.
+
+### 写作提示（中文）
+
+- 开头用 "Je pense qu'il faut..." 直接表明观点，简单清楚。
+- 两个理由分别用 d'abord 和 ensuite 引出，每个理由写一句话即可。
+- 例子用 Par exemple 引出，选一个日常场景（如照片被陌生人看到），最后用 Donc 收尾。
+- 全文只用现在时，避免长句和复杂从句，控制在 60–160 词。
+## ✍️ 范文 · 议论文 Model Essay (B1 · Sec 3)
+**Français**
+
+Faut-il mieux protéger les données personnelles des jeunes ?
+
+Aujourd'hui, les jeunes passent beaucoup de temps en ligne et laissent des informations personnelles sans toujours y penser. Cette situation pose une vraie question : faut-il mieux protéger leurs données ? À mon avis, oui, une protection renforcée est nécessaire.
+
+D'abord, les jeunes ne comprennent pas toujours ce qui arrive à leurs données. Par exemple, un adolescent qui crée un compte sur un réseau social accepte souvent des conditions qu'il ne lit pas. Il ne sait pas que ses photos ou ses habitudes peuvent être conservées et utilisées plus tard. Sans protection claire, il donne son accord sans vraiment savoir ce qu'il fait. Or, à cet âge, on agit souvent par imitation, sans mesurer les conséquences de ses clics. Un cadre plus strict aiderait donc les jeunes à comprendre leurs droits et à faire des choix plus conscients.
+
+Ensuite, ce qui est publié en ligne peut rester très longtemps. Un jeune qui partage une photo ou un commentaire peut le regretter des années après. Si une école ou un employeur retrouve ces traces, cela peut lui nuire. Il faut donc limiter la collecte et faciliter la suppression de ces informations. Les plateformes devraient aussi expliquer clairement, dans un langage simple, comment ces données sont utilisées.
+
+Certes, protéger les jeunes demande des efforts et peut sembler compliqué pour les familles et les plateformes. Mais cela ne doit pas nous empêcher d'agir. En conclusion, je pense qu'il faut mieux protéger les données personnelles des jeunes, car ils sont encore en apprentissage et méritent un cadre plus sûr.
+
+**English**
+
+Should young people's personal data be better protected?
+
+Today, young people spend a lot of time online and leave personal information without always thinking about it. This situation raises a real question: should their data be better protected? In my opinion, yes, stronger protection is necessary.
+
+First, young people do not always understand what happens to their data. For example, a teenager who creates an account on a social network often accepts conditions that he does not read. He does not know that his photos or habits may be kept and used later. Without clear protection, he gives his consent without really knowing what he is doing. Yet at that age, people often act by imitation, without measuring the consequences of their clicks. A stricter framework would therefore help young people understand their rights and make more informed choices.
+
+Then, what is published online can remain for a very long time. A young person who shares a photo or a comment may regret it years later. If a school or an employer finds these traces, it can harm him. Collection should therefore be limited and deletion of this information made easier. Platforms should also explain clearly, in simple language, how this data is used.
+
+Admittedly, protecting young people requires effort and may seem complicated for families and platforms. But this should not stop us from acting. In conclusion, I think young people's personal data should be better protected, because they are still learning and deserve a safer framework.
+
+### 写作提示（中文）
+
+- 引言用“现象+问题+立场”三步走，避免展开论证。
+- 两个主体段各用 d'abord / ensuite 开头，每段只保留一个论点配一个日常例子。
+- 结论先用 certes 让步一句，再用 mais 转折，最后用 en conclusion 重申立场。
+- 全文避免数字、百分比、研究引用和“de plus en plus”等趋势断言。
+
+<!-- LEVEL_ESSAYS_END -->
+
 ## ✍️ 范文 · 议论文 Model Essay (C1)
 
 **Français**

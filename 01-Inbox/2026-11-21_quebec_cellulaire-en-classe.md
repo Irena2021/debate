@@ -217,6 +217,61 @@ Les interdictions engendrent des conflits et des incohérences
 L'application de l'interdiction consomme du temps enseignant, et les élèves trouvent des contournements. Enseigner un usage responsable peut être plus durable que l'interdiction, car cela prépare les élèves à faire des choix quand aucun adulte ne surveille.
 
 Objection : les écoles établissent déjà de nombreuses règles ; une interdiction des téléphones n'est pas plus difficile à appliquer qu'un code vestimentaire.
+<!-- LEVEL_ESSAYS_START -->
+
+## ✍️ 范文 · 议论文 Model Essay (A1–A2 · 11 岁)
+
+**Français**
+
+Je pense que le cellulaire doit être interdit en classe. D'abord, le téléphone casse la concentration. Un élève regarde son écran et il n'écoute plus la leçon. Ensuite, une règle claire est plus juste pour tous. Tout le monde suit la même règle, donc personne n'est puni différemment. Par exemple, dans ma classe, un élève regarde souvent son téléphone sous la table et il perd les explications. Le professeur doit répéter pour lui. C'est difficile pour les autres aussi. Donc, pour mieux travailler ensemble, je suis pour l'interdiction du cellulaire en classe.
+
+**English**
+
+I think cell phones should be banned in class. First, the phone breaks concentration. A student looks at the screen and no longer listens to the lesson. Next, a clear rule is fairer for everyone. Everyone follows the same rule, so no one is punished differently. For example, in my class, a student often looks at his phone under the desk and misses the explanations. The teacher has to repeat for him. It is hard for the others too. So, to work better together, I am in favour of banning phones in class.
+
+### 写作提示（中文）
+
+- 开头直接表明立场：Je pense que… / Je suis pour…，一句话说清支持还是反对。
+- 两个理由用 d'abord 和 ensuite 引出，每个理由写一两句简单句，主谓宾清楚即可。
+- 例子用 par exemple 引出，写课堂上看到的具体小场景，不要编造数据或研究。
+- 结尾用 donc 收束，把理由和立场连起来，避免长句和复杂从句。
+- 全程用现在时，词汇选课本常见词（concentration, règle, écran, leçon），不堆砌生词。
+
+## ✍️ 范文 · 议论文 Model Essay (B1 · Sec 3)
+**Français**
+
+Le cellulaire doit-il être interdit en classe ?
+
+Dans nos écoles, presque chaque élève a un téléphone dans son sac. Certains l'utilisent pour chercher une information, d'autres pour discuter avec leurs amis pendant le cours, et quelques-uns le gardent simplement allumé sur la table, au cas où. Cette situation pose une vraie question : faut-il interdire le cellulaire en classe ? Pour ma part, je pense qu'une interdiction claire est la meilleure solution.
+
+D'abord, le téléphone distrait l'élève qui le regarde, mais aussi ses voisins. Même posé sur la table, il attire l'attention : un message qui arrive, une lumière qui s'allume, une vibration discrète, et voilà toute la classe qui perd le fil de la leçon. L'élève qui veut suivre doit alors faire un effort pour ignorer ce qui se passe autour de lui. Une règle simple et commune à tous protège donc le temps d'apprentissage de chacun, et pas seulement celui des élèves les plus disciplinés.
+
+Ensuite, le cellulaire apporte en classe des problèmes qui n'ont rien à voir avec les études. Un élève peut recevoir des messages blessants pendant l'heure de cours, ou se sentir exclu parce qu'il n'est pas dans un groupe de discussion. Ces soucis occupent alors son esprit au lieu de la leçon. Sans téléphone, les élèves se parlent vraiment, se regardent et travaillent ensemble. La classe redevient un lieu de relations en personne, où chacun trouve plus facilement sa place.
+
+Certes, le téléphone peut être utile pour chercher un mot ou joindre ses parents en cas d'urgence. Mais ces situations restent rares, et l'école peut prévoir d'autres solutions, comme le bureau ou le téléphone de la vie scolaire. En conclusion, je suis convaincu que l'interdiction du cellulaire en classe est une règle juste et simple, qui aide tous les élèves à mieux apprendre et à vivre ensemble.
+
+**English**
+
+Should cell phones be banned in class?
+
+In our schools, almost every student has a phone in their bag. Some use it to look up information, others to chat with friends during class, and a few simply keep it switched on on the desk, just in case. This situation raises a real question: should cell phones be banned in class? For my part, I think a clear ban is the best solution.
+
+First, the phone distracts the student who looks at it, but also their neighbours. Even placed on the desk, it draws attention: a message arrives, a light comes on, a discreet vibration, and the whole class loses the thread of the lesson. The student who wants to follow must then make an effort to ignore what is happening around them. A simple rule, common to everyone, therefore protects each person's learning time, and not only that of the most disciplined students.
+
+Next, cell phones bring into the classroom problems that have nothing to do with studying. A student may receive hurtful messages during the lesson, or feel excluded because they are not in a group chat. These worries then occupy their mind instead of the lesson. Without a phone, students really talk to each other, look at each other and work together. The classroom becomes a place of face-to-face relationships again, where everyone finds their place more easily.
+
+Admittedly, the phone can be useful for looking up a word or contacting one's parents in an emergency. But these situations are rare, and the school can provide other solutions, such as the office or the school life phone. In conclusion, I am convinced that banning cell phones in class is a fair and simple rule that helps all students learn better and live together.
+
+### 写作提示（中文）
+
+- 引言可以用“校园里几乎人人都有手机”这一常见现象切入，最后一句明确亮出立场，避免铺垫过长。
+- 两个主体段各用一个日常例子支撑论点即可（如消息亮屏打断全班、课上收到伤人信息），不要堆砌理由。
+- 结论先承认手机的合理用途（查词、紧急联系），再用“但学校可提供替代方案”收束，最后重申禁令公平有效。
+- 连接词按 d'abord / ensuite / certes… mais / en conclusion 的顺序使用，保持四段结构清晰。
+- 注意不要出现数字、百分比或“de plus en plus”这类趋势断言，也不要编造具体研究或事实。
+
+<!-- LEVEL_ESSAYS_END -->
+
 ## ✍️ 范文 · 议论文 Model Essay (C1)
 
 **Français**
