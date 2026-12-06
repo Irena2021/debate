@@ -155,7 +155,8 @@ h3:has(+ p) { border-bottom-color: transparent; }
 .prio-A { background: #dcfce7; color: #166534; }
 .prio-B { background: #e0f2fe; color: #075985; }
 .prio-C { background: #fef3c7; color: #92400e; }
-.level-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 18px 0 8px; }
+.level-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 18px 0 8px; }
+@media (max-width: 720px) { .level-grid { grid-template-columns: 1fr; } }
 .level-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
 .level-card h3 { margin: 0 0 4px; border: 0; padding: 0; font-size: 1rem; }
 .level-card .task { color: var(--muted); font-size: 0.82rem; margin: 0 0 10px; }
@@ -532,8 +533,13 @@ def build_exam_guide(notes):
 
     missing = [t for t in topics.values() if _norm_title(t["match"]) not in by_title]
 
+    # 展示顺序：上排 Sec 3 + Sec 5，下排 11 岁 + 成人
+    level_order = ["sec3", "sec5", "grade5", "adult"]
+    ordered_levels = [(lid, levels[lid]) for lid in level_order if lid in levels]
+    ordered_levels += [(lid, lv) for lid, lv in levels.items() if lid not in level_order]
+
     level_cards = []
-    for lid, lv in levels.items():
+    for lid, lv in ordered_levels:
         items = []
         for key in cur.get("weeks", {}).get(lid, []):
             t = topics.get(key)
